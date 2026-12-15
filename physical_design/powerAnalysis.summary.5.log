@@ -1,0 +1,235 @@
+
+
+
+Started Power Analysis at 12:40:54 12/15/2026
+
+
+Begin Processing Timing Library for Power Calculation
+../pdk/lib/sky130_ss_1.62_125_nldm.lib
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=94.39MB/10894.06MB/3867.84MB)
+
+
+../pdk/lef/sky130_scl_9T.tlef
+../pdk/lef/sky130_scl_9T.lef
+Begin Processing Netlist for Power Calculation
+** INFO:  (VOLTUS_POWR-3013): Loading DEF file "outputs/top_spi2apb_uart_layout.def".
+
+
+  Netlist Statistics:
+    Cell         :  116
+    Instance     :  1184
+    Decap/Filler :  0
+    Net          :  1428
+    Port         :  43
+
+Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=600.36MB/18618.52MB/3867.84MB)
+
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+
+Rail status:
+  0V    VSS
+  1.62V    VDD
+  
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=600.68MB/18618.52MB/3867.84MB)
+
+
+Begin Processing Timing Window Data for Power Calculation
+   clk(25MHz) 
+
+  Timing Window Statistics:
+    File name                                           : design.twf.gz
+    Generator                                           : Voltus IC Power Integrity Solution
+    Block of current design (read_twf -scope)           : ""
+    Remove hierarchy from TWF (read_twf -strip_prefix)  : ""
+    Waveform definitions parsed                         : 1
+    Clock roots assigned/parsed                         : 1/1 (100%)
+    Timing windows assigned/parsed                      : 2806/2830 (99.1519%)
+    Nets with timing windows/Nets in design             : 1392/1426 (97.6157%)
+    Constants assigned/parsed                           : 22/22 (100%)
+    Nets with constants/Nets in design                  : 22/1426 (1.54278%)
+    External loads assigned/parsed                      : 24/24 (100%)
+    Slews assigned/parsed                               : 2872/2896 (99.1713%)
+    Nets with slew/Nets in design                       : 1414/1426 (99.1585%)
+    Slew range                                          : 5e-12s - 7.77833e-10s
+
+
+
+  SPEF    : outputs/top_spi2apb_uart_rcworst.spef.gz
+    Name matched: 1230/1230
+    Annotation coverage for this file      : 1230/1426 (86.2553%)
+
+
+Starting Levelizing
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT)
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 10%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 20%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 30%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 40%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 50%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 60%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 70%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 80%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 90%
+
+Finished Levelizing
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT)
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=601.33MB/18616.52MB/3867.84MB)
+
+
+Begin Processing VCD Vectors
+Parsing VCD file ../gate_level_simulation/mapped.vcd
+
+
+Starting Reading VCD variables
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT)
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 10%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 20%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 30%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 40%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 50%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 60%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 70%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 80%
+2026-Dec-15 12:40:57 (2026-Dec-15 05:40:57 GMT): 90%
+
+Finished Reading VCD variables
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+   With this vcd command,  3501497 value changes and 0.003212 second simulation time were counted for power consumption calculation.
+
+  Filename (activity)                    : ../gate_level_simulation/mapped.vcd
+  Names in file that matched to design   : 5810/10784
+  Annotation coverage for this file
+   (Unique nets matched/Total nets)       : 1426/1426 = 100%
+
+
+  4974 nets were found in the VCD file(s) but were not in
+  the design.  These nets are not reported because set_power_analysis_mode -report_missing_nets
+  is set to false.
+
+
+  Total annotation coverage for all files of type VCD: 1426/1426 = 100%
+  Percent of VCD annotated nets with zero toggles: 25/1426 = 1.75316%
+
+
+Ended Processing VCD Vectors: (cpu=0:00:03, real=0:00:03, mem(process/total/peak)=2162.10MB/20652.53MB/4800.93MB)
+
+
+Begin Processing FSDB Vectors
+Ended Processing FSDB Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2162.11MB/20652.53MB/4800.93MB)
+
+
+Begin Processing User Attributes
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2162.11MB/20652.53MB/4800.95MB)
+
+
+Begin Processing Signal Activity
+
+Starting Activity Propagation
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+
+Finished Activity Propagation
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 428/428 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 1426/1426 = 100%
+
+
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2162.25MB/20652.53MB/4801.08MB)
+
+
+Begin Power Analysis
+  ----------------------------------------------------------
+  # of cell(s) missing both power/leakage table: 6
+  # of cell(s) missing power table: 2
+  # of cell(s) missing leakage table: 0
+  ----------------------------------------------------------
+  CellName                                  Missing Table(s)
+  FILL1                                     power data, lib data, 
+  FILL16                                    power data, lib data, 
+  FILL2                                     power data, lib data, 
+  FILL32                                    power data, lib data, 
+  FILL4                                     power data, lib data, 
+  FILL8                                     power data, lib data, 
+  TIEHI                                     internal power, 
+  TIELO                                     internal power, 
+  
+
+
+Starting Calculating power
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 10%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 20%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 30%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 40%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 50%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 60%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 70%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 80%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 90%
+
+Finished Calculating power
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+  # of MSMV cell(s) missing power_level: 0
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2164.32MB/20664.55MB/4803.22MB)
+Begin Processing set_power stats
+Ended Processing set_power stats: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2164.43MB/20664.55MB/4803.25MB)
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2164.43MB/20664.55MB/4803.25MB)
+
+
+Begin Writing Current Files
+  CPU              : 8
+  Simulation Period: 40ns
+  Step Size        : 200ps
+
+
+Scheduling events using timing window information
+
+
+
+Starting Writing current file while scheduling
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+** INFO:  (VOLTUS_POWR-2042): Beginning parallel processing, using 8 CPUs
+
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 10%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 20%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 30%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 40%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 50%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 60%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 70%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 80%
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT): 90%
+
+Finished Writing current file while scheduling
+2026-Dec-15 12:41:00 (2026-Dec-15 05:41:00 GMT)
+Ended Writing Current Files: (cpu=0:00:01, real=0:00:00, mem(process/total/peak)=2165.56MB/20664.56MB/4804.39MB)
+
+
+Power Analysis Statistics:
+  Warning messages: 0
+  Error messages: 0
+
+
+Begin Static Power Report Generation
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2165.82MB/20664.56MB/4804.75MB)
+
+
+Begin Creating Binary Database
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2165.29MB/20664.56MB/4804.75MB)
+Finished Power Analysis at 12:41:01 12/15/2026 (cpu=0:00:06, real=0:00:07, peak mem=4804.75MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:01:13, real=0:01:20, mem=4804.12MB)
+
+
+
+Exit code 0.
+Voltus Power Analysis exited successfully.

@@ -1,0 +1,366 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Dec 15, 2026 at 12:03:06 +07
+xrun
+	-64bit
+	-clean
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_gls
+	-define VCD_FILE="gls_synth_zero_delay.vcd"
+	-l xrun_gls_synth_zero_delay.log
+	-nospecify
+	-notimingchecks
+	-define NO_VCD
+	../pdk/verilog/sky130_scl_9T.v
+	../synthesis/outputs/top_spi2apb_uart_syn.v
+	./tb_gls.v
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: ../pdk/verilog/sky130_scl_9T.v
+	module worklib.ADDFX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4:v
+		errors: 0, warnings: 0
+	module worklib.ICGX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX16:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.TIEHI:v
+		errors: 0, warnings: 0
+	module worklib.TIELO:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_1:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_1:v
+		errors: 0, warnings: 0
+file: ../synthesis/outputs/top_spi2apb_uart_syn.v
+	module worklib.top_spi2apb_uart:v
+		errors: 0, warnings: 0
+file: ./tb_gls.v
+	module worklib.tb_gls:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_gls
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.ADDFX1:v <0x5ea3240c>
+			streams:   0, words:     0
+		worklib.AOI21X2:v <0x6fb1151c>
+			streams:   0, words:     0
+		worklib.MX2X1:v <0x1bcfad81>
+			streams:   0, words:     0
+		worklib.ADDHX1:v <0x7ad34307>
+			streams:   0, words:     0
+		worklib.XNOR2X2:v <0x1573e409>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x725f832e>
+			streams:   0, words:     0
+		worklib.AOI211X1:v <0x10d6ba97>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x2e907a6c>
+			streams:   0, words:     0
+		worklib.CLKXOR2X1:v <0x6d961280>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x253bdff1>
+			streams:   0, words:     0
+		worklib.OAI21X1:v <0x14987d3b>
+			streams:   0, words:     0
+		worklib.AOI222X1:v <0x61061aee>
+			streams:   0, words:     0
+		worklib.OAI222X1:v <0x0f5ee734>
+			streams:   0, words:     0
+		worklib.OAI22X1:v <0x5fb3fa81>
+			streams:   0, words:     0
+		worklib.AOI221X1:v <0x046e936a>
+			streams:   0, words:     0
+		worklib.OAI221X1:v <0x22af61a6>
+			streams:   0, words:     0
+		worklib.OAI211X1:v <0x7c858626>
+			streams:   0, words:     0
+		worklib.AOI22X1:v <0x2466d68a>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x5ae90ec3>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x10119627>
+			streams:   0, words:     0
+		worklib.top_spi2apb_uart:v <0x4c0d686d>
+			streams:   1, words:  1444
+		worklib.tb_gls:v <0x73800b22>
+			streams:  20, words: 88049
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                 1,072      42
+		UDPs:                      428       4
+		Primitives:              5,106       4
+		Registers:                 261      53
+		Scalar wires:              751       -
+		Expanded wires:              8       1
+		Vectored wires:              1       -
+		Always blocks:               1       1
+		Initial blocks:              6       6
+		Parallel blocks:             1       1
+		Cont. assignments:           1      25
+		Pseudo assignments:          5       -
+		Timing checks:             929       -
+		Delayed tcheck signals:    458       -
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_gls:v
+Loading snapshot worklib.tb_gls:v .................... Done
+xcelium> source /Cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+[GLS] Running Gate-Level Simulation WITHOUT SDF (zero/unit-delay mode).
+=== [PASS] SPI-001 ===
+=== [PASS] SPI-002 ===
+=== [PASS] SPI-003 ===
+=== [PASS] SPI-004 ===
+=== [PASS] SPI-005 ===
+=== [PASS] SPI-006 ===
+=== [PASS] SPI-007 ===
+=== [PASS] SPI-008 ===
+=== [PASS] SPI-009 ===
+=== [PASS] SPI-010 ===
+=== [PASS] SPI-011 ===
+=== [PASS] SPI-012 ===
+=== [PASS] SPI-013 ===
+=== [PASS] SPI-014 ===
+============================================================
+GLS SUMMARY (top_spi2apb_uart): PASSED=14 / 14 | ERRORS=0
+============================================================
+Simulation complete via $finish(1) at time 3212004 NS + 0
+./tb_gls.v:551         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s013: Exiting on Dec 15, 2026 at 12:03:09 +07  (total: 00:00:03)

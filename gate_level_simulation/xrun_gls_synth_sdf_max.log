@@ -1,0 +1,633 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Dec 15, 2026 at 12:03:09 +07
+xrun
+	-64bit
+	-clean
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_gls
+	-define VCD_FILE="gls_synth_sdf_max.vcd"
+	-l xrun_gls_synth_sdf_max.log
+	-define USE_SDF
+	-define SDF_FILE="../synthesis/outputs/mapped.sdf"
+	-define SDF_MTM="MAXIMUM"
+	-maxdelays
+	-sdf_verbose
+	-negdelay
+	../pdk/verilog/sky130_scl_9T.v
+	../synthesis/outputs/top_spi2apb_uart_syn.v
+	./tb_gls.v
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: ../pdk/verilog/sky130_scl_9T.v
+	module worklib.ADDFX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4:v
+		errors: 0, warnings: 0
+	module worklib.ICGX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX16:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.TIEHI:v
+		errors: 0, warnings: 0
+	module worklib.TIELO:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_1:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_1:v
+		errors: 0, warnings: 0
+file: ../synthesis/outputs/top_spi2apb_uart_syn.v
+	module worklib.top_spi2apb_uart:v
+		errors: 0, warnings: 0
+file: ./tb_gls.v
+	module worklib.tb_gls:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_gls
+	Reading SDF file from location "../synthesis/outputs/mapped.sdf"
+	Compiled SDF file "mapped.sdf.X" older than source SDF file "../synthesis/outputs/mapped.sdf".
+	Recompiling.
+	Writing compiled SDF file to "mapped.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     mapped.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_gls.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 34>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 63>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 92>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 121>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 150>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 179>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[9]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 208>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 237>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[12]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 266>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[8]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 295>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 324>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 353>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 382>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 411>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 440>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 486>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[10]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 515>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[11]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 544>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_baud_tick_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 573>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1051>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1080>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1109>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1138>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1167>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1196>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1225>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1254>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_tx_par_bit_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1343>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1372>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1401>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1430>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1459>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1528>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1651>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1792>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 1821>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2110>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2139>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2296>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2325>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2354>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2383>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2412>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[3]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 2450>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2479>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[0]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 2517>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[8]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2546>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[9]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2797>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[11]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2826>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[10]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2883>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2950>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 2991>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3020>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3049>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[2]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 3087>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[0]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 3125>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3154>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[3]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 3192>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3221>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3250>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3327>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3356>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3385>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3414>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3459>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3512>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3541>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3594>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3623>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_spi2apb_apb_err_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3652>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3681>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3710>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_frame_err_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3739>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3768>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_cfg_tx_dis_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3797>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3826>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3855>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3884>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3913>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_parity_err_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3942>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_cfg_parity_type_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 3971>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_cfg_parity_en_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 4000>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_cfg_rx_dis_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 4229>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_cfg_stop_bits_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 4296>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_cfg_data_bits_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 4325>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_cfg_data_bits_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 4354>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[11]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5168>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[13]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5197>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[10]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5226>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[15]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5255>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[8]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5284>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[14]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5313>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[12]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5342>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[9]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 5874>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_ier_err_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 6089>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_ier_tx_done_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 6118>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_ier_rx_done_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 6430>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_done_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 7026>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_soft_rst_cnt_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 7687>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_overrun_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 7733>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_soft_rst_cnt_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8126>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_tx_tx_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 8780>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8809>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8838>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[12]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8935>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[14]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8964>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[13]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 8993>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[11]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9022>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9051>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[9]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9080>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[10]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9109>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9138>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[15]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9189>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9266>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9530>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[26]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9559>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[16]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9588>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[24]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9617>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[23]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9646>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[28]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9675>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[18]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9704>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[20]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9733>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[22]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9762>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9791>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9820>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[8]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9849>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9878>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 9907>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[29]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10172>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[21]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10201>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[31]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10230>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[17]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10259>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[25]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10288>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[30]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10329>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[19]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10358>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[27]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10387>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10440>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10469>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10498>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10527>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10556>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10585>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10899>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10928>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_spi2apb_miso_reg_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10957>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_spi2apb_cmd_err_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 10986>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11087>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11249>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11278>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_pstrb_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11351>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11380>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11681>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11726>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11755>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11784>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11830>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11859>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 11888>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12411>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12440>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12469>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12498>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12527>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12556>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12585>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12614>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12643>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12672>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 12701>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13185>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_apb_state_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13214>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_par_err_detected_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13385>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_frame_err_detected_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13414>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13443>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13472>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_par_calc_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 13832>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14040>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[14]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14353>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[9]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14382>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[10]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14411>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[11]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14440>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[12]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14469>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[8]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14498>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[13]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 14551>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_spi2apb_psel_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15038>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15067>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[4]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15096>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15125>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[6]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15154>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[7]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15183>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[5]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15212>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[3]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15241>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_idle_seen_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 15279>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15308>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_busy_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15919>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 15960>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 16346>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.u_apb_uart_irq_reg of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 18178>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[2]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 18549>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_sync_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 18803>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_sync_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 18841>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[1]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 18973>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 19141>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_mosi_sync_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 19305>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[0]  of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 19459>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_rx_rst_hold_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 19497>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_meta_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 19681>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_meta_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 19719>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 19891>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_apb_state_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 19980>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.372)) of instance tb_gls.dut.\u_spi2apb_mosi_sync_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 20038>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.388)) of instance tb_gls.dut.\rst_sync_reg[1]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 20837>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.388)) of instance tb_gls.dut.\rst_sync_reg[0]  of module DFFRX1 <../synthesis/outputs/mapped.sdf, line 21315>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.204)) of instance tb_gls.dut.u_apb_uart_u_tx_tx_done_reg of module DFFSRX1 <../synthesis/outputs/mapped.sdf, line 22049>.
+	Annotation completed with 0 Errors and 214 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 9121    	 No. of Disabled Pathdelays = 0        Annotated = 98.68% (9001/9121) 
+		 No. of Tchecks    = 1573    	 No. of Disabled Tchecks    = 0        Annotated = 41.51% (653.00/1573) 
+
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+
+		Path Delays 	          9121	             0	              9001	                 98.68
+
+		$hold       	           229	             0	                 0	                  0.00
+
+		$width      	           657	             0	                 0	                  0.00
+
+		$recovery   	           229	             0	               214	                 93.45
+
+		$setuphold  	           458	             0	            439.00	                 95.85
+		      $setup	           458	             0	               424	                 92.58
+		       $hold	           458	             0	               454	                 99.13
+
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFFRX1:v <0x484e0608>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x34ad938a>
+			streams:   0, words:     0
+		worklib.ADDFX1:v <0x3cfa1e9b>
+			streams:   0, words:     0
+		worklib.AOI21X2:v <0x3bc7df9f>
+			streams:   0, words:     0
+		worklib.MX2X1:v <0x075b8a0c>
+			streams:   0, words:     0
+		worklib.ADDHX1:v <0x4fcea491>
+			streams:   0, words:     0
+		worklib.XNOR2X2:v <0x17335db3>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x7c9091d1>
+			streams:   0, words:     0
+		worklib.AOI211X1:v <0x12534710>
+			streams:   0, words:     0
+		worklib.OAI221X1:v <0x3266ae8a>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x378099f5>
+			streams:   0, words:     0
+		worklib.CLKXOR2X1:v <0x65f0f18a>
+			streams:   0, words:     0
+		worklib.OAI22X1:v <0x512dd1b4>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x2bf4cd0e>
+			streams:   0, words:     0
+		worklib.OAI222X1:v <0x1025ade6>
+			streams:   0, words:     0
+		worklib.OAI21X1:v <0x751217d4>
+			streams:   0, words:     0
+		worklib.OAI21X1:v <0x789ea3d1>
+			streams:   0, words:     0
+		worklib.AOI222X1:v <0x12106a8d>
+			streams:   0, words:     0
+		worklib.OAI222X1:v <0x1594e568>
+			streams:   0, words:     0
+		worklib.OAI22X1:v <0x355736de>
+			streams:   0, words:     0
+		worklib.AOI221X1:v <0x565154b1>
+			streams:   0, words:     0
+		worklib.OAI211X1:v <0x676d75e3>
+			streams:   0, words:     0
+		worklib.OAI221X1:v <0x649ca253>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x122b2400>
+			streams:   0, words:     0
+		worklib.OAI211X1:v <0x5a4d82a9>
+			streams:   0, words:     0
+		worklib.AOI22X1:v <0x2a44dc26>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x0e9fc440>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x090175be>
+			streams:   0, words:     0
+		worklib.top_spi2apb_uart:v <0x37c010b7>
+			streams:   1, words:  1444
+		worklib.tb_gls:v <0x5513aca3>
+			streams:  20, words: 89368
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                 1,072      42
+		UDPs:                      428       4
+		Primitives:              5,106       4
+		Timing outputs:          1,293      29
+		Registers:                 261      53
+		Scalar wires:            1,810       -
+		Expanded wires:              8       1
+		Vectored wires:              1       -
+		Always blocks:               1       1
+		Initial blocks:              7       7
+		Parallel blocks:             1       1
+		Cont. assignments:           1      25
+		Pseudo assignments:          5       -
+		Timing checks:           2,031     425
+		Interconnect:            2,885       -
+		Delayed tcheck signals:    458     231
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_gls:v
+Loading snapshot worklib.tb_gls:v .................... Done
+xcelium> source /Cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+[GLS] Annotating SDF file: ../synthesis/outputs/mapped.sdf (MTM=MAXIMUM)
+[GLS] Dumping VCD waveform to: gls_synth_sdf_max.vcd
+=== [PASS] SPI-001 ===
+=== [PASS] SPI-002 ===
+=== [PASS] SPI-003 ===
+=== [PASS] SPI-004 ===
+=== [PASS] SPI-005 ===
+=== [PASS] SPI-006 ===
+=== [PASS] SPI-007 ===
+=== [PASS] SPI-008 ===
+=== [PASS] SPI-009 ===
+=== [PASS] SPI-010 ===
+=== [PASS] SPI-011 ===
+=== [PASS] SPI-012 ===
+=== [PASS] SPI-013 ===
+=== [PASS] SPI-014 ===
+============================================================
+GLS SUMMARY (top_spi2apb_uart): PASSED=14 / 14 | ERRORS=0
+============================================================
+Simulation complete via $finish(1) at time 3212004 NS + 0
+./tb_gls.v:551         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s013: Exiting on Dec 15, 2026 at 12:03:12 +07  (total: 00:00:03)

@@ -1,0 +1,127 @@
+# ----------------------------------------
+# Jasper Version Info
+# tool      : Jasper 2025.03
+# platform  : Linux 3.10.0-1160.119.1.el7.x86_64
+# version   : 2025.03p001 64 bits
+# build date: 2025.04.22 13:40:17 UTC
+# ----------------------------------------
+# started   : 2026-12-14 23:38:21 +07
+# hostname  : edabk.(none)
+# pid       : 30804
+# arguments : '-style' 'windows' '-label' 'session_0' '-console' '//127.0.0.1:35769' '-nowindow' '-exitonerror' '-data' 'AAAA4nicY2RgYLCp////PwMYMD6A0Aw2jAyoAMRnQhUJbEChGRhYYVJsQCzCoMtQzFDKUMCQylDEkMOQyZDHUAIU5wGKJzEkAtnJDBlAPgeQD2LnANlSWHTowWW5gCoLgDL5DFlAnhKQTGeIx6IjHkkVGwMAIHcdHw==' '-proj' '/home/viethung_k67/Desktop/uart2/lint_cdc/jg_superlint_proj/sessionLogs/session_0' '-init' '-hidden' '/home/viethung_k67/Desktop/uart2/lint_cdc/jg_superlint_proj/.tmp/.initCmds.tcl' 'superlint.tcl' '-hidden' '/home/viethung_k67/Desktop/uart2/lint_cdc/jg_superlint_proj/.tmp/.postCmds.tcl'
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2025 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc.
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+Jasper Apps Analysis Session - /home/viethung_k67/Desktop/uart2/lint_cdc/jg_superlint_proj/sessionLogs/session_0
+
+WARNING (WG017): [session]: The system's locale is "ISO-8859-1", which is not UTF-8. Non-ASCII characters might not be handled correctly.
+WARNING (WG017): [jg_console]: The system's locale is "ISO-8859-1", which is not UTF-8. Non-ASCII characters might not be handled correctly.
+INFO: successfully checked out license "jasper_dao".
+INFO: reading configuration file "/home/viethung_k67/.config/cadence/jasper.conf".
+% check_superlint -init
+INFO (ICD011): Message "VERI-1818" has been changed from "ignore" to "warning" level.
+% check_superlint -init
+% analyze -v2k {
+    ../rtl/baud_rate_gen.v
+    ../rtl/uart_tx.v
+    ../rtl/uart_rx.v
+    ../rtl/apb_uart.v
+    ../rtl/spi2apb.v
+    ../rtl/top_spi2apb_uart.v
+}
+WARNING (WCD032): Passing arguments to "analyze" as lists has been deprecated.
+    For message help, type "help -message WCD032".
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/baud_rate_gen.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/uart_tx.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/uart_rx.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/apb_uart.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/spi2apb.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/top_spi2apb_uart.v'
+% elaborate -top top_spi2apb_uart
+INFO (ISW003): Top module name is "top_spi2apb_uart".
+[INFO (HIER-8002)] ../rtl/top_spi2apb_uart.v(135): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] ../rtl/spi2apb.v(28): compiling module 'spi2apb'
+[INFO (VERI-1018)] ../rtl/baud_rate_gen.v(3): compiling module 'baud_rate_gen'
+[INFO (VERI-1018)] ../rtl/uart_tx.v(3): compiling module 'uart_tx'
+[INFO (VERI-1018)] ../rtl/uart_rx.v(3): compiling module 'uart_rx'
+[INFO (VERI-1018)] ../rtl/apb_uart.v(3): compiling module 'apb_uart'
+[INFO (VERI-1018)] ../rtl/top_spi2apb_uart.v(29): compiling module 'top_spi2apb_uart'
+INFO (INL208): Elaboration synthesis summary:
+  Number of synthesized netlists          6 (0 packages)
+  Single run mode                         On
+  Pipeline                                On (6 pipelined netlists)
+  Late hierarchical reference connection  On
+  Number of analyzed Verilog modules      6 (6 synthesized)
+  Number of analyzed VHDL entities        0 (0 synthesized)
+  Advanced Incremental run mode           Off
+INFO (INL003): Clearing all state information (assumes, stopats, and so forth).
+top_spi2apb_uart
+[<embedded>] % clock clk
+[<embedded>] % reset -expression {!rst_n}
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst_n".
+[<embedded>] % check_superlint -extract
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (ISIM006): Running simulation: {mode = single, probe = all}.
+INFO (IRS024): Reset iterations 0 to 4 analyzed.
+INFO (ISIM008): Simulation is processing trace data. Total number of nets in analysis 2520.
+INFO (IRS018): Reset analysis simulation executed for 3 iterations. Assigned values for 260 of 260 design flops, 0 of 0 design latches, 143 of 143 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (ISL018): Started adding FE messages
+INFO (ISL018): Finished adding FE messages
+INFO (ISL018): Started generating formal checks
+INFO (ISL009): Started detection of CAS_NO_UNIQ, CAS_NO_PRIO, IFC_NO_UNIQ checks
+INFO (ISL015): Extracted 0 properties of CAS_NO_UNIQ, CAS_NO_PRIO, IFC_NO_UNIQ
+INFO (ISL009): Started detection of ASG_AR_OVFL, ARY_IS_OOBI, EXP_AR_OVFL, ASG_IS_OVFL, EXP_IS_DVBZ checks
+INFO (ISL014): Started extracting properties for ASG_AR_OVFL, ARY_IS_OOBI, EXP_AR_OVFL, ASG_IS_OVFL, EXP_IS_DVBZ checks
+INFO (ISL015): Extracted 18 properties of ASG_AR_OVFL, ARY_IS_OOBI, EXP_AR_OVFL, ASG_IS_OVFL, EXP_IS_DVBZ
+INFO (ISL009): Started detection of BLK_NO_RCHB checks
+INFO (ISL015): Extracted 139 properties of BLK_NO_RCHB
+INFO (ISL009): Started detection of BUS_IS_CONT, BUS_IS_FLOT checks
+INFO (ISL014): Started extracting properties for BUS_IS_CONT, BUS_IS_FLOT checks
+INFO (ISL015): Extracted 0 properties of BUS_IS_CONT, BUS_IS_FLOT
+INFO (ISL018): Finished generating formal checks
+INFO (ISL018): Started grouping violations
+INFO (ISL018): Finished grouping violations
+157
+[<embedded>] % check_superlint -report -file reports/superlint_report.txt -force
+[<embedded>] % exit
+INFO (IPL005): Received request to exit from the console.
+INFO (IPL018): The peak resident set memory use for this session was 0.343 GB.
+INFO (IPL014): Waiting for the Tcl-thread to exit.
+INFO (IPL015): The Tcl-thread exited with status 0.
+INFO (IPL016): Exiting the analysis session with status 0.

@@ -1,0 +1,29 @@
+                     *****************************************************
+                     **                                                 **
+                     **                L V S  R E P O R T               **
+                     **                                                 **
+                     *****************************************************
+
+
+Report File Name         : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep
+ERC Summary File         : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.sum
+LVS Comparison Report    : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep.cls
+LVS Find Shorts Report   : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep.shorts
+Layout Name              : /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds ("top_spi2apb_uart")
+User Name                : viethung_k67
+Creation Time            : Tue Dec 15 17:16:58 2026
+Current directory        : /home/viethung_k67/Desktop/uart2/signoff_pegasus
+Pegasus version          : 24.11-s021
+
+
+                     *****************************************************
+                     **                                                 **
+                     **            D E V E X T  R E P O R T             **
+                     **                                                 **
+                     *****************************************************
+
+
+    LVS_FIND_SHORTS  -cell primary
+    LVS_FIND_SHORTS result file "/home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep.shorts"
+
+

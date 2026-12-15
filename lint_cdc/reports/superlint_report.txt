@@ -1,0 +1,50 @@
+**************************************************
+  Title: Jasper(TM) - Superlint Violation Report  
+**************************************************
+
+  Date: Dec 14 23:38:27 +07 2026  
+  Tool Version: 2025.03p001 64 bits  
+  Top Module: top_spi2apb_uart  
+
+
+********************************************************************************************
+      Section 1: All Domains
+********************************************************************************************
+---------------------------------------------------------------------------------------------
+ Category                          | Number of Messages | Info | Warnings | Errors | Waived 
+---------------------------------------------------------------------------------------------
+  CDC_CONFIGURATION                   0                    0      0          0        0      
+  CDC_SYNCHRONIZATION                 0                    0      0          0        0      
+  CDC_CONVERGENCE                     0                    0      0          0        0      
+  CDC_FUNCTIONAL                      0                    0      0          0        0      
+  CDC_METASTABILITY                   0                    0      0          0        0      
+  RST_SYNCHRONIZATION                 0                    0      0          0        0      
+  RST_CONFIGURATION                   0                    0      0          0        0      
+  HIER_CONSISTENCY                    0                    0      0          0        0      
+  ELABORATE                           0                    0      0          0        0      
+  FILEFORMAT                          0                    0      0          0        0      
+  CODINGSTYLE                         0                    0      0          0        0      
+  SIM_SYNTH                           0                    0      0          0        0      
+  SYNTHESIS                           0                    0      0          0        0      
+  STRUCTURAL                          0                    0      0          0        0      
+  BLACKBOX                            0                    0      0          0        0      
+  DFT_FUNCTIONAL                      0                    0      0          0        0      
+  AUTO_FORMAL_OVERFLOW                0                    0      0          0        0      
+  AUTO_FORMAL_BUS                     0                    0      0          0        0      
+  AUTO_FORMAL_IF_CASE                 0                    0      0          0        0      
+  AUTO_FORMAL_COMBO_LOOP              0                    0      0          0        0      
+  AUTO_FORMAL_DEAD_CODE               0                    0      0          0        0      
+  AUTO_FORMAL_FSM_DEADLOCK_LIVELOCK   0                    0      0          0        0      
+  AUTO_FORMAL_FSM_REACHABILITY        0                    0      0          0        0      
+  AUTO_FORMAL_OUT_OF_BOUND_INDEXING   0                    0      0          0        0      
+  AUTO_FORMAL_SIGNALS                 0                    0      0          0        0      
+  AUTO_FORMAL_X_ASSIGNMENT            0                    0      0          0        0      
+  AUTO_FORMAL_ASSERTION_CODING        0                    0      0          0        0      
+  ANALYZE                             0                    0      0          0        0      
+  BBOX                                0                    0      0          0        0      
+
+
+********************************************************************************************
+
+
+

@@ -1,0 +1,43 @@
+**************************************************************************
+*** Pegasus DRC SUMMARY
+***
+Execute on Date/Time    : 2026-12-15 17:15:57
+Pegasus VERSION         : 24.11-s021
+Rule Deck Path          : /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_DRC/sky130_data_integrity.v002.pvl
+Rule Deck Title         :
+Layout System           : GDSII
+Layout Path             : /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds
+Current Directory       : /home/viethung_k67/Desktop/uart2/signoff_pegasus
+User Name               : viethung_k67
+Maximum Results         : 1000
+Maximum Result Vertices : 4096
+Layout Depth            : ALL
+Text Depth              : 0
+Summary File            : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_integrity.sum
+Geometry Flagging       : ACUTE = NO ANGLED = NO SKEW = NO OFFGRID = NO NONSIMPLE POLYGON = NO NONSIMPLE PATH = NO
+Keep Empty Checks       : YES
+Excluded Cells          :
+Layout Primary Cell     : top_spi2apb_uart
+ASCII DRC Error Report  : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_integrity.db
+DRC Results Database    :
+--------------------------------------------------------------------------------
+--- RUNNING TIME WARNINGS
+---
+--------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+--------------------------------------------------------------------------------
+--- WARNINGS FROM FLAG STATEMENT
+---
+--------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK data_integrity ............................... Total Result          1 (         1)
+--------------------------------------------------------------------------------
+--- SUMMARY
+---
+Total CPU Time                    : 2(s)
+Total Real Time                   : 17(s)
+Total Original Geometry           : 0 (0)
+Total DRC RuleChecks              : 1
+Total DRC Results                 : 1 (1)

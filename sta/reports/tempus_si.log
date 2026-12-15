@@ -1,0 +1,339 @@
+
+Cadence Tempus(TM) Timing Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.14-s089_1, built Fri Mar 7 10:32:07 PST 2025
+Options:	-no_gui -batch -files tempus_sta.tcl 
+Date:		Tue Dec 15 17:09:53 2026
+Host:		edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*AMD EPYC 7402 24-Core Processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[17:09:53.444361] Configured Lic search path (23.02-s006): 5280@192.168.32.10
+
+		tpsxl	Tempus Timing Signoff Solution XL	23.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (773 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_45852_160b9d3c-0979-4807-bab2-80b7f72324b0_gFC8D3'.
+#@ Processing -files option
+Sourcing tcl/tk file 'tempus_sta.tcl' ...
+Scheduling mmmc view definition file(s) 'tempus_mmmc.tcl' to be loaded when the set_top_module command is issued
+Scheduling netlist file(s) '../physical_design/outputs/top_spi2apb_uart_layout.v' to be loaded when the set_top_module command is issued
+#% Begin Load MMMC data ... (date=12/15 17:10:16, mem=1432.7M)
+Number of views requested 2 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=12/15 17:10:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=1433.6M, current mem=1433.6M)
+Loading view definition file from tempus_mmmc.tcl
+Starting library reading in 'Multi-threaded flow' (with '8' threads)
+Reading   timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ss_1.62_125_nldm.lib.
+Read 109 cells in library sky130_ss_1.62_125.
+Reading   timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ff_1.98_0_nldm.lib.
+Read 109 cells in library sky130_ff_1.98_0.
+Library reading multithread flow ended.
+*** End library_loading (cpu=0.04min, real=0.02min, mem=210.0M, fe_cpu=0.43min, fe_real=0.40min, fe_mem=1808.8M) ***
+#% Begin Load netlist data ... (date=12/15 17:10:17, mem=1447.2M)
+*** Begin netlist parsing (mem=1808.8M) ***
+Reading verilog netlist '../physical_design/outputs/top_spi2apb_uart_layout.v'
+
+*** Memory Usage v#2 (Current mem = 2144.820M, initial mem = 828.395M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=2144.8M) ***
+#% End Load netlist data ... (date=12/15 17:10:17, total cpu=0:00:00.6, real=0:00:00.0, peak res=1596.5M, current mem=1588.5M)
+Set top cell to top_spi2apb_uart.
+Building hierarchical netlist for Cell top_spi2apb_uart ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 242 modules.
+** info: there are 1206 stdCell insts.
+** info: there are 1206 stdCell insts with at least one signal pin.
+
+*** Memory Usage v#2 (Current mem = 2454.836M, initial mem = 828.395M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started for TopCell top_spi2apb_uart 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_ss_rcworst
+    RC-Corner Name        : rc_rcworst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+ 
+ Analysis View: view_ss_cworst
+    RC-Corner Name        : rc_cworst
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+ 
+ Analysis View: view_ff_rcbest
+    RC-Corner Name        : rc_rcbest
+    RC-Corner Index       : 2
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+ 
+ Analysis View: view_ff_cbest
+    RC-Corner Name        : rc_cbest
+    RC-Corner Index       : 3
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Multithreaded Timing Analysis is initialized with 8 threads
+
+Reading timing constraints file '../physical_design/outputs/top_spi2apb_uart_layout.sdc' ...
+Current (total cpu=0:00:27.7, real=0:00:26.0, peak res=2338.6M, current mem=2338.6M)
+top_spi2apb_uart
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2372.2M, current mem=2372.2M)
+Current (total cpu=0:00:27.8, real=0:00:26.0, peak res=2372.2M, current mem=2372.2M)
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX16 BUFX2 BUFX4 BUFX8 CLKBUFX2 CLKBUFX4 CLKBUFX8
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX4 CLKINVX8 INVX1 INVX16 INVX2 INVX8 INVX4
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY4X4 DLY2X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+
+SPEF files for RC Corner rc_rcworst:
+Top-level spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz'.
+
+SPEF files for RC Corner rc_cworst:
+Top-level spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz'.
+
+SPEF files for RC Corner rc_rcbest:
+Top-level spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz'.
+
+SPEF files for RC Corner rc_cbest:
+Top-level spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz'.
+Start spef parsing (MEM=3349.7).
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 10 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 10 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 20 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 20 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 30 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 30 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 40 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 50 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 60 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 40 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 70 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz' reading completed:: 80 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 50 %
+The SPEF file, '../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz', has encountered the error/warning message(s) during its reading.
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 60 %
+**WARN: (SPEF-1152):	Net 'ui_in[7] ( having pins ui_in[7] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'ui_in[6] ( having pins ui_in[6] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'ui_in[5] ( having pins ui_in[5] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[7] ( having pins uio_in[7] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[6] ( having pins uio_in[6] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[5] ( having pins uio_in[5] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[4] ( having pins uio_in[4] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[3] ( having pins uio_in[3] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[2] ( having pins uio_in[2] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[1] ( having pins uio_in[1] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[0] ( having pins uio_in[0] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'ena ( having pins ena )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+SPEF file ../physical_design/outputs/top_spi2apb_uart_rcworst.spef.gz.
+Number of Resistors     : 17414
+Number of Ground Caps   : 15405
+Number of Coupling Caps : 1774
+
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 70 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz' reading completed:: 80 %
+The SPEF file, '../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz', has encountered the error/warning message(s) during its reading.
+**WARN: (SPEF-1152):	Net 'ui_in[7] ( having pins ui_in[7] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'ui_in[6] ( having pins ui_in[6] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'ui_in[5] ( having pins ui_in[5] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[7] ( having pins uio_in[7] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[6] ( having pins uio_in[6] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[5] ( having pins uio_in[5] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[4] ( having pins uio_in[4] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (SPEF-1152):	Net 'uio_in[3] ( having pins uio_in[3] )' is not fully specified as per its connectivity in design netlist. Missing ports have been added to the net using low RC values. The timing accuracy is not reliable for such nets.
+**WARN: (EMS-27):	Message (SPEF-1152) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+SPEF file ../physical_design/outputs/top_spi2apb_uart_cworst.spef.gz.
+Number of Resistors     : 17414
+Number of Ground Caps   : 15405
+Number of Coupling Caps : 1774
+
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 10 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 20 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 30 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 40 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 10 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 50 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 60 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 20 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 70 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz' reading completed:: 80 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 30 %
+The SPEF file, '../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz', has encountered the error/warning message(s) during its reading.
+SPEF file ../physical_design/outputs/top_spi2apb_uart_rcbest.spef.gz.
+Number of Resistors     : 17414
+Number of Ground Caps   : 15405
+Number of Coupling Caps : 1774
+
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 40 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 50 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 60 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 70 %
+Spef file '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz' reading completed:: 80 %
+The SPEF file, '../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz', has encountered the error/warning message(s) during its reading.
+SPEF file ../physical_design/outputs/top_spi2apb_uart_cbest.spef.gz.
+Number of Resistors     : 17414
+Number of Ground Caps   : 15405
+Number of Coupling Caps : 1774
+
+End spef parsing (MEM=3394.7 CPU=0:00:00.9 REAL=0:00:01.0).
+155 nets are missing in SPEF file. The names of these nets are saved in ./rc_rcworst.missing_nets.rpt.
+155 nets are missing in SPEF file. The names of these nets are saved in ./rc_cworst.missing_nets.rpt.
+155 nets are missing in SPEF file. The names of these nets are saved in ./rc_rcbest.missing_nets.rpt.
+155 nets are missing in SPEF file. The names of these nets are saved in ./rc_cbest.missing_nets.rpt.
+AAE_INFO: switching setDelayCal -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+AAE_INFO: opIsDesignInPostRouteState() is 1
+AAE_INFO: deleting AAE DB in update_timing -full ...
+AAE DB initialization (MEM=2347.949219 CPU=0:00:00.0 REAL=0:00:00.0) 
+AAE_INFO: resetNetProps viewIdx 0 
+AAE_INFO: resetNetProps viewIdx 1 
+AAE_INFO: resetNetProps viewIdx 2 
+AAE_INFO: resetNetProps viewIdx 3 
+Starting SI iteration 1 using Infinite Timing Windows
+Start slew iteration 
+#################################################################################
+# Design Name: top_spi2apb_uart
+# Design Mode: 65nm
+# Analysis Mode: MMMC OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI On 
+#################################################################################
+Start delay calculation (fullDC) (8 T). (MEM=2418.32)
+End delay calculation. (MEM=2443.81 CPU=0:00:01.0 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2441.63 CPU=0:00:01.6 REAL=0:00:00.0)
+update aggressor slew in non distributed run
+End Slew iteration 
+Start delay calculation (fullDC) (8 T). (MEM=2441.57)
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  98.4 percent of the nets selected for SI analysis
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  98.4 percent of the nets selected for SI analysis
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  97.6 percent of the nets selected for SI analysis
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  97.6 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2552.18 CPU=0:00:02.9 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2552.18 CPU=0:00:02.9 REAL=0:00:01.0)
+esiiDumpWaveformsThread is successfull 1 
+Save waveform /tmp/ssv_tmpdir_45852_160b9d3c-0979-4807-bab2-80b7f72324b0_gFC8D3/.AAE_Mb1UkN/.AAE_45852_160b9d3c-0979-4807-bab2-80b7f72324b0/waveform.data in separate thread...
+Finish pthread dumping compressed waveforms.
+Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 2612.5M)
+Loading CTE timing window is completed (CPU = 0:00:00.1, REAL = 0:00:00.0, MEM = 2613.6M)
+Starting SI iteration 2
+Start delay calculation (fullDC) (8 T). (MEM=2640.48)
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ss_rcworst -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  4.6 percent of the nets selected for SI analysis
+Glitch Analysis: View view_ss_cworst -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ss_cworst -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  4.6 percent of the nets selected for SI analysis
+Glitch Analysis: View view_ff_rcbest -- Total Number of Nets Skipped = 0. 
+Glitch Analysis: View view_ff_rcbest -- Total Number of Nets Analyzed = 0. 
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  3.3 percent of the nets selected for SI analysis
+Glitch Analysis: View view_ff_cbest -- Total Number of Nets Skipped = 42. 
+Glitch Analysis: View view_ff_cbest -- Total Number of Nets Analyzed = 1520. 
+Total number of fetched objects 1451
+AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+AAE_INFO-618: Total number of nets in the design is 1531,  3.3 percent of the nets selected for SI analysis
+End delay calculation. (MEM=2660.63 CPU=0:00:00.8 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2654.71 CPU=0:00:01.1 REAL=0:00:01.0)
+Save and delete waveform data /tmp/ssv_tmpdir_45852_160b9d3c-0979-4807-bab2-80b7f72324b0_gFC8D3/.AAE_Mb1UkN/.AAE_45852_160b9d3c-0979-4807-bab2-80b7f72324b0/waveform.data ...
+Swap out waveforms (MEM=2631.44 CPU=0:00:00.0 REAL=0:00:00.0) 
+Finish pthread dumping timing data and compressed waveforms.
+
+Usage: report_noise [-help] [-bumpy_waveform] [-cell_type <string>] [-clock]
+                    [-delay {max min}] [-double_clocking] [-double_switching]
+                    [-exclude_failures] [-expand_virtual_attacker_bus]
+                    [-failure] [-format <string>] [-gui_victim_nets_file]
+                    [-histogram] [-level {vl vh vlu vho}]
+                    [-max_threshold <float>] [-merge] [-merge_dir <string>]
+                    [-nets <string>] [-output_file <string>]
+                    [-output_format {single_line multiple_line single_line_multi_line_attacker}]
+                    [-overshoot_undershoot] [-pins <string>]
+                    [-precision <integer>] [-quiet_nets]
+                    [-remove_status_row <string>]
+                    [-report_virtual_attacker_constituents]
+                    [-reverse_voltage_change_threshold <float>]
+                    [-skip_nets_or_pins_in_header] [-slack <float>]
+                    [-sort_by {noise receiver_peak slack cell_type incrDelay delay totDelay}]
+                    [-style {default extended}] [-threshold <float>]
+                    [-txtfile <string>] [-type <string>] [-view <string>] [ [ > | >> ] ]
+
+**ERROR: (IMPTCM-48):	"-out_file" is not a legal option for command "report_noise". Either the current option or an option prior to it is not specified correctly.
+
+Usage: report_noise [-help] [-bumpy_waveform] [-cell_type <string>] [-clock]
+                    [-delay {max min}] [-double_clocking] [-double_switching]
+                    [-exclude_failures] [-expand_virtual_attacker_bus]
+                    [-failure] [-format <string>] [-gui_victim_nets_file]
+                    [-histogram] [-level {vl vh vlu vho}]
+                    [-max_threshold <float>] [-merge] [-merge_dir <string>]
+                    [-nets <string>] [-output_file <string>]
+                    [-output_format {single_line multiple_line single_line_multi_line_attacker}]
+                    [-overshoot_undershoot] [-pins <string>]
+                    [-precision <integer>] [-quiet_nets]
+                    [-remove_status_row <string>]
+                    [-report_virtual_attacker_constituents]
+                    [-reverse_voltage_change_threshold <float>]
+                    [-skip_nets_or_pins_in_header] [-slack <float>]
+                    [-sort_by {noise receiver_peak slack cell_type incrDelay delay totDelay}]
+                    [-style {default extended}] [-threshold <float>]
+                    [-txtfile <string>] [-type <string>] [-view <string>] [ [ > | >> ] ]
+
+**ERROR: (IMPTCM-48):	"-out_file" is not a legal option for command "report_noise". Either the current option or an option prior to it is not specified correctly.
+**ERROR: (TAMODEL-314):	View : view_ss_rcworst is not active for Hold analysis mode. Use set_analysis_view command to make the view active for both setup and hold analysis.
+**ERROR: (TAMODEL-314):	View : view_ff_rcbest is not active for Setup analysis mode. Use set_analysis_view command to make the view active for both setup and hold analysis.
+=== TEMPUS 23.14 SI-AWARE MMMC STA + NOISE + ETM COMPLETED ===
+
+*** Memory Usage v#2 (Current mem = 4533.660M, initial mem = 828.395M) ***
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+ERROR     IMPTCM-48            2  "%s" is not a legal option for command "...
+WARNING   SPEF-1152           48  Net '%s' is not fully specified as per i...
+ERROR     TAMODEL-314          2  View : %s is not active for %s analysis ...
+*** Message Summary: 48 warning(s), 4 error(s)
+
+--- Ending "Tempus Timing Solution" (totcpu=0:00:40.6, real=0:00:34.0, mem=4533.7M) ---
+

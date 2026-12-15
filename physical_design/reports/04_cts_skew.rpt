@@ -1,0 +1,509 @@
+Clock tree timing engine global stage delay update for dc_ss_rcworst:setup.early...
+Clock tree timing engine global stage delay update for dc_ss_rcworst:setup.early done. (took cpu=0:00:00.1 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ss_rcworst:setup.late...
+Clock tree timing engine global stage delay update for dc_ss_rcworst:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ss_cworst:setup.early...
+Clock tree timing engine global stage delay update for dc_ss_cworst:setup.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ss_cworst:setup.late...
+Clock tree timing engine global stage delay update for dc_ss_cworst:setup.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ff_rcbest:hold.early...
+Clock tree timing engine global stage delay update for dc_ff_rcbest:hold.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ff_rcbest:hold.late...
+Clock tree timing engine global stage delay update for dc_ff_rcbest:hold.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ff_cbest:hold.early...
+Clock tree timing engine global stage delay update for dc_ff_cbest:hold.early done. (took cpu=0:00:00.0 real=0:00:00.0)
+Clock tree timing engine global stage delay update for dc_ff_cbest:hold.late...
+Clock tree timing engine global stage delay update for dc_ff_cbest:hold.late done. (took cpu=0:00:00.0 real=0:00:00.0)
+
+Skew Group Structure:
+=====================
+
+------------------------------------------------------------------
+Skew Group     Sources    Constrained Sinks    Unconstrained Sinks
+------------------------------------------------------------------
+clk/cm_func       1              214                    0
+------------------------------------------------------------------
+
+Skew Group Summary:
+===================
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Timing Corner                Skew Group     ID Target    Min ID    Max ID    Avg ID    Std.Dev. ID    Skew Target Type    Skew Target    Skew     Skew window occupancy
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+dc_ss_rcworst:setup.early    clk/cm_func        -        0.443     0.464     0.456        0.006       ignored                  -         0.021              -
+dc_ss_rcworst:setup.late     clk/cm_func    none         0.460     0.481     0.472        0.006       explicit             0.150         0.022    100% {0.460, 0.481}
+dc_ss_cworst:setup.early     clk/cm_func        -        0.449     0.469     0.461        0.006       ignored                  -         0.020              -
+dc_ss_cworst:setup.late      clk/cm_func        -        0.465     0.486     0.477        0.006       ignored                  -         0.021              -
+dc_ff_rcbest:hold.early      clk/cm_func        -        0.170     0.178     0.175        0.003       ignored                  -         0.009              -
+dc_ff_rcbest:hold.late       clk/cm_func        -        0.176     0.185     0.181        0.003       ignored                  -         0.010              -
+dc_ff_cbest:hold.early       clk/cm_func        -        0.170     0.179     0.175        0.003       ignored                  -         0.009              -
+dc_ff_cbest:hold.late        clk/cm_func        -        0.176     0.186     0.182        0.003       ignored                  -         0.011              -
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+* - indicates that target was not met.
+
+Skew Group Min/Max path pins:
+=============================
+
+--------------------------------------------------------------------------------
+Timing Corner                Skew Group     Min ID    PathID    Max ID    PathID
+--------------------------------------------------------------------------------
+dc_ss_rcworst:setup.early    clk/cm_func    0.443        1      0.464        2
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ss_rcworst:setup.late     clk/cm_func    0.460        3      0.481        4
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ss_cworst:setup.early     clk/cm_func    0.449        5      0.469        6
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ss_cworst:setup.late      clk/cm_func    0.465        7      0.486        8
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ff_rcbest:hold.early      clk/cm_func    0.170        9      0.178       10
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ff_rcbest:hold.late       clk/cm_func    0.176       11      0.185       12
+-    min u_apb_uart_u_baud_cnt_reg[6]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ff_cbest:hold.early       clk/cm_func    0.170       13      0.179       14
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_mosi_sync_reg[0]/CK
+dc_ff_cbest:hold.late        clk/cm_func    0.176       15      0.186       16
+-    min u_apb_uart_u_baud_cnt_reg[7]/CK
+-    max u_spi2apb_sclk_sync_reg[0]/CK
+--------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_rcworst:setup.early, min clock_path:
+===================================================================
+
+PathID    : 1
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     : 0.443
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.190   0.190   0.134  0.099  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.190   0.134  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.252   0.443   0.126  0.088  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.443   0.126  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_rcworst:setup.early, max clock_path:
+===================================================================
+
+PathID    : 2
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_tx_cts_meta_reg/CK
+Delay     : 0.464
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.190   0.190   0.134  0.099  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.003   0.193   0.134  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.270   0.462   0.149  0.108  (50.140,51.060)     2.760     30    
+u_apb_uart_u_tx_cts_meta_reg/CK
+-     DFFSRX1   rise   0.002   0.464   0.149  -      (16.560,49.220)    35.420   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_rcworst:setup.late, min clock_path:
+==================================================================
+
+PathID    : 3
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     : 0.460
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.198   0.198   0.145  0.099  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.198   0.145  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.261   0.459   0.130  0.088  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.460   0.130  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_rcworst:setup.late, max clock_path:
+==================================================================
+
+PathID    : 4
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_tx_cts_meta_reg/CK
+Delay     : 0.481
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.198   0.198   0.145  0.099  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.003   0.201   0.145  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.278   0.479   0.154  0.108  (50.140,51.060)     2.760     30    
+u_apb_uart_u_tx_cts_meta_reg/CK
+-     DFFSRX1   rise   0.002   0.481   0.154  -      (16.560,49.220)    35.420   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_cworst:setup.early, min clock_path:
+==================================================================
+
+PathID    : 5
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     : 0.449
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.193   0.193   0.136  0.101  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.193   0.136  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.255   0.448   0.129  0.090  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.449   0.129  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_cworst:setup.early, max clock_path:
+==================================================================
+
+PathID    : 6
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_cs_n_sync_reg[0]/CK
+Delay     : 0.469
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.193   0.193   0.136  0.101  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.195   0.136  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.273   0.468   0.152  0.110  (50.140,51.060)     2.760     30    
+u_spi2apb_cs_n_sync_reg[0]/CK
+-     DFFSRX1   rise   0.001   0.469   0.152  -      (12.880,46.460)    41.860   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_cworst:setup.late, min clock_path:
+=================================================================
+
+PathID    : 7
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     : 0.465
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.201   0.201   0.147  0.101  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.201   0.147  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.263   0.464   0.133  0.090  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.465   0.133  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ss_cworst:setup.late, max clock_path:
+=================================================================
+
+PathID    : 8
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_cs_n_sync_reg[0]/CK
+Delay     : 0.486
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.015  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.201   0.201   0.147  0.101  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.203   0.147  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.281   0.485   0.157  0.110  (50.140,51.060)     2.760     30    
+u_spi2apb_cs_n_sync_reg[0]/CK
+-     DFFSRX1   rise   0.001   0.486   0.157  -      (12.880,46.460)    41.860   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_rcbest:hold.early, min clock_path:
+=================================================================
+
+PathID    : 9
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     : 0.170
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.077   0.077   0.053  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.077   0.053  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.092   0.169   0.052  0.079  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.170   0.052  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_rcbest:hold.early, max clock_path:
+=================================================================
+
+PathID    : 10
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_sclk_sync_reg[0]/CK
+Delay     :  0.178
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.077   0.077   0.053  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.078   0.053  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.099   0.177   0.061  0.097  (50.140,51.060)     2.760     30    
+u_spi2apb_sclk_sync_reg[0]/CK
+-     DFFRX1    rise   0.001   0.178   0.061  -      (17.940,32.660)    50.600   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_rcbest:hold.late, min clock_path:
+================================================================
+
+PathID    : 11
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[6]/CK
+Delay     :  0.176
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.080   0.080   0.057  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.080   0.057  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.095   0.175   0.054  0.079  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[6]/CK
+-     DFFRX1    rise   0.001   0.176   0.054  -      (51.980,154.100)    5.980   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_rcbest:hold.late, max clock_path:
+================================================================
+
+PathID    : 12
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_cs_n_sync_reg[0]/CK
+Delay     :  0.185
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.080   0.080   0.057  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.082   0.057  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.103   0.184   0.064  0.097  (50.140,51.060)     2.760     30    
+u_spi2apb_cs_n_sync_reg[0]/CK
+-     DFFSRX1   rise   0.001   0.185   0.064  -      (12.880,46.460)    41.860   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_cbest:hold.early, min clock_path:
+================================================================
+
+PathID    : 13
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     :  0.170
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.076   0.077   0.053  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.077   0.053  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.092   0.169   0.052  0.079  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.170   0.052  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_cbest:hold.early, max clock_path:
+================================================================
+
+PathID    : 14
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_cs_n_sync_reg[0]/CK
+Delay     :  0.179
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.076   0.077   0.053  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.079   0.053  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.099   0.177   0.062  0.097  (50.140,51.060)     2.760     30    
+u_spi2apb_cs_n_sync_reg[0]/CK
+-     DFFSRX1   rise   0.002   0.179   0.062  -      (12.880,46.460)    41.860   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_cbest:hold.late, min clock_path:
+===============================================================
+
+PathID    : 15
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_apb_uart_u_baud_cnt_reg[7]/CK
+Delay     :  0.176
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.079   0.080   0.057  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00008/A
+-     CLKBUFX8  rise   0.000   0.080   0.057  -      (46.000,153.180)    5.980   -       
+CTS_ccl_a_buf_00008/Y
+-     CLKBUFX8  rise   0.095   0.175   0.055  0.079  (47.840,152.260)    2.760     24    
+u_apb_uart_u_baud_cnt_reg[7]/CK
+-     DFFRX1    rise   0.001   0.176   0.055  -      (44.160,156.860)    8.280   -       
+-----------------------------------------------------------------------------------------------
+
+Timing for timing corner dc_ff_cbest:hold.late, max clock_path:
+===============================================================
+
+PathID    : 16
+Path type : skew group clk/cm_func (path 1 of 1)
+Start     : clk
+End       : u_spi2apb_sclk_sync_reg[0]/CK
+Delay     :  0.186
+
+-----------------------------------------------------------------------------------------------
+Name  Lib cell  Event  Incr   Arrival  Slew   Cap    Location          Distance  Fanout  Status
+                       (ns)   (ns)     (ns)   (pF)                     (um)              
+-- Clockpath trace ----------------------------------------------------------------------------
+clk
+-     -         rise   -       0.000   0.003  0.012  (0.000,156.400)   -            1    
+CTS_ccl_a_buf_00009/A
+-     CLKBUFX8  rise   0.000   0.000   0.003  -      (39.100,153.180)   42.320   -       
+CTS_ccl_a_buf_00009/Y
+-     CLKBUFX8  rise   0.079   0.080   0.057  0.083  (40.940,152.260)    2.760      9    
+CTS_ccl_a_buf_00003/A
+-     CLKBUFX8  rise   0.002   0.082   0.057  -      (51.980,50.140)   113.160   -       
+CTS_ccl_a_buf_00003/Y
+-     CLKBUFX8  rise   0.102   0.184   0.065  0.097  (50.140,51.060)     2.760     30    
+u_spi2apb_sclk_sync_reg[0]/CK
+-     DFFRX1    rise   0.002   0.186   0.065  -      (17.940,32.660)    50.600   -       
+-----------------------------------------------------------------------------------------------
+
+

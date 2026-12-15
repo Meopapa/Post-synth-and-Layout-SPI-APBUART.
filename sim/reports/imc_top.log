@@ -1,0 +1,6 @@
+*I,imc.tool.cov.version.diff: "There is a difference between the IMC tool version 23.09 and the coverage version 24.09-s013"
+IMC(64): 23.09-s002: (c) Copyright 1995-2024 Cadence Design Systems Inc - Simulator version: command - Coverage engine version: 24.09-s013
+Starting batch mode
+*I,RUNLD: Successfully loaded run /home/viethung_k67/Desktop/uart2/sim/cov_work_top/scope/top_spi2apb_uart.
+*W,REPDEP: This is a legacy report and no future enhancement is planned for this report. It is recommended that you use the 'report_metrics' command and generate a dynamic report.
+*E,TCLERR: bad value "block:branch:fsm:toggle": should be overall|all|code|fsm|functional|block|expression|toggle|state|transition|arc|covergroup|assertion.

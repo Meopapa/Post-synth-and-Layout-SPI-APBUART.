@@ -1,0 +1,410 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-stylus -batch -files innovus_pnr.tcl -log innovus_pnr.log 
+Date:		Mon Dec 14 23:44:48 2026
+Host:		edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*AMD EPYC 7402 24-Core Processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[23:44:48.445897] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+**WARN: (IMPSYT-1507):	The display is invalid and will start in no window mode
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_36829_edabk_viethung_k67_7beUds.
+
+Change the soft stacksize limit to 0.2%RAM (773 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+[INFO] Loading Pegasus 24.11 fill procedures
+**WARN: Tk package not loaded. The Pegasus fill DRC monitor is disabled.
+#@ Processing -files option
+@innovus 1> source innovus_pnr.tcl
+#@ Begin verbose source (pre): source innovus_pnr.tcl
+@file 1: # =============================================================================
+@file 2: # File: physical_design/innovus_pnr.tcl
+@file 3: # Tool: Cadence Innovus 21.19 (-stylus CUI)
+@file 4: # Design: top_spi2apb_uart on SKY130 (sky130_scl_9T_0.0.3) â Non-DFT, Option 5A
+@file 5: # Steps 8-12 (PDF): Floorplan, PDN, Placement, CTS, Routing, Hold/ECO, Filler,
+@file 6: #                   DRC/Connectivity/Antenna, Multi-Corner RC Extraction
+@file 7: # =============================================================================
+@file 8:
+@file 9: set DESIGN "top_spi2apb_uart"
+@@file 10: set_multi_cpu_usage -local_cpu 8
+@@file 11: set_db design_process_node 130
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+@@file 12: set_db init_power_nets  {VDD}
+@@file 13: set_db init_ground_nets {VSS}
+@file 14:
+@file 15: # 1. Init Design (.tlef MUST be first before .lef!)
+@@file 16: read_mmmc     mmmc.tcl
+#@ Begin verbose source mmmc.tcl (pre)
+@file 1: # =============================================================================
+@file 2: # File: physical_design/mmmc.tcl
+@file 3: # Design: top_spi2apb_uart (SKY130 sky130_scl_9T_0.0.3)
+@file 4: # Multi-Mode Multi-Corner: 3 PVT corners (SS/TT/FF) x 5 RC corners
+@file 5: # =============================================================================
+@file 6:
+@file 7: # 1. Library Sets (SS / TT / FF)
+@@file 8: create_library_set -name lib_ss -timing {../pdk/lib/sky130_ss_1.62_125_nldm.lib}
+@@file 9: create_library_set -name lib_tt -timing {../pdk/lib/sky130_tt_1.8_25_nldm.lib}
+@@file 10: create_library_set -name lib_ff -timing {../pdk/lib/sky130_ff_1.98_0_nldm.lib}
+@file 11:
+@file 12: # 2. Timing Conditions
+@@file 13: create_timing_condition -name tc_ss -library_sets {lib_ss}
+@@file 14: create_timing_condition -name tc_tt -library_sets {lib_tt}
+@@file 15: create_timing_condition -name tc_ff -library_sets {lib_ff}
+@file 16:
+@file 17: # 3. Multi-Corner RC (Quantus qrcTechFile + industrial R/C/Cc scaling & corner T)
+@file 18: set QRC_FILE "../pdk/qrc/qrcTechFile"
+@file 19:
+@@file 20: create_rc_corner -name rc_rcworst -T 125 -qrc_tech $QRC_FILE \
+    -pre_route_res 1.15 -post_route_res 1.15 \
+    -pre_route_cap 1.15 -post_route_cap 1.15 \
+    -post_route_cross_cap 1.15 -pre_route_clock_res 0 -pre_route_clock_cap 0
+@file 24:
+@@file 25: create_rc_corner -name rc_cworst -T 125 -qrc_tech $QRC_FILE \
+    -pre_route_res 0.85 -post_route_res 0.85 \
+    -pre_route_cap 1.20 -post_route_cap 1.20 \
+    -post_route_cross_cap 1.20 -pre_route_clock_res 0 -pre_route_clock_cap 0
+@file 29:
+@@file 30: create_rc_corner -name rc_typ -T 25 -qrc_tech $QRC_FILE \
+    -pre_route_res 1.00 -post_route_res 1.00 \
+    -pre_route_cap 1.00 -post_route_cap 1.00 \
+    -post_route_cross_cap 1.00 -pre_route_clock_res 0 -pre_route_clock_cap 0
+@file 34:
+@@file 35: create_rc_corner -name rc_cbest -T 0 -qrc_tech $QRC_FILE \
+    -pre_route_res 1.15 -post_route_res 1.15 \
+    -pre_route_cap 0.85 -post_route_cap 0.85 \
+    -post_route_cross_cap 0.85 -pre_route_clock_res 0 -pre_route_clock_cap 0
+@file 39:
+@@file 40: create_rc_corner -name rc_rcbest -T 0 -qrc_tech $QRC_FILE \
+    -pre_route_res 0.85 -post_route_res 0.85 \
+    -pre_route_cap 0.85 -post_route_cap 0.85 \
+    -post_route_cross_cap 0.85 -pre_route_clock_res 0 -pre_route_clock_cap 0
+@file 44:
+@file 45: # 4. Delay Corners
+@@file 46: create_delay_corner -name dc_ss_rcworst -timing_condition {tc_ss} -rc_corner rc_rcworst
+@@file 47: create_delay_corner -name dc_ss_cworst  -timing_condition {tc_ss} -rc_corner rc_cworst
+@@file 48: create_delay_corner -name dc_tt_typ     -timing_condition {tc_tt} -rc_corner rc_typ
+@@file 49: create_delay_corner -name dc_ff_cbest   -timing_condition {tc_ff} -rc_corner rc_cbest
+@@file 50: create_delay_corner -name dc_ff_rcbest  -timing_condition {tc_ff} -rc_corner rc_rcbest
+@file 51:
+@file 52: # 5. Constraint Mode
+@@file 53: create_constraint_mode -name cm_func \
+    -sdc_files {../synthesis/outputs/top_spi2apb_uart_syn.sdc}
+@file 55:
+@file 56: # 6. Analysis Views
+@@file 57: create_analysis_view -name view_ss_rcworst -constraint_mode cm_func -delay_corner dc_ss_rcworst
+@@file 58: create_analysis_view -name view_ss_cworst  -constraint_mode cm_func -delay_corner dc_ss_cworst
+@@file 59: create_analysis_view -name view_tt         -constraint_mode cm_func -delay_corner dc_tt_typ
+@@file 60: create_analysis_view -name view_ff_cbest   -constraint_mode cm_func -delay_corner dc_ff_cbest
+@@file 61: create_analysis_view -name view_ff_rcbest  -constraint_mode cm_func -delay_corner dc_ff_rcbest
+@file 62:
+@@file 63: set_analysis_view \
+    -setup {view_ss_rcworst view_ss_cworst} \
+    -hold  {view_ff_rcbest  view_ff_cbest}
+#@ End verbose source mmmc.tcl
+Starting library reading in 'Multi-threaded flow' (with '8' threads)
+
+Threads Configured:8
+Reading lib_ss timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ss_1.62_125_nldm.lib.
+Read 109 cells in library sky130_ss_1.62_125.
+Library reading multithread flow ended.
+Starting library reading in 'Multi-threaded flow' (with '8' threads)
+
+Threads Configured:8
+Reading lib_ff timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ff_1.98_0_nldm.lib.
+Read 109 cells in library sky130_ff_1.98_0.
+Library reading multithread flow ended.
+@@file 17: read_physical -lef {../pdk/lef/sky130_scl_9T.tlef ../pdk/lef/sky130_scl_9T.lef}
+
+Loading LEF file ../pdk/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file ../pdk/lef/sky130_scl_9T.lef ...
+**WARN: (IMPLF-108):	There is no overlap layer defined in any LEF file
+so you are unable to create rectilinear partition in a hierarchical flow.
+Set DBUPerIGU to M2 pitch 460.
+**WARN: (IMPLF-201):	Pin 'ECK' in macro 'ICGX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QN' in macro 'TLATSRX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q' in macro 'TLATSRX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QN' in macro 'TLATX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q' in macro 'TLATX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TIELO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TIEHI' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'OAI222X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NAND2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NAND4X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NOR3X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'AOI22X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY1X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'CLKXOR2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'AOI21X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY2X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY4X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'MX2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'MX4X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TBUFX4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+@@file 18: read_netlist  ../synthesis/outputs/${DESIGN}_syn.v -top ${DESIGN}
+#% Begin Load netlist data ... (date=12/14 23:45:10, mem=703.5M)
+*** Begin netlist parsing (mem=1004.9M) ***
+Created 109 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '../synthesis/outputs/top_spi2apb_uart_syn.v'
+
+*** Memory Usage v#1 (Current mem = 1004.945M, initial mem = 486.113M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1004.9M) ***
+#% End Load netlist data ... (date=12/14 23:45:10, total cpu=0:00:00.0, real=0:00:00.0, peak res=709.4M, current mem=709.4M)
+Set top cell to top_spi2apb_uart.
+Hooked 218 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_spi2apb_uart ...
+*** Netlist is unique.
+** info: there are 226 modules.
+** info: there are 1055 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1028.359M, initial mem = 486.113M) ***
+@@file 19: init_design
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 4 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Importing multi-corner technology file(s) for preRoute extraction...
+../pdk/qrc/qrcTechFile
+Generating auto layer map file.
+Completed (cpu: 0:00:01.7 real: 0:00:02.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_ss_rcworst
+    RC-Corner Name        : rc_rcworst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 1.15
+    RC-Corner PostRoute Res Factor        : 1.15 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 1.15 {1.15 1 1}
+    RC-Corner PostRoute XCap Factor       : 1.15 {1.15 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.15	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1.15 {1.15 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1.15 {1.15 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1.15 {1.15 1 1} 
+    RC-Corner Technology file: '../pdk/qrc/qrcTechFile'
+ 
+ Analysis View: view_ss_cworst
+    RC-Corner Name        : rc_cworst
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 1.2
+    RC-Corner PostRoute Res Factor        : 0.85 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 1.2 {1.2 1 1}
+    RC-Corner PostRoute XCap Factor       : 1.2 {1.2 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.2	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1.2 {1.2 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 0.85 {0.85 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1.2 {1.2 1 1} 
+    RC-Corner Technology file: '../pdk/qrc/qrcTechFile'
+ 
+ Analysis View: view_ff_rcbest
+    RC-Corner Name        : rc_rcbest
+    RC-Corner Index       : 2
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 0.85 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 0.85 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 0.85 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 0.85 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 0.85 {0.85 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 0.85 {0.85 1 1} 
+    RC-Corner Technology file: '../pdk/qrc/qrcTechFile'
+ 
+ Analysis View: view_ff_cbest
+    RC-Corner Name        : rc_cbest
+    RC-Corner Index       : 3
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 1.15 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 0.85 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 0.85 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 0.85 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1.15 {1.15 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 0.85 {0.85 1 1} 
+    RC-Corner Technology file: '../pdk/qrc/qrcTechFile'
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '../synthesis/outputs/top_spi2apb_uart_syn.sdc' ...
+Current (total cpu=0:00:24.7, real=0:00:25.0, peak res=1040.3M, current mem=1040.3M)
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../synthesis/outputs/top_spi2apb_uart_syn.sdc, Line 9).
+
+**WARN: (TCLCMD-1461):	Skipped unsupported command: set_units (File ../synthesis/outputs/top_spi2apb_uart_syn.sdc, Line 10).
+
+top_spi2apb_uart
+INFO (CTE): Reading of timing constraints file ../synthesis/outputs/top_spi2apb_uart_syn.sdc completed, with 2 WARNING
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1081.6M, current mem=1081.6M)
+Current (total cpu=0:00:24.8, real=0:00:25.0, peak res=1081.6M, current mem=1081.6M)
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX16 BUFX2 BUFX4 BUFX8 CLKBUFX2 CLKBUFX4 CLKBUFX8
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 INVX1 CLKINVX2 CLKINVX4 CLKINVX8 INVX16 INVX2 INVX4 INVX8
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified unusable delay cells: 4
+All delay cells are dont_use. Buffers will be used to fix hold violations.
+@file 20:
+@file 21: # Avoid problematic / unused cells (ICGX1 port mismatch, SDFF* non-DFT, TBUF*)
+@file 22: foreach pat {*ICGX1* *SDFF* *TBUF*} {
+    set c [get_db base_cells $pat]
+    if {[llength $c] > 0} {
+        set_db $c .dont_use true
+    }
+}
+@file 28:
+@@file 29: check_design -type all > reports/01_check_design.rpt
+@file 30:
+@file 31: # 2. Step 8: Floorplanning (Option 5A â Hard IP Macro, 70% initial density, 6 um ring margin)
+@@file 32: set_io_flow_flag 0
+@@file 33: create_floorplan -core_margins_by die -site CoreSite -core_density_size 1.0 0.70 6.0 6.0 6.0 6.0
+Adjusting coreMargin left    to finFet grid (PlacementGrid) : after adjusting :6.44
+Adjusting coreMargin bottom  to finFet grid (PlacementGrid) : after adjusting :6.44
+Adjusting coreMargin right   to finFet grid (PlacementGrid) : after adjusting :6.44
+Adjusting coreMargin top     to finFet grid (PlacementGrid) : after adjusting :6.44
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+@file 34:
+@file 35: # Place IO Pins on met2 (separated from met3/met4 power rings to avoid shorts)
+**ERROR: (IMPDBTCL-248):	'direction' is not a recognized object or attribute for object type 'string'. Update its value to match one of the 'string' attributes. Run 'help string' to get a list of all 'string' attributes.
+@file 36: set in_pins  [get_db ports -if {.direction == in}  .name]
+**ERROR: (IMPSE-110):	File 'innovus_pnr.tcl' line 36: errors out.
+#@ End verbose source innovus_pnr.tcl
+**ERROR: (IMPSYT-6692):	Invalid return code while executing 'innovus_pnr.tcl' was returned and script processing was stopped. Review the following error in 'innovus_pnr.tcl' then restart.
+Error info: innovus_pnr.tcl: 
+    while executing
+"get_db ports -if {.direction == in}  .name"
+    invoked from within
+"set in_pins  [get_db ports -if {.direction == in}  .name]"
+    (file "innovus_pnr.tcl" line 36)
+    invoked from within
+"::se_source_orig innovus_pnr.tcl"
+    ("uplevel" body line 1)
+    invoked from within
+"uplevel [concat ::se_source_orig $args]"
+    invoked from within
+"if {[::SE::source_verbose_file_state $file_name] == 1} {
+              ::SE::source_verbose_start $file_name
+              set st [uplevel [concat ::s..."
+    invoked from within
+"if {$useTclVerbose} {
+          # use tcl internal method
+          set st ""
+          if {[::SE::source_verbose_file_state $file_name] == 1} {
+     ..."
+    invoked from within
+"if {$largeFile == 1} {
+    if {$enableVerbose == 0 && [::SE::isEchoFile] == 1} {
+      $putCmd "Sourcing $file_name"
+    }
+    set st [uplevel [concat..."
+    (procedure "source" line 163)
+    invoked from within
+"source innovus_pnr.tcl"
+    invoked from within
+"::se::run_command_from_console "source innovus_pnr.tcl""
+    invoked from within
+"eval_novus {::se::run_command_from_console "source innovus_pnr.tcl"}"
+    (in namespace inscope "::" script line 1)
+    invoked from within
+"namespace inscope :: eval_novus "::se::run_command_from_console \"source $fileName\""".
+
+*** Memory Usage v#1 (Current mem = 2143.988M, initial mem = 486.113M) ***
+*** Message Summary: 1259 warning(s), 25 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:28.3, real=0:00:27.0, mem=2144.0M) ---

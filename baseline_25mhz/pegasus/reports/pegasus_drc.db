@@ -1,0 +1,8246 @@
+top_spi2apb_uart 1000
+nwell.sameNet
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Different voltage nwell should not be on the same net"
+m5.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm5/fill (GDS 59:28)) is not supported. Use met5/fill (GDS 72:99)"
+m4.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm4/waffleDrop (GDS 112:4) is not supported. Use met4/fill_block (GDS 71:98)"
+m4.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm4/fill (GDS 51:28) is not supported. Use met4/fill (GDS 71:99)"
+m3.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm3/waffleDrop (GDS 107:52) is not supported. Use met3/fill_block (GDS 70:98)"
+m2.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm2/fill (GDS 41:28) is not supported. Use met2/fill (GDS 69:99)"
+m1.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm1/fill (GDS 36:28) is not supported. Use met1/fill (GDS 68:99)"
+poly.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cp1m/fill (GDS 28:28) is not supported. Use poly/fill (GDS 66:99)"
+diff.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cfom/waffleDrop (GDS 22:24) is not supported. Use diff/fill_block (GDS 65:98)"
+m5.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of met5 to met5 blockage: 1.60 um"
+m4.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of met4 to met4 blockage: 0.30 um"
+m2.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of met2 to met2 blockage: 0.14 um"
+m1.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of met1 to met1 blockage: 0.14 um"
+li.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of li to li blockage: 0.17 um"
+li.3a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing of LI to LI inside areaid.ce: 0.140 um"
+li.1a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Width of LI inside areaid.ce: 0.140 um"
+rpm.11
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"rpm should not overlap or straddle pwbm"
+m3.block.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of met3 to met3 blockage: 0.30 um"
+hvdifftap.20
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of P+ tap to HV_nwell (Exempted for p+tap butting pwell.rs, rule exempted inside UHVI): 0.430 um"
+hvntm.6b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Space, no overlap, between p+_tap and hvntm along the diff-butting edge: 0.000 um"
+x.3a.hvntm
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  hvntm has non-45 degree edge "
+photo.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max width of photoDiode "
+nwell.2a.lv_uhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of LV_nwell to UHV_nwell: 2.5"
+x.19
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Lower left corner of the Seal Ring should be at origin (0,0)"
+varac.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between hvtp to Var_channel: 0.180 um"
+hvtr.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between hvtp to hvtr: 0.380 um"
+rpm.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between rpm and poly: 0.200 um"
+x.23c.met5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap met5"
+hvtp.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min width of hvtp: 0.380 um"
+rpm.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"rpm must enclose prec_resistor by atleast: 0.200 um"
+depmos.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max extension of de_pFet_source beyond nwell == 0.260"
+poly.15
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Poly must not overlap diff:rs (diff res)"
+capm.9b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"capm cannot overlap via2"
+poly.3a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Poly resistor must be covered by poly"
+depmos.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max spacing between de_pFet_drain and de_pFet_source == 1.190 um"
+poly.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min poly resistor width: 0.330 um"
+depmos.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_pFet_gate: 1.050 um" 
+difftap.1a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Minimum width of diff or tap inside areaid.ce: 0.140 um"
+hvnwell.8.uvh
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space/notch of UHV_nwell: 2.5"
+poly.9a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min poly resistor spacing to diff/tap: 0.480 um"
+tunm.6a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Tunm outside deep n-well is not allowed"
+tunm.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Extension of tunm beyond (poly and diff): 0.095 um"
+tunm.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of tunm: 0.410 um"
+hvdifftap.17
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"P+ Hdiff or Pdiff inside areaid:hvnwell must be enclosed by Hv_nwell by at least: 0.330 um"\n"  Rule exempted inside UHVI "
+tunm.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of tunm to tunm: 0.500 um"
+difftap.10b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of (n+) tap in areaid.ce by N-well: 0.150 um"
+difftap.8c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of adjacent sides of (p+) diffusion in areaid.ce by N-well: 0.180 um"
+difftap.5b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of tap inside areaid.ce butting and between diffusion: 0.380 um"
+lvtn.3b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of lvtn to pfet along the S/D direction: 0.235 um"
+lvtn.3a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Mim spacing of lvtn to gate. Rule exempted inside UHVI: 0.180 um"
+uhvi.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"dnwell cannot straddle UHVI"
+pwres.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max spacing of tap inside the pwell resistor to nwell == 0.220 um"
+ncm.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of P+diff within (areaid:esd AndNot areaid:diode) by Ncm: 0.180 um"
+x.3a.tunm
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  tunm has non-45 degree edge "
+ncm.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of ncm Holes: 0.265 sq um"
+hvtp.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of hvtp Holes: 0.265"
+lvtn.13
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of lvtn: 0.265 sq um"
+x.10.diff
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"res purpose layer for diff cannot overlap licon"
+lvtn.12
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between lvtn and (nwell inside areaid.ce): 0.380 um"
+difftap.8b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of (p+) diffusion in areaid.ce by N-well: 0.150 um"
+hvnwell.8.hv_uhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of HV_nwell to UHV_nwell: 2.5"
+lvtn.4b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of gate by lvtn. Rule exempted inside UHVI: 0.180 um"
+poly.2a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing of poly core gap: 0.16 um"\n"  (end-to-end spacing of poly in areaid.ce) "
+m3.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm3/fill (GDS 34:28) is not supported. Use met3/fill (GDS 70:99)"
+lvtn.14
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of lvtn Holes: 0.265 sq um"
+tunm.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min tunm area: 0.672 sq um"
+hvnwell.8.hv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space/notch of HV_nwell: 1.27"
+ncm.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of ncm: 0.380 um"
+vhvi.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Vhvi:dg cannot straddle VHVPoly"
+poly.9b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min poly resistor spacing to poly: 0.21" um
+x.moduleCut
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: Use of areaid.mt (moduleCut layer) is for SkyWater Technology only"
+x.23c.met2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap met2"
+hvntm.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of hvntm: 0.700 um"
+poly.5b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly in core (inside areaid.ce) to tap: 0.03 um"
+dnwell.3b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of dnwell in uhvi to dnwell outside uhvi < 12.0"
+denmos.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max spacing between de_nFet_drain and de_nFet_source == 1.585 um"
+dnwell.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of deep nwell: 3.000 um"
+x.23c.li1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap li1"
+hvdifftap.23
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Space between diff or tap outside Hvi and Hvi: 0.180 um" \n"  NOTE: possible false errors due to out-of-date DRM information"
+denmos.11
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between p+ tap and (nwell overlapping de_nFet_drain): 0.860 um"
+ncm.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space, no overlap, between ncm and (LVTN_gate) OR (diff containing lvtn): 0.230 um
+capm.1a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"capm without met3 is prohibited"
+dnwell.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Dnwell can not overlap pnp"
+capm.3c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min capm space: 0.84 um"
+dnwell.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Dnwell can not straddle areaid:substratecut"
+m2.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met2 cannot overlap met2 blockage"
+x.23c.poly
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap poly"
+li.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"li cannot overlap li blockage"
+diff.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cfom/fill (GDS 22:99) is not supported. Use diff/fill (GDS 65:99)"
+x.5.m3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - met3\\\'
+x.5.m2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - met2\\\'
+poly.4b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly in core (inside areaid.ce) to diff: 0.03 um"
+x.23c.met4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap met4"
+hvnwell.8.hv_vhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of HV_nwell to VHV_nwell: 2.0"
+dnwell.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing/notch between deep nwells. Rule exempt inside UHVI: 6.300 um"
+li.1c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Width of LI crossing areaid.ce border: 0.170 um"
+li.6b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min area of Li crossing areaid.ce border: 0.056 sq um"
+via3.1a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Al Flow - Two sizes of square via3 allowed inside areaid.mt: 0.200um and 0.800um"
+licon.15b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"poly_licon inside areaid.ce must be enclosed by npc by: 0.045 um"
+li.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"li res must fit exactly inside li drawing"
+lvtn.10
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of lvtn by (nwell not overlapping Var_channel) (exclude coincident edges): 0.380 um"
+x.3a.ncm
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  ncm has non-45 degree edge "
+licon.21
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"psdm overlapping (poly and licon) is prohibited inside areaid.ce"
+x.5.nwell
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - nwell\\\'
+licon.core
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: licon straddling areaid.ce (CORE)"
+vpp.9
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of capacitor:dg to nwell (not applicable for vpp_over_MOSCAP): 1.500 um"
+vhvi.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"VHVGate must overlap hvi:dg"	
+m4.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met4 res must fit exactly inside met4 drawing"
+dnwell.3a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of dwnell in v20 on same net < 2.5"
+li.fill.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cli1m/fill (GDS 56:28) is not supported. Use li/fill (GDS 67:99)"
+pad.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of hugePad NOT top_metal: 30000 sq um"\n" Adjust top_metal based on final process type"
+hvdifftap.19
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"N+ Htap must be enclosed by Hv_nwell by at least %c2%a2%c2%40%c2%a6Rule exempted inside UHVI: 0.330 um"
+x.5.li
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - LI\\\'
+x.3a.pad
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  pad has non-45 degree edge "
+hvtr.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of pfet by hvtr: 0.180 um"
+ncm.2a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of ncm to ncm: 0.380 um"\n"Manual merge ncm if space is below minimum"
+poly.1b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel length (poly width) for pfet overlapping lvtn: 0.350 um"\n"(exempt rule for dummy_poly in cells listed on Table H3)"
+hvntm.9
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Hvntm must not overlap areaid.ce"
+depmos.11
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between n+ tap and (nwell hole enclosing de_pFet_drain): 0.660 um"
+dnwell.3c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of dnwell in v20 to nwell outside v20 < 9.5"
+hvnwell.8.vhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space/notch of VHV_nwell: 2.0"
+ncm.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of ncm: 0.265 sq um"
+x.3a.hvtr
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  hvtr has non-45 degree edge "
+licon.2a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing of licon to licon: 0.165 um"\n"  For non-bar licon inside of areaid.ce "
+depmos.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of the de_pFet_drain: 0.170 um"
+x.prohibited.fuse
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: Use of the met4 fuse layer is prohibited"
+x.prohibited.target
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: Use of the fuse target layer is prohibited"
+poly.3b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min length of precision poly resistor: 0.66 um"
+m1.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met1 cannot overlap met1 blockage"
+x.5.diff
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - diff\\\'
+via1.1b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Three sizes of square Vias allowed inside areaid.mt: 0.150um, 0.230um and 0.280um"
+vhvi.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Vhvi:dg cannot straddle VHVSourceDrain"
+x.prBndry
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: prBoundary not allowed in IP"
+lvtn.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space lvtm to lvtm: 0.380 um"
+hvdifftap.18
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of N+ diff to HV_nwell (rule exempted inside UHVI): 0.430 um"
+x.pwell
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: pwell must connect by ptap at least once"
+hvdifftap.15a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of Hdiff to Hdiff: 0.300 um"
+m5.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met5 cannot overlap met5 blockage"
+ncm.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of P+diff by Ncm: 0.180 um"
+lvtn.9
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing, no overlap, between lvtn and hvtp: 0.380 um"
+hvtp.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of pfet by hvtp: 0.180 um"
+x.3a.capacitor
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  capacitor has non-45 degree edge "
+hvnwell.9
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"(Nwell overlapping hvi) must be enclosed by hvi"
+capm.3a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space between capm bottom plates: 1.2 um"
+dnwell.3d
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of dwnell in v20 not on same net < 12.0"
+tunm.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"tunm must be enclosed by areaid.ce"
+hvi.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of Hvi: 0.020 um"
+poly.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cp1m/waffleDrop (GDS 33:24) is not supported. Use poly/fill_block (GDS 66:98)"
+ncm.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space, no overlap, between ncm and nfet: 0.200 um"
+dnwell.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+P+ Diff can not straddle dnwell"
+rpm.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of rpm to rpm: 0.840 um"
+licon.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Only min. square licons are allowed except die seal ring where licons are (licon CD)*L: 0.170 um"\n"  this seal ring licon does not have width = 0.17 um "
+vpp.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of capacitor:dg by nwell: 1.500 um"
+x.23c.met3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap met3"
+x.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: Use of areaid.ce layer (memory core ID layer) must be approved by SkyWater"\n"WARNING: Some rules apply only to areas outside of areid.ce and and a core rule may not exist "
+li.3c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing of LI to LI crossing areaid.ce border: 0.170 um"
+nwell.2a.lv_hv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of LV_nwell to HV_nwell: 1.27"
+nwell.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Deep nwell must be enclosed by nwell by atleast: 0.400 um"\n"Exempted inside UHVI (layer v20) or areaid.lw"\n"Nwells can merge over deep nwell if spacing too small"\n"NOTE: exceptions have NOT been considered, there may be false errors"
+rpm.9
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space, no overlap, between prec_resistor and hvntm: 0.185 um"
+hvtp.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space between hvtp to hvtp: 0.380 um"
+lvtn.1a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of lvtm: 0.380 um"
+poly.3c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min length of non-precision poly resistor: 0.47 um"
+x.3a.nsm
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  nsm has non-45 degree edge "
+tunm.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"(poly and diff) may not straddle tunm"
+nwell.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of nwell hole by deep nwell outside UHVI: 1.030 um"\n"shapes in cell "*_tech_CD_top" exempted"
+denmos.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of the de_nFet_drain: 0.170 um"
+hvdifftap.14a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of diff inside Hvi, HV Pdiff resistors only: 0.150 um"
+x.10.poly
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"res purpose layer for poly cannot overlap licon"
+tunm.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of tunm to (poly and diff) outside tunm: 0.095 um"
+nwell.2a.lv_vhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of LV_nwell to VHV_nwell: 2.0"
+difftap.2b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width (Diff and Poly) for FETs inside areaid.sc but outside areaid.ce : 0.36 um"
+m4.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met4 cannot overlap met4 blockage"
+x.23c.met1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"areaid:seal (Seal Ring) must not overlap met1"
+m2.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm2/waffleDrop (GDS 105:52) is not supported. Use met2/fill_block (GDS 69:98)"
+capm.2b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"capm must contain at least 2 via3"
+hvtp.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of hvtp: 0.265 sq um"
+rpm.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"prec_resistor must be enclosed by psdm by atleast: 0.110 um"
+x.5.m5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - met5\\\'
+denmos.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_nFet_gate: 1.055 um" 
+hvtr.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of hvtr: 0.380 um"
+difftap.2c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width in areaid.ce: 0.14 um"
+li.7.esd
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min LI resistor width inside areaid.ed 0.17 um"\n"Note: LI resistors inside cells with name s8rf2_xcmvpp_hd5_* NOT considered" 
+vpp.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between (capacitor:dg edge and (poly or li1 or met1 or met2)) to (poly or li1 or met1 or met2) "\n"on separate nets (Exempt area of the error shape less than 2.25 um2 and run length less than 2.0um), "\n"Rule not applicable for vpp_with_Met3Shield and vpp_with_LiShield and vpp_over_MOSCAP and vpp_with_Met5 and vpp_with_noLi: 1.500 um"
+m3.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met3 res must fit exactly inside met3 drawing"
+vpp.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of capacitor:dg: 1.430 um"
+rpm.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"prec_resistor must be enclosed by npc by atleast: 0.095 um"
+vpp.1b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Max width of capacitor: 11.350 um"\n"Rule not applicable for vpp_with_Met3Shield and vpp_with_LiShield and vpp_over_MOSCAP and vpp_with_Met5 and vpp_with_noLi"
+denmos.13
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"de_nFet_source must be enclosed by nsdm by: 0.130 um"
+vpp.13
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of met1 to met1 inside VPP capacitor: 0.160 um"
+difftap.1b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Minimum width of diff or tap crossing areaid.ce: 0.150 um"
+vpp.14
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of met2 to met2 inside VPP capacitor: 0.160 um"
+varac.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of Var_channel by hvtp: 0.255"
+via1.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Only min. square vias are allowed except die seal ring where vias are (via1 CD)*L == 0.20 * L"\n" this seal ring via1 does not have W = 0.20 um "
+hvdifftap.21
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Diff or tap cannot straddle Hvi"
+hvdifftap.22
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of Hdiff or Htap by Hvi. Rule exempted inside UHVI: 0.180 um "
+via1.4b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Inside areaid.mt, 0.230 um via1 must be enclosed by met1 by at least: 0.030 um"
+m2.4b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via1 inside areaid.ce must be enclosed by met2 by at least: 0.045 um"
+hvi.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Hvi must not overlap tunm"
+hvdifftap.25
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of N+ Hdiff inside HVI across non-abutting P+_tap: 1.070 um"
+poly.2b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing of poly inside areaid.ce: 0.175 um"\n"  (except for end-to-end spacing of poly in areaid.ce) "
+depmos.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_pFet_source not overlapping poly: 0.280 um"
+via2.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Only min. square via2s are allowed except die seal ring where vias are (via2 CD)*L == 0.20 * L"\n" this seal ring via2 does not have W = 0.2 um"
+x.3a.hvtp
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  hvtp has non-45 degree edge "
+uhvi.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"diff/tap cannot straddle UHVI"
+hvpoly.14
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"(poly and diff) cannot straddle Hvi"
+x.3a.dnwell
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  dnwell has non-45 degree edge "
+via3.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Only min. square via3s are allowed except die seal ring where via3s are (via3 CD)*L == 0.20 * L"\n" this seal ring via3 does not have W = 0.2 um"
+nsm.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of nsm: 3.000 um"
+via2.4a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Inside areaid.mt, 1.5 um via2 must be enclosed by met2 by at least: 0.140 um"
+hvntm.10
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Hvntm must overlap hvi (v5)" 
+licon.11a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing of licon on diff or tap to poly on diff: 0.050 um"\n"(for all FETs inside areaid.sc except 0.15um phighvt)"\n"NOTE: exceptions have NOT been considered, there may be false errors"
+nsm.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of nsm to nsm: 4.000 um"
+via2.1d
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Four sizes of square Via2s allowed inside areaid.mt: 0.200um, 0.280um, 1.200um and 1.500um"
+via4.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Only min. square via4s are allowed except die seal ring where via4s are (via4 CD)*L == 0.80 * L"\n" this seal ring via4 does not have W = 0.80 um"
+hvntm.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Space, no overlap, between (n+_diff outside Hvi) and hvntm: 0.185 um"	
+pad.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of pad to pad: 1.270 um"
+li.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min LI resistor width 0.29 um (rule exempted within areaid.ed)"\n"Inside areaid.ed, min width of the li resistor is determined by rule li.1)"
+mcon.core
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: mcon straddling areaid.ce (CORE)"
+capm.3b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space capm bottom plates space to unrelated met3: 1.2
+denmos.10
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of de_nFet_drain by nwell: 0.660 um"
+capm.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min enclosure of capm by met3: 0.14 um"
+hvi.2a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of Hvi to Hvi: 0.700 um"
+denmos.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width for de_nFet_gate: 5.000 um"
+hvnwell.8.vhv_uhv
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of VHV_nwell to UHV_nwell: 2.5"
+hvdifftap.14
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of diff (not tap) inside Hvi, except HV Pdiff resistors (hvdifftap.14a): 0.290 um"
+m1.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm1/waffleDrop (GDS 62:24) is not supported. Use met1/fill_block (GDS 68:98)"
+hvpoly.13
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of poly over diff inside Hvi: 0.500 um" 
+hvdifftap.16
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width tap butting diff on one or two sides inside Hvi (rule exempted inside UHVI): 0.700 um"
+hvntm.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of (n+_diff inside Hvi) but not overlapping areaid.ce by hvntm: 0.185 um"
+hvntm.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of hvntm to hvntm: 0.700 um"
+hvntm.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Space, no overlap, between p+_diff and hvntm: 0.185 um"
+hvntm.6a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Space, no overlap, between p+_tap and hvntm (except along the diff-butting edge): 0.185 um"
+denmos.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_nFet_source not overlapping poly: 0.280 um"
+denmos.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_nFet_source overlapping poly: 0.925 um"
+m1.4a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Mcon inside areaid.ce must be enclosed by Met1 by at least: 0.005"
+depmos.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width for de_pFet_gate: 5.000 um"
+denmos.5
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max extension of de_nFet_source over nwell == 0.225"
+denmos.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"90 degree angles are not permitted for nwell overlapping de_nFET_drain"
+denmos.12
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between nwells overlapping de_nFET_drain: 2.400 um"
+depmos.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of de_pFet_source overlapping poly: 0.920 um"
+depmos.10
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of de_pFet_drain by nwell hole: 0.860 um"
+depmos.12
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"de_pFet_source must be enclosed by psdm by: 0.130 um"
+capm.1b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"capm without met4 is prohibited"
+vhvi.uhvi
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"vhvi must not overlap uhvi"
+m5.fill.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"cmm5/waffleDrop (GDS 117:4) is not supported. Use met5/fill_block (GDS 72:98)"
+photo.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between photoDiode "
+hvdifftap.15b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of n+diff to non-abutting p+tap inside Hvi: 0.370 um"
+vhvi.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of vhvi:dg: 0.020 um"
+hvtp.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing between pfet and hvtp: 0.180 um"
+m3.block.1
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met3 cannot overlap met3 blockage"
+rpm.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"poly must not straddle rpm"
+vhvi.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Vhvi:dg cannot overlap areaid:ce"
+vhvi.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Vhvi:dg overlapping VHVSourceDrain must not overlap poly"	
+x.5.poly
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - poly\\\'
+x.5.m4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - met4\\\'
+hvi.nwell
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"hvi must not straddle nwell"
+uhvi.2
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"poly cannot straddle UHVI"
+difftap.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"diff res must fit exactly inside diff drawing"
+uhvi.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"pwbm must be enclosed by UHVI (exempt inside areaid:lvnet)"
+pwres.3
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min length of pwell resistor: 26.500 um"
+x.3a.inductor
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  inductor has non-45 degree edge "
+pwres.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min/Max width of tap inside the pwell resistor == 0.530 um"
+pwres.7a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Every pwres_terminal must enclose 12 licon"
+pwres.7b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Every pwres_terminal must enclose 12 mcons if routed through metal1"
+pwres.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Diff or poly is not allowed in the pwell resistor."
+capm.2a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"capm without via3 is prohibited"
+capm.4
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min capm width: 1.0 um"
+licon.14a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly_licon inside areaid.ce to diff or tap: 0.130 um"
+m2.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met2 res must fit exactly inside met2 drawing"
+depmos.8
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"90 degree angles are not permitted for nwell overlapping de_pFET_drain"
+capm.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min enclosure of via3 by capm: 0.14 um"
+capm.8a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Max capm aspect ratio (L/W): 20.00 um"
+x.5.pad
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - pad\\\'
+capm.7
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing of capm and via3: 0.14 um "
+capm.8b
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Only rectangular capm is permitted"
+capm.8c
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Max area of capm > 1,000,000 um2 "
+capm.9a
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space of capm to via2: 0.14 um"
+m1.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met1 res must fit exactly inside met1 drawing"
+rpm.6
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing, no overlap, of rpm and nsdm: 0.200 um"
+m5.res
+0 0 2 Dec 15 12:42:32 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"met5 res must fit exactly inside met5 drawing"
+licon.1b
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min and max width of bar licon == 0.190 um"
+licon.1c
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min and max length of bar licon == 2.000 um"
+licon.1a
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"licon sized 0.17 um X 0.17 um found in precision resistor -- "\n"licon inside (rpm OR urpm) should be 0.19 um X 2.0 um bar licon " 
+nwell.1
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of nwell: 0.840 um"
+poly.1a
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of poly: 0.150 um"
+poly.2
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing of poly to poly outside of areaid.ce: 0.21 um"
+npc.1
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of NPC: 0.270 um"
+psd.1
+0 0 2 Dec 15 12:42:33 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of nsdm / psdm: 0.380 um"
+licon.2b
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min end-to-end space of bar licon: 0.35 um"
+licon.2c
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min side-to-side spacing of bar licon: 0.51 um"
+licon.2d
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space from bar licon to square licon: 0.51 um"
+difftap.3
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Minimum spacing of diff to diff: 0.270 um"
+psd.5b
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Enclosure of tap by nsdm(psdm), except for butting edge: 0.125 um"
+licon.2
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing of licon to licon: 0.17 um"\n"  For non-bar licon outside of areaid.ce "
+varac.1
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel length (poly width) of Var_channel: 0.180 um"
+varac.2
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width (tap width) of Var_channel: 1.000 um"
+varac.7
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Nwell overlapping Var_channel must not overlap P+ diff"
+varac.5
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of poly overlapping Var_channel by nwell: 0.150 um"
+difftap.8a
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of (p+) diffusion by N-well: 0.180 um"\n"Rule exempted inside: UHVI / areaid.ed (ESD) / areaid.ce (CORE) "
+li.1b
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Width of LI outside areaid.ce: 0.170 um"
+poly.7
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Extension of diff beyond poly in periphery (outside areaid.ce): 0.250 um"
+mcon.2
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of mcon to mcon: 0.190 um"
+m1.1
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of metal1: 0.140 um"
+difftap.9
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of (n+) diffusion to N-well outside UHVI: 0.340 um"
+difftap.10a
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of (n+) tap by N-well: 0.180 um"\n"Rule exempted inside: UHVI / areaid.ed (ESD) / areaid.ce (CORE) "
+licon.5a
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of licon outside areaid.ce by diff (not tap): 0.040 um"
+difftap.6
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Diff and tap are not allowed to extend beyond their abutting edge"
+licon.5b
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min space between tap_licon outside areaid.ce and diff-abutting tap edge: 0.060 um"
+difftap.5a
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of tap outside areaid.ce butting and between diffusion: 0.400 um"
+difftap.4
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of tap butting diffusion: 0.290 um"
+poly.5a
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly on field (outside areaid.ce) to tap: 0.055 um"
+licon.8
+0 0 2 Dec 15 12:42:34 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of poly_licon outside areaid.ce by poly: 0.050 um"
+licon.15
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"poly_licon outside areaid.ce must be enclosed by npc by: 0.100 um"
+difftap.1
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Minimum width of diff or tap outside areaid.ce: 0.150 um"
+psd.5a
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Enclosure of diff by nsdm(psdm), except for butting edge: 0.125 um"
+psd.7
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of NSDM/PSDM to opposite implant diff or tap -lt 0.130"\n"(for non-abutting diff/tap edges)"
+m1.3b
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of huge_met1 to metal1 excluding features checked by m1.3a: 0.280 um"
+m1.3a
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of features attached to or extending from huge_met1"\n"for a distance of up to 0.280 um to metal1: 0.280 um"\n"(rule not checked over non-huge met1 features)"
+difftap.11
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of (p+) tap to N-well. Rule exempted inside UHVI: 0.130 um"
+m2.1
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of metal2: 0.140 um"
+m2.2
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of metal2 to metal2: 0.140 um"
+poly.4a
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly on field (outside areaid.ce) to diff (parallel edges only): 0.075 um"
+licon.14
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of poly_licon outside areaid.ce to diff or tap: 0.190 um"
+via1.2
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Spacing of via1 to via1: 0.170 um"
+difftap.2
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min channel width (Diff And Poly) for FETs outside areaid.sc and outside areaid.ce : 0.42 um"
+via1.4a
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: via1 outside of areaid.mt must be enclosed by met1 by at least: 0.055 um"
+m2.4a
+0 0 2 Dec 15 12:42:35 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via1 outside areaid.ce must be enclosed by met2 by at least: 0.055 um"
+npc.4
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing (no overlap) of NPC to Gate: 0.090 um"
+licon.11
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of licon on diff or tap to poly on diff: 0.055 um"\n"(except for all FETs inside areaid.sc"\n"and except s8spf-10r flow for 0.5um phv inside cell names s8fs_gwdlvx4,"\n"s8fs_gwdlvx8, s8fs_hvrsw_x4, s8fs_hvrsw8, s8fs_hvrsw264,"\n"and s8fs_hvrsw520 and for 0.15um nshort inside cell names s8fs_rdecdrv,"\n"s8fs_rdec8, s8fs_rdec32, s8fs_rdec264, s8fs_rdec520)"\n"NOTE: exceptions have NOT been considered, there may be false errors"
+licon.13
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing (no overlap) of NPC to licon on diff or tap: 0.090 um"
+m2.3b
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of huge_met2 to metal2 excluding features checked by m2.3a: 0.280 um"
+m2.3a
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of features attached to or extending from huge_met2"\n"for a distance of up to 0.280 um to metal2: 0.280 um"\n"(rule not checked over non-huge met2 features)"
+poly.8
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min extension of poly outside areaid.ce beyond gate end (endcap): 0.130 um"
+via2.2
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Spacing of via2 to via2: 0.200 um"
+via2.4
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via2 must be enclosed by met2 by at least: 0.040 um"
+m3.1
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of metal3: 0.300 um"
+m3.2
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of metal3 to metal3: 0.300 um"
+via3.2
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - Spacing of via3 to via3: 0.200 um"
+m3.4
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - via2 must be enclosed by met3 by at least: 0.065 um"
+m3.3d
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of huge_met3 to metal3 excluding features checked by m3.3c: 0.400 um"
+m3.3c
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of features attached to or extending from huge_met3"\n"for a distance of up to 0.400 um to metal3: 0.400 um"\n"(rule not checked over non-huge met3 features)"
+m4.1
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min width of metal4: 0.300 um"
+m4.2
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of metal4 to metal4: 0.300 um"
+m4.3
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via3 must be enclosed by Met4 by at least: 0.065 um"
+m5.2
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of metal5 to metal5: 1.600 um"
+m4.5b
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of huge_met4 to metal4 excluding features checked by m4.3c: 0.400 um"
+m4.5a
+0 0 2 Dec 15 12:42:36 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of features attached to or extending from huge_met4"\n"for a distance of up to 0.400 um to metal4: 0.400 um"\n"(rule not checked over non-huge met4 features)"
+via4.2
+0 0 2 Dec 15 12:42:37 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of via4 to via4: 0.800 um"
+via4.4
+0 0 2 Dec 15 12:42:37 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Via4 must be enclosed by Met4 by at least: 0.190 um"
+m5.3
+0 0 2 Dec 15 12:42:37 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: via4 must be enclosed by Met5 by at least: 0.310 um"
+m5.1
+0 0 2 Dec 15 12:42:37 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Width of metal5: 1.600 um"
+x.3a.met3
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  met3 has non-45 degree edge "
+x.3a.met5
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  met5 has non-45 degree edge "
+x.3a.met1
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  met1 has non-45 degree edge "
+x.3.li1
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  li has non-45 degree edge "
+x.3.diff
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  diff has non-45 degree edge "
+x.3a.nsdm
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  nsdm has non-45 degree edge "
+x.3a.npc
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  npc has non-45 degree edge "
+x.3a.met2
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  met2 has non-45 degree edge "
+x.3a.met4
+0 0 2 Dec 15 12:42:38 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  met4 has non-45 degree edge "
+x.3a.psdm
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  psdm has non-45 degree edge "
+x.3.poly
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  poly has non-45 degree edge "
+x.3a.nwell
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on all other layers except WLCSP layers: 45"\n"  nwell has non-45 degree edge "
+x.2.via3
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on via3: 90"
+poly.10
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Poly cannot overlap inner corners of diff"
+poly.11
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"No 90 deg turns of poly on diff"
+via1.5b
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL Flow - 0.230 um via1 must be enclosed by met1 on one of two adjacent sides by at least: 0.085 um"
+m1.7
+0 0 2 Dec 15 12:42:39 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of metal1 holes: 0.140 sq um"
+x.2.via4
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on via4: 90"
+difftap.7
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of diff/tap abutting edge to a non-coinciding diff or tap edge: 0.130 um"
+nwell.2a.lv
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min space/notch between two LV n-wells: 1.270 um"\n"  Manual merge wells if less than minimum "
+x.2.via2
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on via2: 90"
+m2.7
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of metal2 holes: 0.140 sq um"
+x.2.via1
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on via: 90"
+psd.11
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area od n/psdm Holes: 0.265 sq um"
+licon.20
+0 0 2 Dec 15 12:42:40 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Every tap must enclose at least 1 licon (except in uhvi)"
+licon.18
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"npc must enclose poly_licon"
+li.6a
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min area of Li outside areaid.ce: 0.056 sq um"
+li.3b
+2 2 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Spacing of LI to LI outside areaid.ce: 0.170 um"
+p 1 4
+40920 124945
+40920 124775
+41035 124790
+41035 124960
+p 2 4
+65760 144615
+65875 144600
+65875 144770
+65760 144785
+licon.4b
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"licon must be inside (poly or diff or tap)"
+licon.17
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Licons may not overlap both poly and (diff or tap)"
+licon.6
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"licon cannot straddle tap"
+licon.8a
+0 0 2 Dec 15 12:42:41 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of poly_licon outside areaid.ce by poly on one of two adjacent sides: 0.080 um"
+m1.6
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min metal1 area: 0.083 sq um"
+licon.1
+12 12 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min and max L and W of licon, except for bar licon: 0.170 um"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+m2.6
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min metal2 area: 0.067 sq um"
+li.5
+12 12 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min enclosure of licon outside areaid.ce by one of two adjacent LI sides: 0.080 um"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+licon.4a
+3 3 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"licon must be inside li"
+p 1 4
+46545 129570
+46545 129400
+46715 129400
+46715 129570
+p 2 4
+13425 45585
+13425 45580
+13595 45580
+13595 45585
+p 3 4
+70990 17975
+70990 18145
+70985 18145
+70985 17975
+m1.2
+2 2 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Spacing of metal1 to metal1: 0.140 um"
+p 1 4
+40920 156085
+41055 156122
+41055 156352
+40920 156389
+p 2 4
+86319 112170
+86319 111970
+86320 112110
+86320 112170
+m2.5
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via1 outside areaid.ce must be enclosed by met2 on one of two adjacent sides by at least: 0.085 um" 
+m1.pd.1
+1 1 5 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: m1.pd.1: Min met1 oxide pattern density: 80%"
+"  700 square micron window stepped at 70 um"
+"  NOTE: 'met1 oxide pattern' is all met1 sized by 0.6 um'
+"  rdb file:  m1.pd1.rdb"
+p 1 4
+-5 165670
+-5 -5
+166980 -5
+166980 165670
+m4.4a
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min metal4 area: 0.240 sq um"
+licon.5c
+12 12 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of licon outside areaid.ce by diff on one of two adjacent sides: 0.060 um"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+m3.6
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min metal3 area: 0.240 sq um"
+licon.7
+12 12 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min enclosure of licon outside areaid.ce by one of two adjacent sides of isolated tap: 0.120 um"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+licon.9
+92 92 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Min spacing, no overlap, between poly_licon outside areaid.ce and psdm: 0.110 um"
+p 1 4
+45900 128730
+45900 128560
+46070 128560
+46070 128730
+p 2 4
+46760 128730
+46760 128560
+46930 128560
+46930 128730
+p 3 4
+13425 45750
+13425 45580
+13595 45580
+13595 45750
+p 4 4
+14610 45755
+14610 45585
+14780 45585
+14780 45755
+p 5 4
+16820 45755
+16820 45585
+16990 45585
+16990 45755
+p 6 4
+19070 45755
+19070 45585
+19240 45585
+19240 45755
+p 7 4
+20090 45755
+20090 45585
+20260 45585
+20260 45755
+p 8 4
+21470 45755
+21470 45585
+21640 45585
+21640 45755
+p 9 4
+22360 45755
+22360 45585
+22530 45585
+22530 45755
+p 10 4
+15390 46095
+15390 45925
+15560 45925
+15560 46095
+p 11 4
+15980 46095
+15980 45925
+16150 45925
+16150 46095
+p 12 4
+13210 46260
+13210 46090
+13380 46090
+13380 46260
+p 13 4
+12350 46435
+12350 46265
+12520 46265
+12520 46435
+p 14 4
+17330 46435
+17330 46265
+17500 46265
+17500 46435
+p 15 4
+18220 46435
+18220 46265
+18390 46265
+18390 46435
+p 16 4
+21040 46435
+21040 46265
+21210 46265
+21210 46435
+p 17 4
+35780 132675
+35780 132845
+35950 132845
+35950 132675
+p 18 4
+23360 21040
+23360 20870
+23530 20870
+23530 21040
+p 19 4
+22440 21090
+22440 20920
+22610 20920
+22610 21090
+p 20 4
+41750 124270
+41750 124440
+41920 124440
+41920 124270
+p 21 4
+54200 87330
+54200 87160
+54370 87160
+54370 87330
+p 22 4
+55080 87330
+55080 87160
+55250 87160
+55250 87330
+p 23 4
+43595 132550
+43595 132720
+43765 132720
+43765 132550
+p 24 4
+33575 157390
+33575 157560
+33745 157560
+33745 157390
+p 25 4
+60335 124275
+60335 124445
+60165 124445
+60165 124275
+p 26 4
+59380 124275
+59380 124445
+59210 124445
+59210 124275
+p 27 4
+59460 123765
+59460 123935
+59290 123935
+59290 123765
+p 28 4
+35480 145290
+35480 145120
+35310 145120
+35310 145290
+p 29 4
+35990 145795
+35990 145625
+35820 145625
+35820 145795
+p 30 4
+32160 140830
+32160 141000
+32330 141000
+32330 140830
+p 31 4
+35810 140830
+35810 141000
+35980 141000
+35980 140830
+p 32 4
+33015 140800
+33015 140970
+33185 140970
+33185 140800
+p 33 4
+34015 140800
+34015 140970
+34185 140970
+34185 140800
+p 34 4
+34770 140800
+34770 140970
+34940 140970
+34940 140800
+p 35 4
+32590 140325
+32590 140495
+32760 140495
+32760 140325
+p 36 4
+14790 21040
+14790 20870
+14620 20870
+14620 21040
+p 37 4
+75060 91150
+75060 91320
+74890 91320
+74890 91150
+p 38 4
+74180 91150
+74180 91320
+74010 91320
+74010 91150
+p 39 4
+30290 116040
+30290 116210
+30460 116210
+30460 116040
+p 40 4
+39490 120905
+39490 120735
+39660 120735
+39660 120905
+p 41 4
+40350 120905
+40350 120735
+40520 120735
+40520 120905
+p 42 4
+52550 136935
+52550 136765
+52380 136765
+52380 136935
+p 43 4
+84050 58030
+84050 58200
+84220 58200
+84220 58030
+p 44 4
+83190 57675
+83190 57845
+83360 57845
+83360 57675
+p 45 4
+27320 132550
+27320 132720
+27490 132720
+27490 132550
+p 46 4
+28150 132550
+28150 132720
+28320 132720
+28320 132550
+p 47 4
+22010 132045
+22010 132215
+22180 132215
+22180 132045
+p 48 4
+23300 132045
+23300 132215
+23470 132215
+23470 132045
+p 49 4
+24680 132045
+24680 132215
+24850 132215
+24850 132045
+p 50 4
+25970 132045
+25970 132215
+26140 132215
+26140 132045
+p 51 4
+74160 95610
+74160 95440
+73990 95440
+73990 95610
+p 52 4
+73820 95610
+73820 95440
+73650 95440
+73650 95610
+p 53 4
+75120 96115
+75120 95945
+74950 95945
+74950 96115
+p 54 4
+36900 128725
+36900 128555
+36730 128555
+36730 128725
+p 55 4
+36040 128725
+36040 128555
+35870 128555
+35870 128725
+p 56 4
+37190 120905
+37190 120735
+37360 120735
+37360 120905
+p 57 4
+70020 16630
+70020 16800
+69850 16800
+69850 16630
+p 58 4
+69590 16630
+69590 16800
+69420 16800
+69420 16630
+p 59 4
+71370 16130
+71370 16300
+71200 16300
+71200 16130
+p 60 4
+61250 137010
+61250 136840
+61080 136840
+61080 137010
+p 61 4
+60390 137010
+60390 136840
+60220 136840
+60220 137010
+p 62 4
+13425 25085
+13425 25255
+13595 25255
+13595 25085
+p 63 4
+15390 25085
+15390 25255
+15560 25255
+15560 25085
+p 64 4
+16525 25085
+16525 25255
+16695 25255
+16695 25085
+p 65 4
+17230 25085
+17230 25255
+17400 25255
+17400 25085
+p 66 4
+19040 25085
+19040 25255
+19210 25255
+19210 25085
+p 67 4
+19870 25085
+19870 25255
+20040 25255
+20040 25085
+p 68 4
+14590 24745
+14590 24915
+14760 24915
+14760 24745
+p 69 4
+18550 24745
+18550 24915
+18720 24915
+18720 24745
+p 70 4
+12350 24405
+12350 24575
+12520 24575
+12520 24405
+p 71 4
+13210 24405
+13210 24575
+13380 24575
+13380 24405
+p 72 4
+15880 24405
+15880 24575
+16050 24575
+16050 24405
+p 73 4
+16740 24405
+16740 24575
+16910 24575
+16910 24405
+p 74 4
+42280 128730
+42280 128560
+42450 128560
+42450 128730
+p 75 4
+43590 128730
+43590 128560
+43760 128560
+43760 128730
+p 76 4
+44520 128730
+44520 128560
+44690 128560
+44690 128730
+p 77 4
+28430 87330
+28430 87160
+28600 87160
+28600 87330
+p 78 4
+29280 87330
+29280 87160
+29450 87160
+29450 87330
+p 79 4
+76460 33190
+76460 33360
+76290 33360
+76290 33190
+p 80 4
+12415 41470
+12415 41640
+12585 41640
+12585 41470
+p 81 4
+49810 74660
+49810 74830
+49640 74830
+49640 74660
+p 82 4
+48420 74590
+48420 74760
+48250 74760
+48250 74590
+p 83 4
+50730 74120
+50730 74290
+50560 74290
+50560 74120
+p 84 4
+49815 74120
+49815 74290
+49645 74290
+49645 74120
+p 85 4
+56480 132550
+56480 132720
+56650 132720
+56650 132550
+p 86 4
+57340 132550
+57340 132720
+57510 132720
+57510 132550
+p 87 4
+34860 87290
+34860 87120
+35030 87120
+35030 87290
+p 88 4
+35780 87290
+35780 87120
+35950 87120
+35950 87290
+p 89 4
+37160 87290
+37160 87120
+37330 87120
+37330 87290
+p 90 4
+67580 33360
+67580 33190
+67750 33190
+67750 33360
+p 91 4
+68440 33360
+68440 33190
+68610 33190
+68610 33360
+p 92 4
+98830 65975
+98830 65805
+99000 65805
+99000 65975
+m1.4
+123 123 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Mcon outside areaid.ce must be enclosed by Met1 by at least: 0.030 um"
+e 1 1
+18535 44235 18365 44235
+e 2 1
+20045 44235 19875 44235
+e 3 1
+18535 44405 18365 44405
+e 4 1
+20045 44405 19875 44405
+e 5 1
+15405 44415 15235 44415
+e 6 1
+16265 44415 16095 44415
+e 7 1
+15405 44585 15235 44585
+e 8 1
+16265 44585 16095 44585
+e 9 1
+22205 44585 22205 44415
+e 10 1
+23235 44585 23235 44415
+e 11 1
+22205 44945 22205 44775
+e 12 1
+23235 44945 23235 44775
+e 13 1
+22205 46370 22205 46200
+e 14 1
+23235 46370 23235 46200
+e 15 1
+22205 46730 22205 46560
+e 16 1
+23235 46730 23235 46560
+e 17 1
+22205 47090 22205 46920
+e 18 1
+23235 47090 23235 46920
+e 19 1
+40735 118755 40565 118755
+e 20 1
+40735 118925 40565 118925
+e 21 1
+40305 119065 40135 119065
+e 22 1
+42085 119105 42085 118935
+e 23 1
+40305 119235 40135 119235
+e 24 1
+42085 119465 42085 119295
+e 25 1
+42085 120890 42085 120720
+e 26 1
+40305 121200 40135 121200
+e 27 1
+42085 121250 42085 121080
+e 28 1
+40305 121370 40135 121370
+e 29 1
+40735 121540 40565 121540
+e 30 1
+39445 121600 39275 121600
+e 31 1
+42085 121610 42085 121440
+e 32 1
+40735 121710 40565 121710
+e 33 1
+39445 121770 39275 121770
+e 34 1
+22825 131630 22655 131630
+e 35 1
+23255 131630 23085 131630
+e 36 1
+24115 131630 23945 131630
+e 37 1
+24635 131630 24465 131630
+e 38 1
+25495 131630 25325 131630
+e 39 1
+27645 131630 27475 131630
+e 40 1
+22825 131460 22655 131460
+e 41 1
+23255 131460 23085 131460
+e 42 1
+24115 131460 23945 131460
+e 43 1
+24635 131460 24465 131460
+e 44 1
+25495 131460 25325 131460
+e 45 1
+27645 131460 27475 131460
+e 46 1
+70555 15503 70725 15503
+e 47 1
+70555 15333 70725 15333
+e 48 1
+46695 115000 46695 114830
+e 49 1
+46695 117505 46695 117335
+e 50 1
+42085 119105 42085 118935
+e 51 1
+42085 121610 42085 121440
+e 52 1
+37955 123280 37955 123110
+e 53 1
+46225 123280 46225 123110
+e 54 1
+37955 125785 37955 125615
+e 55 1
+46225 125785 46225 125615
+e 56 1
+37955 156400 37955 156230
+e 57 1
+37955 158905 37955 158735
+e 58 1
+51745 119105 51745 118935
+e 59 1
+59115 119105 59115 118935
+e 60 1
+51745 121610 51745 121440
+e 61 1
+59115 121610 59115 121440
+e 62 1
+49455 123280 49455 123110
+e 63 1
+53595 123280 53595 123110
+e 64 1
+49455 125785 49455 125615
+e 65 1
+53595 125785 53595 125615
+e 66 1
+52665 127385 52665 127215
+e 67 1
+57265 127385 57265 127215
+e 68 1
+59575 127385 59575 127215
+e 69 1
+52665 129890 52665 129720
+e 70 1
+57265 129890 57265 129720
+e 71 1
+59575 129890 59575 129720
+e 72 1
+51285 143945 51285 143775
+e 73 1
+52675 143945 52675 143775
+e 74 1
+62795 143945 62795 143775
+e 75 1
+51285 146450 51285 146280
+e 76 1
+52675 146450 52675 146280
+e 77 1
+62795 146450 62795 146280
+e 78 1
+50375 148120 50375 147950
+e 79 1
+58195 148120 58195 147950
+e 80 1
+64175 148120 64175 147950
+e 81 1
+50375 150625 50375 150455
+e 82 1
+58195 150625 58195 150455
+e 83 1
+64175 150625 64175 150455
+e 84 1
+74745 15640 74745 15470
+e 85 1
+74745 18145 74745 17975
+e 86 1
+72165 85690 71995 85690
+e 87 1
+73025 85690 72855 85690
+e 88 1
+73885 85690 73715 85690
+e 89 1
+72165 85860 71995 85860
+e 90 1
+73025 85860 72855 85860
+e 91 1
+73885 85860 73715 85860
+e 92 1
+75205 135665 75205 135495
+e 93 1
+75205 138170 75205 138000
+e 94 1
+76135 143945 76135 143775
+e 95 1
+76135 146450 76135 146280
+e 96 1
+74285 148120 74285 147950
+e 97 1
+74285 150625 74285 150455
+e 98 1
+95905 11465 95905 11295
+e 99 1
+95905 13970 95905 13800
+e 100 1
+95455 44585 95455 44415
+e 101 1
+95455 47090 95455 46920
+e 102 1
+92225 148120 92225 147950
+e 103 1
+92225 150625 92225 150455
+e 104 1
+122125 15640 122125 15470
+e 105 1
+122125 18145 122125 17975
+e 106 1
+117535 90160 117535 89990
+e 107 1
+122135 90160 122135 89990
+e 108 1
+129485 90160 129485 89990
+e 109 1
+117535 92665 117535 92495
+e 110 1
+122135 92665 122135 92495
+e 111 1
+129485 92665 129485 92495
+e 112 1
+119825 94265 119825 94095
+e 113 1
+124425 94265 124425 94095
+e 114 1
+128105 94265 128105 94095
+e 115 1
+119825 96770 119825 96600
+e 116 1
+124425 96770 124425 96600
+e 117 1
+128105 96770 128105 96600
+e 118 1
+127185 106720 127185 106550
+e 119 1
+127185 109225 127185 109055
+e 120 1
+131785 85985 131785 85815
+e 121 1
+136385 85985 136385 85815
+e 122 1
+131785 88490 131785 88320
+e 123 1
+136385 88490 136385 88320
+m1.5
+12 12 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: Mcon outside areaid.ce must be enclosed by Met1 on one of two adjacent sides by at least: 0.060 um" 
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+m2.pd.1
+1 1 5 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: m2.pd.1: Min met2 oxide pattern density (AL): 80%"
+"  700 square micron window stepped at 70 um "
+"  NOTE: 'met2 oxide pattern' is all met2 sized by 0.6 um"
+"  rdb file:  m2.pd1.rdb"
+p 1 4
+-5 165670
+-5 -5
+166980 -5
+166980 165670
+m3.pd.1
+1 1 5 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: m3.pd.1: Min met3 oxide pattern density (AL): 80%"
+"  700 square micron window stepped at 70 um "
+"  NOTE: 'met3 oxide pattern' is all met3 sized by 0.6 um"
+"  rdb file:  m3.pd1.rdb"
+p 1 4
+-5 165670
+-5 -5
+166980 -5
+166980 165670
+m5.4
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of met5: 4.000 sq um"\n"(rule exempted for probe pads which are exactly 1.42um by 1.42um)"\n"NOTE: exceptions have NOT been considered, there may be false errors"
+mcon.1
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min and max L and W of mcon: 0.170 um"
+mcon.cover.2
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"mcon must be inside met1"
+m4.pd.1
+1 1 5 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: m4.pd.1: Min met4 oxide pattern density (AL): 80%"
+"  700 square micron window stepped at 70 um "
+"  NOTE: 'met4 oxide pattern' is all met4 sized by 0.6 um"
+"  rdb file:  m4.pd1.rdb"
+p 1 4
+-5 165670
+-5 -5
+166980 -5
+166980 165670
+poly.12
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"(Poly NOT (nwell NOT hvi)) may not overlap tap"\n"Rule exempted for gated_npn and inside UHVI."
+psd.10a
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of Nsdm: 0.265 sq um"
+psd.10b
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min area of Psdm: 0.255 sq um"
+psd.9
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"WARNING: Diff and tap must be enclosed by their corresponding implant layers."\n"Rule exempted for diff rings around the die at min total L>1000 um and W=0.3 um"\n"Rule exempted for gated_npn & areaid.zr"
+via1.1a
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL FLow - Min and max L and W of via1 outside areaid.mt == 0.150 um"
+npc.2
+6 6 3 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of NPC to NPC: 0.270 um"
+"Rule npc.3 Manual merge if less than minimum"
+p 1 4
+27960 42220
+27960 41720
+28160 41720
+28160 42220
+p 2 4
+29340 62240
+29340 61740
+29540 61740
+29540 62240
+p 3 4
+32100 133300
+32100 132800
+32300 132800
+32300 133300
+p 4 4
+44060 42220
+44060 41720
+44260 41720
+44260 42220
+p 5 4
+34860 125020
+34860 124520
+35060 124520
+35060 125020
+p 6 4
+71680 36782
+71915 36915
+71915 37625
+71680 37758
+via1.cover.2
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via1 must be inside met2"
+via1.5a
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - 0.150 um via1 must be enclosed by met1 on one of two adjacent sides by at least: 0.085 um"
+via1.cover.1
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via1 must be inside met1"
+via2.1a
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"AL FLow - Min and max L and W of via2 outside areaid.mt == 0.200 um"
+nwell.ntap
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"nwell must have at least one ntap"
+via2.5
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via2 must be enclosed by met2 on one of two adjacent sides by at least: 0.085 um"
+via2.cover.1
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via2 must be inside met2"
+via2.cover.2
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via2 must be inside met3"
+via3.1
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Al Flow - Min and max L and W of via3 (except for rule via3.1a) == 0.200 um"
+mcon.cover.1
+2 2 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: mcon must be inside li"
+p 1 4
+18365 44290
+18365 44235
+18535 44235
+18535 44290
+p 2 4
+19875 44290
+19875 44235
+20045 44235
+20045 44290
+via3.4
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - via3 must be enclosed by met3 by at least: 0.060 um"
+nwell.4
+0 0 2 Dec 15 12:42:42 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"All n-wells will contain metal-contacted tap"\n"(rule checks only for licon on tap)."\n"Rule exempted from high voltage cells inside UHVI"\n"NOTE: exceptions have NOT been considered, there may be false errors"
+psd.2
+9 9 3 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min spacing of nsdm(psdm) to nsdm(psdm): 0.380 um"
+"psd.3 - Manual merge if less than minimum"
+p 1 4
+29565 50040
+29565 49910
+29730 49910
+29730 50040
+p 2 4
+31405 50080
+31405 49910
+31500 49910
+31500 50080
+p 3 4
+22665 157680
+22665 157550
+22830 157550
+22830 157680
+p 4 4
+34625 50040
+34625 49910
+34790 49910
+34790 50040
+p 5 4
+93045 124500
+93045 124430
+93140 124430
+93140 124500
+p 6 4
+111445 157680
+111445 157550
+111610 157550
+111610 157680
+p 7 4
+128465 157680
+128465 157550
+128630 157550
+128630 157680
+p 8 4
+130305 157680
+130305 157550
+130470 157550
+130470 157680
+p 9 4
+121645 49930
+121645 49910
+121775 49910
+121775 49935
+psd.8
+18 18 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Nsdm and psdm cannot overlap diff/tap regions of opposite doping"
+p 1 4
+29300 50040
+29300 49910
+29565 49910
+29565 50040
+p 2 4
+31090 50080
+31090 49910
+31405 49910
+31405 50080
+p 3 4
+22400 157680
+22400 157550
+22665 157550
+22665 157680
+p 4 4
+34360 50040
+34360 49910
+34625 49910
+34625 50040
+p 5 4
+44955 128570
+44955 128545
+45205 128545
+45205 128570
+p 6 4
+38974 130375
+38974 130374
+42904 130374
+42904 130375
+p 7 4
+38974 130905
+38974 130904
+42904 130904
+42904 130905
+p 8 4
+38974 132710
+38974 132709
+39225 132709
+39225 132710
+p 9 4
+42655 132710
+42655 132709
+42904 132709
+42904 132710
+p 10 4
+38974 134515
+38974 134514
+39225 134514
+39225 134515
+p 11 4
+42655 134515
+42655 134514
+42904 134514
+42904 134515
+p 12 4
+65655 136850
+65655 136825
+65905 136825
+65905 136850
+p 13 4
+92730 124500
+92730 124430
+93045 124430
+93045 124500
+p 14 4
+111180 157680
+111180 157550
+111445 157550
+111445 157680
+p 15 4
+120395 29210
+120395 29185
+120645 29185
+120645 29210
+p 16 4
+121775 49935
+121775 49910
+122025 49910
+122025 49935
+p 17 4
+128200 157680
+128200 157550
+128465 157550
+128465 157680
+p 18 4
+130040 157680
+130040 157550
+130305 157550
+130305 157680
+via3.5
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"CDR: AL Flow - Via3 must be enclosed by Met3 on one of two adjacent sides by at least: 0.090 um"
+via3.cover.2
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via3 must be inside met4"
+via4.1
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Min and max L and W of via4 == 0.800 um"
+via4.cover.1
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via4 must be inside met4"
+via3.cover.1
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via3 must be inside met3"
+via4.cover.2
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"via4 must be inside met5"
+x.5.m1
+0 0 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+\'All "pin" polygons must be within the \'drawing\' polygons of the layer - met1\\\'
+x.2.licon
+12 12 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on licon: 90"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+x.2.mcon
+12 12 2 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Angles permitted on mcon: 90"
+p 1 8
+39475 130725
+39475 130724
+39474 130724
+39474 130554
+39644 130554
+39644 130555
+39645 130555
+39645 130725
+p 2 8
+40395 130725
+40395 130724
+40394 130724
+40394 130554
+40564 130554
+40564 130555
+40565 130555
+40565 130725
+p 3 8
+40855 130725
+40855 130724
+40854 130724
+40854 130554
+41024 130554
+41024 130555
+41025 130555
+41025 130725
+p 4 8
+41775 130725
+41775 130724
+41774 130724
+41774 130554
+41944 130554
+41944 130555
+41945 130555
+41945 130725
+p 5 8
+42235 130725
+42235 130724
+42234 130724
+42234 130554
+42404 130554
+42404 130555
+42405 130555
+42405 130725
+p 6 8
+39475 134865
+39475 134864
+39474 134864
+39474 134694
+39644 134694
+39644 134695
+39645 134695
+39645 134865
+p 7 8
+39935 134865
+39935 134864
+39934 134864
+39934 134694
+40104 134694
+40104 134695
+40105 134695
+40105 134865
+p 8 8
+40395 134865
+40395 134864
+40394 134864
+40394 134694
+40564 134694
+40564 134695
+40565 134695
+40565 134865
+p 9 8
+40855 134865
+40855 134864
+40854 134864
+40854 134694
+41024 134694
+41024 134695
+41025 134695
+41025 134865
+p 10 8
+41315 134865
+41315 134864
+41314 134864
+41314 134694
+41484 134694
+41484 134695
+41485 134695
+41485 134865
+p 11 8
+41775 134865
+41775 134864
+41774 134864
+41774 134694
+41944 134694
+41944 134695
+41945 134695
+41945 134865
+p 12 8
+42235 134865
+42235 134864
+42234 134864
+42234 134694
+42404 134694
+42404 134695
+42405 134695
+42405 134865
+x.1b
+2400 2400 5 Dec 15 12:42:43 2026
+Rule File Pathname: sky130_rev_0.0_2.8.drc.pvl
+"Data for SKY130 layout and mask on all layers
+"except those mentioned in 1a must be on a grid
+"of 0.005 um (except inside Seal ring)"
+"	NOTE: Seal ring not currently excluded"
+e 1 1
+36520 133186 36175 133186
+e 2 1
+36175 133185 36175 133186
+e 3 1
+36175 133185 36080 133185
+e 4 1
+36520 133185 36520 133186
+e 5 1
+36540 133185 36520 133185
+e 6 1
+36165 134109 35995 134109
+e 7 1
+35995 133939 35995 134109
+e 8 1
+36165 133939 36165 134109
+e 9 1
+36165 133939 35995 133939
+e 10 1
+36425 133186 36255 133186
+e 11 1
+36255 133016 36255 133186
+e 12 1
+36425 133016 36425 133186
+e 13 1
+36425 133016 36255 133016
+e 14 1
+35305 131482 35135 131482
+e 15 1
+36165 131482 35995 131482
+e 16 1
+35135 131312 35135 131482
+e 17 1
+35305 131312 35305 131482
+e 18 1
+35305 131312 35135 131312
+e 19 1
+35995 131312 35995 131482
+e 20 1
+36165 131312 36165 131482
+e 21 1
+36165 131312 35995 131312
+e 22 1
+36225 131512 35075 131512
+e 23 1
+35075 131282 35075 131512
+e 24 1
+36225 131282 36225 131512
+e 25 1
+36225 131282 35075 131282
+e 26 1
+23885 20872 23885 20870
+e 27 1
+24100 20872 23885 20872
+e 28 1
+23755 21042 23755 21040
+e 29 1
+24100 21042 24100 20872
+e 30 1
+24100 21042 23755 21042
+e 31 1
+24005 20872 23835 20872
+e 32 1
+23835 21042 23835 20872
+e 33 1
+24005 21042 24005 20872
+e 34 1
+24005 21042 23835 21042
+e 35 1
+23255 21739 23085 21739
+e 36 1
+23085 21909 23085 21739
+e 37 1
+23255 21909 23255 21739
+e 38 1
+23255 21909 23085 21909
+e 39 1
+55885 88397 55715 88397
+e 40 1
+55715 88567 55715 88397
+e 41 1
+55885 88567 55885 88397
+e 42 1
+55885 88567 55715 88567
+e 43 1
+32975 142386 32805 142386
+e 44 1
+32805 142216 32805 142386
+e 45 1
+32975 142216 32975 142386
+e 46 1
+32975 142216 32805 142216
+e 47 1
+33005 142446 32615 142446
+e 48 1
+32615 142445 32615 142446
+e 49 1
+32615 142445 32500 142445
+e 50 1
+33005 142156 33005 142446
+e 51 1
+33005 142156 32730 142156
+e 52 1
+33434 140170 33055 140170
+e 53 1
+33434 140115 33434 140170
+e 54 1
+33435 140115 33434 140115
+e 55 1
+32730 139860 32730 142156
+e 56 1
+33435 139260 33435 140115
+e 57 1
+74812 95945 75405 95945
+e 58 1
+74812 96115 74812 95945
+e 59 1
+74812 96115 75405 96115
+e 60 1
+75352 94585 75522 94585
+e 61 1
+75522 94755 75522 94585
+e 62 1
+75352 94755 75352 94585
+e 63 1
+75352 94755 75522 94755
+e 64 1
+74432 95025 74602 95025
+e 65 1
+75812 95170 75982 95170
+e 66 1
+74602 95195 74602 95025
+e 67 1
+74432 95195 74432 95025
+e 68 1
+74432 95195 74602 95195
+e 69 1
+75982 95340 75982 95170
+e 70 1
+75812 95340 75812 95170
+e 71 1
+75812 95340 75982 95340
+e 72 1
+73948 95440 74118 95440
+e 73 1
+74118 95610 74118 95440
+e 74 1
+73948 95610 73948 95440
+e 75 1
+73948 95610 74118 95610
+e 76 1
+74892 95945 75062 95945
+e 77 1
+75062 96115 75062 95945
+e 78 1
+74892 96115 74892 95945
+e 79 1
+74892 96115 75062 96115
+e 80 1
+73918 94420 74145 94420
+e 81 1
+74148 94650 74375 94650
+e 82 1
+74148 96250 74148 94650
+e 83 1
+74148 96250 74465 96250
+e 84 1
+73918 96250 73918 94420
+e 85 1
+73880 96250 73918 96250
+e 86 1
+37910 121748 37910 118905
+e 87 1
+37910 121748 37720 121748
+e 88 1
+37720 121750 37720 121748
+e 89 1
+70672 16300 71471 16300
+e 90 1
+71471 16130 71471 16300
+e 91 1
+70672 16130 70672 16300
+e 92 1
+70672 16130 71471 16130
+e 93 1
+70752 16300 70922 16300
+e 94 1
+70922 16130 70922 16300
+e 95 1
+70752 16130 70752 16300
+e 96 1
+70752 16130 70922 16130
+e 97 1
+70555 15503 70725 15503
+e 98 1
+70725 15333 70725 15503
+e 99 1
+70555 15333 70555 15503
+e 100 1
+70555 15333 70725 15333
+e 101 1
+71385 15503 71385 18155
+e 102 1
+70475 15503 71385 15503
+e 103 1
+71615 15333 71615 18155
+e 104 1
+70475 15333 70475 15503
+e 105 1
+70475 15333 71615 15333
+e 106 1
+60004 135370 60175 135370
+e 107 1
+60004 135700 60004 135370
+e 108 1
+60004 135700 60005 135700
+e 109 1
+60005 136130 60005 135700
+e 110 1
+59575 137551 59575 137200
+e 111 1
+59570 137551 59575 137551
+e 112 1
+59570 137881 59570 137551
+e 113 1
+59570 137881 59575 137881
+e 114 1
+59575 138330 59575 137881
+e 115 1
+60004 135450 60174 135450
+e 116 1
+60174 135620 60174 135450
+e 117 1
+60004 135620 60004 135450
+e 118 1
+60004 135620 60174 135620
+e 119 1
+59570 137631 59740 137631
+e 120 1
+59740 137801 59740 137631
+e 121 1
+59570 137801 59570 137631
+e 122 1
+59570 137801 59740 137801
+e 123 1
+28000 86560 27941 86560
+e 124 1
+28211 86560 28150 86560
+e 125 1
+28860 86560 28799 86560
+e 126 1
+29069 86560 29010 86560
+e 127 1
+27941 86890 27941 86560
+e 128 1
+28000 86890 27941 86890
+e 129 1
+28211 86890 28211 86560
+e 130 1
+28211 86890 28150 86890
+e 131 1
+28799 86890 28799 86560
+e 132 1
+28860 86890 28799 86890
+e 133 1
+29069 86890 29069 86560
+e 134 1
+29069 86890 29010 86890
+e 135 1
+28161 86640 27991 86640
+e 136 1
+29019 86640 28849 86640
+e 137 1
+27991 86810 27991 86640
+e 138 1
+28161 86810 28161 86640
+e 139 1
+28161 86810 27991 86810
+e 140 1
+28849 86810 28849 86640
+e 141 1
+29019 86810 29019 86640
+e 142 1
+29019 86810 28849 86810
+e 143 1
+30490 86640 29738 86640
+e 144 1
+29738 86810 29738 86640
+e 145 1
+30490 86810 29738 86810
+e 146 1
+28148 86640 27978 86640
+e 147 1
+29068 86640 28898 86640
+e 148 1
+29988 86640 29818 86640
+e 149 1
+27978 86810 27978 86640
+e 150 1
+28148 86810 28148 86640
+e 151 1
+28148 86810 27978 86810
+e 152 1
+28898 86810 28898 86640
+e 153 1
+29068 86810 29068 86640
+e 154 1
+29068 86810 28898 86810
+e 155 1
+29818 86810 29818 86640
+e 156 1
+29988 86810 29988 86640
+e 157 1
+29988 86810 29818 86810
+e 158 1
+28608 87160 28438 87160
+e 159 1
+29528 87160 29358 87160
+e 160 1
+28438 87330 28438 87160
+e 161 1
+28608 87330 28608 87160
+e 162 1
+28608 87330 28438 87330
+e 163 1
+29358 87330 29358 87160
+e 164 1
+29528 87330 29528 87160
+e 165 1
+29528 87330 29358 87330
+e 166 1
+42600 132709 39280 132709
+e 167 1
+39280 132710 39280 132709
+e 168 1
+39280 132710 6260 132710
+e 169 1
+42600 132710 42600 132709
+e 170 1
+160720 132710 42600 132710
+e 171 1
+41204 131229 39234 131229
+e 172 1
+42584 131229 41474 131229
+e 173 1
+39234 132359 39234 131229
+e 174 1
+41204 132359 41204 131229
+e 175 1
+41204 132359 39234 132359
+e 176 1
+41474 132359 41474 131229
+e 177 1
+42584 132359 42584 131229
+e 178 1
+42584 132359 41474 132359
+e 179 1
+41204 133429 39234 133429
+e 180 1
+42584 133429 41474 133429
+e 181 1
+39234 134189 39234 133429
+e 182 1
+41204 134189 41204 133429
+e 183 1
+41204 134189 39234 134189
+e 184 1
+41474 134189 41474 133429
+e 185 1
+42584 134189 42584 133429
+e 186 1
+42584 134189 41474 134189
+e 187 1
+39649 131079 39499 131079
+e 188 1
+40079 131079 39929 131079
+e 189 1
+40509 131079 40359 131079
+e 190 1
+40939 131079 40789 131079
+e 191 1
+41889 131079 41739 131079
+e 192 1
+42319 131079 42169 131079
+e 193 1
+39499 132794 39499 131079
+e 194 1
+39499 132794 39409 132794
+e 195 1
+39649 132794 39649 131079
+e 196 1
+39929 132794 39929 131079
+e 197 1
+39929 132794 39649 132794
+e 198 1
+40359 132794 40359 131079
+e 199 1
+40359 132794 40314 132794
+e 200 1
+40509 132794 40509 131079
+e 201 1
+40789 132794 40789 131079
+e 202 1
+40789 132794 40509 132794
+e 203 1
+40939 132794 40939 131079
+e 204 1
+40984 132794 40939 132794
+e 205 1
+41739 132794 41739 131079
+e 206 1
+41739 132794 41694 132794
+e 207 1
+41889 132794 41889 131079
+e 208 1
+42169 132794 42169 131079
+e 209 1
+42169 132794 41889 132794
+e 210 1
+42319 132794 42319 131079
+e 211 1
+42364 132794 42319 132794
+e 212 1
+39409 133074 39409 132794
+e 213 1
+39499 133074 39409 133074
+e 214 1
+39929 133074 39649 133074
+e 215 1
+40314 133074 40314 132794
+e 216 1
+40359 133074 40314 133074
+e 217 1
+40789 133074 40509 133074
+e 218 1
+40984 133074 40984 132794
+e 219 1
+40984 133074 40939 133074
+e 220 1
+41694 133074 41694 132794
+e 221 1
+41739 133074 41694 133074
+e 222 1
+42169 133074 41889 133074
+e 223 1
+42364 133074 42364 132794
+e 224 1
+42364 133074 42319 133074
+e 225 1
+39499 134339 39499 133074
+e 226 1
+39649 134339 39649 133074
+e 227 1
+39649 134339 39499 134339
+e 228 1
+39929 134339 39929 133074
+e 229 1
+40079 134339 40079 131079
+e 230 1
+40079 134339 39929 134339
+e 231 1
+40359 134339 40359 133074
+e 232 1
+40509 134339 40509 133074
+e 233 1
+40509 134339 40359 134339
+e 234 1
+40789 134339 40789 133074
+e 235 1
+40939 134339 40939 133074
+e 236 1
+40939 134339 40789 134339
+e 237 1
+41739 134339 41739 133074
+e 238 1
+41889 134339 41889 133074
+e 239 1
+41889 134339 41739 134339
+e 240 1
+42169 134339 42169 133074
+e 241 1
+42319 134339 42319 133074
+e 242 1
+42319 134339 42169 134339
+e 243 1
+41049 132749 39389 132749
+e 244 1
+42384 132749 41674 132749
+e 245 1
+39389 133119 39389 132749
+e 246 1
+41049 133119 41049 132749
+e 247 1
+41049 133119 39389 133119
+e 248 1
+41674 133119 41674 132749
+e 249 1
+42384 133119 42384 132749
+e 250 1
+42384 133119 41674 133119
+e 251 1
+25520 12480 25089 12480
+e 252 1
+25089 12650 25089 12480
+e 253 1
+25089 12650 23060 12650
+e 254 1
+25089 16790 24110 16790
+e 255 1
+30149 16790 29170 16790
+e 256 1
+25089 16960 25089 16790
+e 257 1
+25520 16960 25089 16960
+e 258 1
+30149 16960 30149 16790
+e 259 1
+30580 16960 30149 16960
+e 260 1
+23671 20760 23240 20760
+e 261 1
+23671 20930 23671 20760
+e 262 1
+25700 20930 23671 20930
+e 263 1
+32411 25240 32411 25070
+e 264 1
+32411 25240 31980 25240
+e 265 1
+31951 33520 31951 33350
+e 266 1
+31951 33520 31520 33520
+e 267 1
+26009 41630 24550 41630
+e 268 1
+32140 41630 30111 41630
+e 269 1
+26009 41800 26009 41630
+e 270 1
+26440 41800 26009 41800
+e 271 1
+30111 41800 30111 41630
+e 272 1
+30111 41800 29680 41800
+e 273 1
+27820 62160 27389 62160
+e 274 1
+31491 62160 31060 62160
+e 275 1
+27389 62330 27389 62160
+e 276 1
+27389 62330 26410 62330
+e 277 1
+31491 62330 31491 62160
+e 278 1
+31491 70440 31060 70440
+e 279 1
+31491 70610 31491 70440
+e 280 1
+25089 74750 6315 74750
+e 281 1
+25089 74920 25089 74750
+e 282 1
+25520 74920 25089 74920
+e 283 1
+28731 95280 28300 95280
+e 284 1
+28731 95450 28731 95280
+e 285 1
+30760 95450 28731 95450
+e 286 1
+30149 132710 28440 132710
+e 287 1
+30149 132880 30149 132710
+e 288 1
+30580 132880 30149 132880
+e 289 1
+40691 12480 40260 12480
+e 290 1
+40691 12650 40691 12480
+e 291 1
+41670 12650 40691 12650
+e 292 1
+32909 16790 31555 16790
+e 293 1
+32909 16960 32909 16790
+e 294 1
+33340 16960 32909 16960
+e 295 1
+44831 20760 44400 20760
+e 296 1
+47591 20760 47160 20760
+e 297 1
+44831 20930 44831 20760
+e 298 1
+46185 20930 44831 20930
+e 299 1
+47591 20930 47591 20760
+e 300 1
+33390 25070 32411 25070
+e 301 1
+37580 25070 36551 25070
+e 302 1
+36551 25240 36551 25070
+e 303 1
+36551 25240 36120 25240
+e 304 1
+32930 33350 31951 33350
+e 305 1
+36560 37320 36129 37320
+e 306 1
+36129 37490 36129 37320
+e 307 1
+36129 37490 34430 37490
+e 308 1
+42109 41630 41130 41630
+e 309 1
+48040 41630 46211 41630
+e 310 1
+42109 41800 42109 41630
+e 311 1
+42540 41800 42109 41800
+e 312 1
+46211 41800 46211 41630
+e 313 1
+46211 41800 45780 41800
+e 314 1
+37509 58190 36530 58190
+e 315 1
+40269 58190 38915 58190
+e 316 1
+43029 58190 41675 58190
+e 317 1
+37509 58360 37509 58190
+e 318 1
+37940 58360 37509 58360
+e 319 1
+40269 58360 40269 58190
+e 320 1
+40700 58360 40269 58360
+e 321 1
+43029 58360 43029 58190
+e 322 1
+43460 58360 43029 58360
+e 323 1
+33340 62160 32909 62160
+e 324 1
+47140 62160 46709 62160
+e 325 1
+32909 62330 32909 62160
+e 326 1
+32909 62330 31491 62330
+e 327 1
+46709 62330 46709 62160
+e 328 1
+46709 62330 45010 62330
+e 329 1
+36551 70440 36120 70440
+e 330 1
+48520 70440 48089 70440
+e 331 1
+35145 70610 31491 70610
+e 332 1
+36551 70610 36551 70440
+e 333 1
+39500 70610 36551 70610
+e 334 1
+48089 70610 48089 70440
+e 335 1
+48089 70610 46390 70610
+e 336 1
+42569 74750 38391 74750
+e 337 1
+38391 74920 38391 74750
+e 338 1
+38391 74920 37960 74920
+e 339 1
+42569 74920 42569 74750
+e 340 1
+43000 74920 42569 74920
+e 341 1
+42991 87000 42560 87000
+e 342 1
+42991 87170 42991 87000
+e 343 1
+45020 87170 42991 87170
+e 344 1
+48511 91480 48511 91310
+e 345 1
+48511 91480 48080 91480
+e 346 1
+33800 103560 33369 103560
+e 347 1
+33369 103730 33369 103560
+e 348 1
+33369 103730 32390 103730
+e 349 1
+32909 124430 31200 124430
+e 350 1
+38540 124430 37011 124430
+e 351 1
+32909 124600 32909 124430
+e 352 1
+33340 124600 32909 124600
+e 353 1
+37011 124600 37011 124430
+e 354 1
+37011 124600 36580 124600
+e 355 1
+42904 130374 38974 130374
+e 356 1
+38974 130375 38974 130374
+e 357 1
+38974 130375 6315 130375
+e 358 1
+42904 130375 42904 130374
+e 359 1
+42904 132709 38974 132709
+e 360 1
+35655 132710 34251 132710
+e 361 1
+38974 132710 38974 132709
+e 362 1
+38974 132710 38450 132710
+e 363 1
+42904 132710 42904 132709
+e 364 1
+43470 132710 42904 132710
+e 365 1
+34251 132880 34251 132710
+e 366 1
+34251 132880 33820 132880
+e 367 1
+42655 134514 39225 134514
+e 368 1
+39225 134515 39225 134514
+e 369 1
+39225 134515 6315 134515
+e 370 1
+42655 134515 42655 134514
+e 371 1
+52651 20760 52220 20760
+e 372 1
+55411 20760 54980 20760
+e 373 1
+58171 20760 57740 20760
+e 374 1
+49420 20930 47591 20930
+e 375 1
+52651 20930 52651 20760
+e 376 1
+54005 20930 52651 20930
+e 377 1
+55411 20930 55411 20760
+e 378 1
+56765 20930 55411 20930
+e 379 1
+58171 20930 58171 20760
+e 380 1
+60200 20930 58171 20930
+e 381 1
+60011 29040 59580 29040
+e 382 1
+60011 29210 60011 29040
+e 383 1
+62370 29210 60011 29210
+e 384 1
+53580 37320 53149 37320
+e 385 1
+53149 37490 53149 37320
+e 386 1
+53149 37490 50360 37490
+e 387 1
+52165 41630 50811 41630
+e 388 1
+54550 41630 53571 41630
+e 389 1
+50811 41800 50811 41630
+e 390 1
+50811 41800 50380 41800
+e 391 1
+53571 41800 53571 41630
+e 392 1
+53571 41800 53140 41800
+e 393 1
+52191 62160 51760 62160
+e 394 1
+52191 62330 52191 62160
+e 395 1
+54140 62330 52191 62330
+e 396 1
+50340 91310 48511 91310
+e 397 1
+55730 91310 53571 91310
+e 398 1
+53571 91480 53571 91310
+e 399 1
+53571 91480 53140 91480
+e 400 1
+50820 103560 50389 103560
+e 401 1
+50389 103730 50389 103560
+e 402 1
+50389 103730 47520 103730
+e 403 1
+69254 16790 68270 16790
+e 404 1
+75689 16790 74160 16790
+e 405 1
+75689 16960 75689 16790
+e 406 1
+76120 16960 75689 16960
+e 407 1
+80251 16960 80251 16790
+e 408 1
+80251 16960 79820 16960
+e 409 1
+69254 16965 69254 16790
+e 410 1
+70220 16965 69254 16965
+e 411 1
+75660 20760 75229 20760
+e 412 1
+75229 20930 75229 20760
+e 413 1
+75229 20930 73820 20930
+e 414 1
+77994 25070 77260 25070
+e 415 1
+77994 25245 77994 25070
+e 416 1
+78960 25245 77994 25245
+e 417 1
+68291 37320 67860 37320
+e 418 1
+68291 37490 68291 37320
+e 419 1
+70515 37490 68291 37490
+e 420 1
+68860 41630 67371 41630
+e 421 1
+67371 41800 67371 41630
+e 422 1
+67371 41800 66940 41800
+e 423 1
+77026 86995 76060 86995
+e 424 1
+77026 87170 77026 86995
+e 425 1
+81670 87170 77026 87170
+e 426 1
+69709 140990 67880 140990
+e 427 1
+69709 141160 69709 140990
+e 428 1
+70140 141160 69709 141160
+e 429 1
+84840 16790 80251 16790
+e 430 1
+88550 25070 85771 25070
+e 431 1
+85771 25240 85771 25070
+e 432 1
+85771 25240 85340 25240
+e 433 1
+91380 53875 90414 53875
+e 434 1
+90414 54050 90414 53875
+e 435 1
+90414 54050 88030 54050
+e 436 1
+97726 62155 96760 62155
+e 437 1
+97726 62330 97726 62155
+e 438 1
+96080 91310 94051 91310
+e 439 1
+94051 91480 94051 91310
+e 440 1
+94051 91480 93620 91480
+e 441 1
+93169 116150 89020 116150
+e 442 1
+96389 116150 94575 116150
+e 443 1
+93169 116320 93169 116150
+e 444 1
+93600 116320 93169 116320
+e 445 1
+96389 116320 96389 116150
+e 446 1
+96820 116320 96389 116320
+e 447 1
+95900 136680 95469 136680
+e 448 1
+95469 136850 95469 136680
+e 449 1
+95469 136850 93570 136850
+e 450 1
+95929 149270 94490 149270
+e 451 1
+95929 149440 95929 149270
+e 452 1
+96360 149440 95929 149440
+e 453 1
+102740 58190 100491 58190
+e 454 1
+105280 58190 103706 58190
+e 455 1
+100491 58360 100491 58190
+e 456 1
+100491 58360 100060 58360
+e 457 1
+103706 58365 103706 58190
+e 458 1
+103706 58365 102740 58365
+e 459 1
+98630 62330 97726 62330
+e 460 1
+107391 95280 106960 95280
+e 461 1
+107391 95450 107391 95280
+e 462 1
+109800 95450 107391 95450
+e 463 1
+114329 95450 114329 95280
+e 464 1
+114329 95450 112380 95450
+e 465 1
+111720 99590 108311 99590
+e 466 1
+108311 99760 108311 99590
+e 467 1
+108311 99760 107880 99760
+e 468 1
+103251 103560 102820 103560
+e 469 1
+103251 103730 103251 103560
+e 470 1
+107120 103730 103251 103730
+e 471 1
+110800 107870 107391 107870
+e 472 1
+107391 108040 107391 107870
+e 473 1
+107391 108040 106960 108040
+e 474 1
+106940 111840 106509 111840
+e 475 1
+106509 112010 106509 111840
+e 476 1
+106509 112010 104560 112010
+e 477 1
+113874 112010 113874 111835
+e 478 1
+113874 112010 112940 112010
+e 479 1
+99149 116150 97795 116150
+e 480 1
+105589 116150 104625 116150
+e 481 1
+99149 116320 99149 116150
+e 482 1
+99580 116320 99149 116320
+e 483 1
+105589 116320 105589 116150
+e 484 1
+106020 116320 105589 116320
+e 485 1
+100960 128400 100529 128400
+e 486 1
+103720 128400 103289 128400
+e 487 1
+100529 128570 100529 128400
+e 488 1
+100529 128570 99040 128570
+e 489 1
+103289 128570 103289 128400
+e 490 1
+103289 128570 101935 128570
+e 491 1
+109700 136680 109269 136680
+e 492 1
+109269 136850 109269 136680
+e 493 1
+109269 136850 108290 136850
+e 494 1
+105410 140990 102791 140990
+e 495 1
+102791 141160 102791 140990
+e 496 1
+102791 141160 102360 141160
+e 497 1
+101449 149270 98660 149270
+e 498 1
+101449 149440 101449 149270
+e 499 1
+101880 149440 101449 149440
+e 500 1
+102340 153240 101909 153240
+e 501 1
+101909 153410 101909 153240
+e 502 1
+101909 153410 97710 153410
+e 503 1
+119395 8510 116131 8510
+e 504 1
+124909 8510 123520 8510
+e 505 1
+116131 8680 116131 8510
+e 506 1
+116131 8680 115700 8680
+e 507 1
+124909 8680 124909 8510
+e 508 1
+125340 8680 124909 8680
+e 509 1
+123069 16790 121540 16790
+e 510 1
+123069 16960 123069 16790
+e 511 1
+123500 16960 123069 16960
+e 512 1
+115211 20760 114780 20760
+e 513 1
+115211 20930 115211 20760
+e 514 1
+119790 20930 115211 20930
+e 515 1
+121960 41630 117971 41630
+e 516 1
+117971 41800 117971 41630
+e 517 1
+117971 41800 117540 41800
+e 518 1
+128100 78720 127669 78720
+e 519 1
+127669 78890 127669 78720
+e 520 1
+127669 78890 126690 78890
+e 521 1
+114760 95280 114329 95280
+e 522 1
+114840 111835 113874 111835
+e 523 1
+133620 29040 133189 29040
+e 524 1
+133189 29210 133189 29040
+e 525 1
+133189 29210 127610 29210
+e 526 1
+146951 70440 146520 70440
+e 527 1
+146951 70610 146951 70440
+e 528 1
+144970 74750 141431 74750
+e 529 1
+141431 74920 141431 74750
+e 530 1
+141431 74920 141000 74920
+e 531 1
+138211 78720 137780 78720
+e 532 1
+138211 78890 138211 78720
+e 533 1
+141030 78890 138211 78890
+e 534 1
+140485 83030 137291 83030
+e 535 1
+146975 83030 141891 83030
+e 536 1
+137291 83200 137291 83030
+e 537 1
+137291 83200 136860 83200
+e 538 1
+141891 83200 141891 83030
+e 539 1
+141891 83200 141460 83200
+e 540 1
+143280 95280 142849 95280
+e 541 1
+142849 95450 142849 95280
+e 542 1
+142849 95450 141440 95450
+e 543 1
+135029 124430 134050 124430
+e 544 1
+144710 124430 143731 124430
+e 545 1
+135029 124600 135029 124430
+e 546 1
+135460 124600 135029 124600
+e 547 1
+143731 124600 143731 124430
+e 548 1
+143731 124600 143300 124600
+e 549 1
+135760 132710 134531 132710
+e 550 1
+134531 132880 134531 132710
+e 551 1
+134531 132880 134100 132880
+e 552 1
+149310 70610 146951 70610
+e 553 1
+149260 128400 148829 128400
+e 554 1
+153851 128400 153420 128400
+e 555 1
+148829 128570 148829 128400
+e 556 1
+148829 128570 146210 128570
+e 557 1
+153851 128570 153851 128400
+e 558 1
+156270 128570 153851 128570
+e 559 1
+160665 130375 42904 130375
+e 560 1
+160665 134515 42655 134515
+e 561 1
+25520 12480 25089 12480
+e 562 1
+25089 12650 25089 12480
+e 563 1
+25089 12650 23060 12650
+e 564 1
+25089 16790 24110 16790
+e 565 1
+30149 16790 29170 16790
+e 566 1
+25089 16960 25089 16790
+e 567 1
+25520 16960 25089 16960
+e 568 1
+30149 16960 30149 16790
+e 569 1
+30580 16960 30149 16960
+e 570 1
+23671 20760 23240 20760
+e 571 1
+23671 20930 23671 20760
+e 572 1
+25700 20930 23671 20930
+e 573 1
+32411 25240 32411 25070
+e 574 1
+32411 25240 31980 25240
+e 575 1
+31951 33520 31951 33350
+e 576 1
+31951 33520 31520 33520
+e 577 1
+26009 41630 24550 41630
+e 578 1
+32140 41630 30111 41630
+e 579 1
+26009 41800 26009 41630
+e 580 1
+26440 41800 26009 41800
+e 581 1
+30111 41800 30111 41630
+e 582 1
+30111 41800 29680 41800
+e 583 1
+27820 62160 27389 62160
+e 584 1
+31491 62160 31060 62160
+e 585 1
+27389 62330 27389 62160
+e 586 1
+27389 62330 26410 62330
+e 587 1
+31491 62330 31491 62160
+e 588 1
+31491 70440 31060 70440
+e 589 1
+31491 70610 31491 70440
+e 590 1
+25089 74750 6315 74750
+e 591 1
+25089 74920 25089 74750
+e 592 1
+25520 74920 25089 74920
+e 593 1
+28731 95280 28300 95280
+e 594 1
+28731 95450 28731 95280
+e 595 1
+30760 95450 28731 95450
+e 596 1
+30149 132710 28440 132710
+e 597 1
+30149 132880 30149 132710
+e 598 1
+30580 132880 30149 132880
+e 599 1
+40691 12480 40260 12480
+e 600 1
+40691 12650 40691 12480
+e 601 1
+41670 12650 40691 12650
+e 602 1
+32909 16790 31555 16790
+e 603 1
+32909 16960 32909 16790
+e 604 1
+33340 16960 32909 16960
+e 605 1
+44831 20760 44400 20760
+e 606 1
+47591 20760 47160 20760
+e 607 1
+44831 20930 44831 20760
+e 608 1
+46185 20930 44831 20930
+e 609 1
+47591 20930 47591 20760
+e 610 1
+33390 25070 32411 25070
+e 611 1
+37580 25070 36551 25070
+e 612 1
+36551 25240 36551 25070
+e 613 1
+36551 25240 36120 25240
+e 614 1
+32930 33350 31951 33350
+e 615 1
+36560 37320 36129 37320
+e 616 1
+36129 37490 36129 37320
+e 617 1
+36129 37490 34430 37490
+e 618 1
+42109 41630 41130 41630
+e 619 1
+48040 41630 46211 41630
+e 620 1
+42109 41800 42109 41630
+e 621 1
+42540 41800 42109 41800
+e 622 1
+46211 41800 46211 41630
+e 623 1
+46211 41800 45780 41800
+e 624 1
+37509 58190 36530 58190
+e 625 1
+40269 58190 38915 58190
+e 626 1
+43029 58190 41675 58190
+e 627 1
+37509 58360 37509 58190
+e 628 1
+37940 58360 37509 58360
+e 629 1
+40269 58360 40269 58190
+e 630 1
+40700 58360 40269 58360
+e 631 1
+43029 58360 43029 58190
+e 632 1
+43460 58360 43029 58360
+e 633 1
+33340 62160 32909 62160
+e 634 1
+47140 62160 46709 62160
+e 635 1
+32909 62330 32909 62160
+e 636 1
+32909 62330 31491 62330
+e 637 1
+46709 62330 46709 62160
+e 638 1
+46709 62330 45010 62330
+e 639 1
+36551 70440 36120 70440
+e 640 1
+48520 70440 48089 70440
+e 641 1
+35145 70610 31491 70610
+e 642 1
+36551 70610 36551 70440
+e 643 1
+39500 70610 36551 70610
+e 644 1
+48089 70610 48089 70440
+e 645 1
+48089 70610 46390 70610
+e 646 1
+42569 74750 38391 74750
+e 647 1
+38391 74920 38391 74750
+e 648 1
+38391 74920 37960 74920
+e 649 1
+42569 74920 42569 74750
+e 650 1
+43000 74920 42569 74920
+e 651 1
+42991 87000 42560 87000
+e 652 1
+42991 87170 42991 87000
+e 653 1
+45020 87170 42991 87170
+e 654 1
+48511 91480 48511 91310
+e 655 1
+48511 91480 48080 91480
+e 656 1
+33800 103560 33369 103560
+e 657 1
+33369 103730 33369 103560
+e 658 1
+33369 103730 32390 103730
+e 659 1
+32909 124430 31200 124430
+e 660 1
+38540 124430 37011 124430
+e 661 1
+32909 124600 32909 124430
+e 662 1
+33340 124600 32909 124600
+e 663 1
+37011 124600 37011 124430
+e 664 1
+37011 124600 36580 124600
+e 665 1
+42904 130904 38974 130904
+e 666 1
+38974 130905 38974 130904
+e 667 1
+38974 130905 6315 130905
+e 668 1
+42904 130905 42904 130904
+e 669 1
+42655 132709 39225 132709
+e 670 1
+35655 132710 34251 132710
+e 671 1
+39225 132710 39225 132709
+e 672 1
+39225 132710 38450 132710
+e 673 1
+42655 132710 42655 132709
+e 674 1
+43470 132710 42655 132710
+e 675 1
+34251 132880 34251 132710
+e 676 1
+34251 132880 33820 132880
+e 677 1
+42904 134514 38974 134514
+e 678 1
+38974 134515 38974 134514
+e 679 1
+38974 134515 6315 134515
+e 680 1
+42904 134515 42904 134514
+e 681 1
+52651 20760 52220 20760
+e 682 1
+55411 20760 54980 20760
+e 683 1
+58171 20760 57740 20760
+e 684 1
+49420 20930 47591 20930
+e 685 1
+52651 20930 52651 20760
+e 686 1
+54005 20930 52651 20930
+e 687 1
+55411 20930 55411 20760
+e 688 1
+56765 20930 55411 20930
+e 689 1
+58171 20930 58171 20760
+e 690 1
+60200 20930 58171 20930
+e 691 1
+60011 29040 59580 29040
+e 692 1
+60011 29210 60011 29040
+e 693 1
+62370 29210 60011 29210
+e 694 1
+53580 37320 53149 37320
+e 695 1
+53149 37490 53149 37320
+e 696 1
+53149 37490 50360 37490
+e 697 1
+52165 41630 50811 41630
+e 698 1
+54550 41630 53571 41630
+e 699 1
+50811 41800 50811 41630
+e 700 1
+50811 41800 50380 41800
+e 701 1
+53571 41800 53571 41630
+e 702 1
+53571 41800 53140 41800
+e 703 1
+52191 62160 51760 62160
+e 704 1
+52191 62330 52191 62160
+e 705 1
+54140 62330 52191 62330
+e 706 1
+50340 91310 48511 91310
+e 707 1
+55730 91310 53571 91310
+e 708 1
+53571 91480 53571 91310
+e 709 1
+53571 91480 53140 91480
+e 710 1
+50820 103560 50389 103560
+e 711 1
+50389 103730 50389 103560
+e 712 1
+50389 103730 47520 103730
+e 713 1
+69254 16790 68270 16790
+e 714 1
+75689 16790 74160 16790
+e 715 1
+75689 16960 75689 16790
+e 716 1
+76120 16960 75689 16960
+e 717 1
+80251 16960 80251 16790
+e 718 1
+80251 16960 79820 16960
+e 719 1
+69254 16965 69254 16790
+e 720 1
+70220 16965 69254 16965
+e 721 1
+75660 20760 75229 20760
+e 722 1
+75229 20930 75229 20760
+e 723 1
+75229 20930 73820 20930
+e 724 1
+77994 25070 77260 25070
+e 725 1
+77994 25245 77994 25070
+e 726 1
+78960 25245 77994 25245
+e 727 1
+68291 37320 67860 37320
+e 728 1
+68291 37490 68291 37320
+e 729 1
+70515 37490 68291 37490
+e 730 1
+68860 41630 67371 41630
+e 731 1
+67371 41800 67371 41630
+e 732 1
+67371 41800 66940 41800
+e 733 1
+77026 86995 76060 86995
+e 734 1
+77026 87170 77026 86995
+e 735 1
+81670 87170 77026 87170
+e 736 1
+69709 140990 67880 140990
+e 737 1
+69709 141160 69709 140990
+e 738 1
+70140 141160 69709 141160
+e 739 1
+84840 16790 80251 16790
+e 740 1
+88550 25070 85771 25070
+e 741 1
+85771 25240 85771 25070
+e 742 1
+85771 25240 85340 25240
+e 743 1
+91380 53875 90414 53875
+e 744 1
+90414 54050 90414 53875
+e 745 1
+90414 54050 88030 54050
+e 746 1
+97726 62155 96760 62155
+e 747 1
+97726 62330 97726 62155
+e 748 1
+96080 91310 94051 91310
+e 749 1
+94051 91480 94051 91310
+e 750 1
+94051 91480 93620 91480
+e 751 1
+93169 116150 89020 116150
+e 752 1
+96389 116150 94575 116150
+e 753 1
+93169 116320 93169 116150
+e 754 1
+93600 116320 93169 116320
+e 755 1
+96389 116320 96389 116150
+e 756 1
+96820 116320 96389 116320
+e 757 1
+95900 136680 95469 136680
+e 758 1
+95469 136850 95469 136680
+e 759 1
+95469 136850 93570 136850
+e 760 1
+95929 149270 94490 149270
+e 761 1
+95929 149440 95929 149270
+e 762 1
+96360 149440 95929 149440
+e 763 1
+102740 58190 100491 58190
+e 764 1
+105280 58190 103706 58190
+e 765 1
+100491 58360 100491 58190
+e 766 1
+100491 58360 100060 58360
+e 767 1
+103706 58365 103706 58190
+e 768 1
+103706 58365 102740 58365
+e 769 1
+98630 62330 97726 62330
+e 770 1
+107391 95280 106960 95280
+e 771 1
+107391 95450 107391 95280
+e 772 1
+109800 95450 107391 95450
+e 773 1
+114329 95450 114329 95280
+e 774 1
+114329 95450 112380 95450
+e 775 1
+111720 99590 108311 99590
+e 776 1
+108311 99760 108311 99590
+e 777 1
+108311 99760 107880 99760
+e 778 1
+103251 103560 102820 103560
+e 779 1
+103251 103730 103251 103560
+e 780 1
+107120 103730 103251 103730
+e 781 1
+110800 107870 107391 107870
+e 782 1
+107391 108040 107391 107870
+e 783 1
+107391 108040 106960 108040
+e 784 1
+106940 111840 106509 111840
+e 785 1
+106509 112010 106509 111840
+e 786 1
+106509 112010 104560 112010
+e 787 1
+113874 112010 113874 111835
+e 788 1
+113874 112010 112940 112010
+e 789 1
+99149 116150 97795 116150
+e 790 1
+105589 116150 104625 116150
+e 791 1
+99149 116320 99149 116150
+e 792 1
+99580 116320 99149 116320
+e 793 1
+105589 116320 105589 116150
+e 794 1
+106020 116320 105589 116320
+e 795 1
+100960 128400 100529 128400
+e 796 1
+103720 128400 103289 128400
+e 797 1
+100529 128570 100529 128400
+e 798 1
+100529 128570 99040 128570
+e 799 1
+103289 128570 103289 128400
+e 800 1
+103289 128570 101935 128570
+e 801 1
+109700 136680 109269 136680
+e 802 1
+109269 136850 109269 136680
+e 803 1
+109269 136850 108290 136850
+e 804 1
+105410 140990 102791 140990
+e 805 1
+102791 141160 102791 140990
+e 806 1
+102791 141160 102360 141160
+e 807 1
+101449 149270 98660 149270
+e 808 1
+101449 149440 101449 149270
+e 809 1
+101880 149440 101449 149440
+e 810 1
+102340 153240 101909 153240
+e 811 1
+101909 153410 101909 153240
+e 812 1
+101909 153410 97710 153410
+e 813 1
+119395 8510 116131 8510
+e 814 1
+124909 8510 123520 8510
+e 815 1
+116131 8680 116131 8510
+e 816 1
+116131 8680 115700 8680
+e 817 1
+124909 8680 124909 8510
+e 818 1
+125340 8680 124909 8680
+e 819 1
+123069 16790 121540 16790
+e 820 1
+123069 16960 123069 16790
+e 821 1
+123500 16960 123069 16960
+e 822 1
+115211 20760 114780 20760
+e 823 1
+115211 20930 115211 20760
+e 824 1
+119790 20930 115211 20930
+e 825 1
+121960 41630 117971 41630
+e 826 1
+117971 41800 117971 41630
+e 827 1
+117971 41800 117540 41800
+e 828 1
+128100 78720 127669 78720
+e 829 1
+127669 78890 127669 78720
+e 830 1
+127669 78890 126690 78890
+e 831 1
+114760 95280 114329 95280
+e 832 1
+114840 111835 113874 111835
+e 833 1
+133620 29040 133189 29040
+e 834 1
+133189 29210 133189 29040
+e 835 1
+133189 29210 127610 29210
+e 836 1
+146951 70440 146520 70440
+e 837 1
+146951 70610 146951 70440
+e 838 1
+144970 74750 141431 74750
+e 839 1
+141431 74920 141431 74750
+e 840 1
+141431 74920 141000 74920
+e 841 1
+138211 78720 137780 78720
+e 842 1
+138211 78890 138211 78720
+e 843 1
+141030 78890 138211 78890
+e 844 1
+140485 83030 137291 83030
+e 845 1
+146975 83030 141891 83030
+e 846 1
+137291 83200 137291 83030
+e 847 1
+137291 83200 136860 83200
+e 848 1
+141891 83200 141891 83030
+e 849 1
+141891 83200 141460 83200
+e 850 1
+143280 95280 142849 95280
+e 851 1
+142849 95450 142849 95280
+e 852 1
+142849 95450 141440 95450
+e 853 1
+135029 124430 134050 124430
+e 854 1
+144710 124430 143731 124430
+e 855 1
+135029 124600 135029 124430
+e 856 1
+135460 124600 135029 124600
+e 857 1
+143731 124600 143731 124430
+e 858 1
+143731 124600 143300 124600
+e 859 1
+135760 132710 134531 132710
+e 860 1
+134531 132880 134531 132710
+e 861 1
+134531 132880 134100 132880
+e 862 1
+149310 70610 146951 70610
+e 863 1
+149260 128400 148829 128400
+e 864 1
+153851 128400 153420 128400
+e 865 1
+148829 128570 148829 128400
+e 866 1
+148829 128570 146210 128570
+e 867 1
+153851 128570 153851 128400
+e 868 1
+156270 128570 153851 128570
+e 869 1
+160665 130905 42904 130905
+e 870 1
+160665 134515 42904 134515
+e 871 1
+39644 130554 39474 130554
+e 872 1
+40104 130554 39934 130554
+e 873 1
+40564 130554 40394 130554
+e 874 1
+41024 130554 40854 130554
+e 875 1
+41484 130554 41314 130554
+e 876 1
+41944 130554 41774 130554
+e 877 1
+42404 130554 42234 130554
+e 878 1
+39644 130555 39644 130554
+e 879 1
+39645 130555 39644 130555
+e 880 1
+40564 130555 40564 130554
+e 881 1
+40565 130555 40564 130555
+e 882 1
+41024 130555 41024 130554
+e 883 1
+41025 130555 41024 130555
+e 884 1
+41944 130555 41944 130554
+e 885 1
+41945 130555 41944 130555
+e 886 1
+42404 130555 42404 130554
+e 887 1
+42405 130555 42404 130555
+e 888 1
+39474 130724 39474 130554
+e 889 1
+39475 130724 39474 130724
+e 890 1
+39934 130724 39934 130554
+e 891 1
+40104 130724 40104 130554
+e 892 1
+40104 130724 39934 130724
+e 893 1
+40394 130724 40394 130554
+e 894 1
+40395 130724 40394 130724
+e 895 1
+40854 130724 40854 130554
+e 896 1
+40855 130724 40854 130724
+e 897 1
+41314 130724 41314 130554
+e 898 1
+41484 130724 41484 130554
+e 899 1
+41484 130724 41314 130724
+e 900 1
+41774 130724 41774 130554
+e 901 1
+41775 130724 41774 130724
+e 902 1
+42234 130724 42234 130554
+e 903 1
+42235 130724 42234 130724
+e 904 1
+39475 130725 39475 130724
+e 905 1
+39645 130725 39645 130555
+e 906 1
+39645 130725 39475 130725
+e 907 1
+40395 130725 40395 130724
+e 908 1
+40565 130725 40565 130555
+e 909 1
+40565 130725 40395 130725
+e 910 1
+40855 130725 40855 130724
+e 911 1
+41025 130725 41025 130555
+e 912 1
+41025 130725 40855 130725
+e 913 1
+41775 130725 41775 130724
+e 914 1
+41945 130725 41945 130555
+e 915 1
+41945 130725 41775 130725
+e 916 1
+42235 130725 42235 130724
+e 917 1
+42405 130725 42405 130555
+e 918 1
+42405 130725 42235 130725
+e 919 1
+39444 131369 39274 131369
+e 920 1
+39874 131369 39704 131369
+e 921 1
+40304 131369 40134 131369
+e 922 1
+40734 131369 40564 131369
+e 923 1
+41164 131369 40994 131369
+e 924 1
+41684 131369 41514 131369
+e 925 1
+42114 131369 41944 131369
+e 926 1
+42544 131369 42374 131369
+e 927 1
+39274 131539 39274 131369
+e 928 1
+39444 131539 39444 131369
+e 929 1
+39444 131539 39274 131539
+e 930 1
+39704 131539 39704 131369
+e 931 1
+39874 131539 39874 131369
+e 932 1
+39874 131539 39704 131539
+e 933 1
+40134 131539 40134 131369
+e 934 1
+40304 131539 40304 131369
+e 935 1
+40304 131539 40134 131539
+e 936 1
+40564 131539 40564 131369
+e 937 1
+40734 131539 40734 131369
+e 938 1
+40734 131539 40564 131539
+e 939 1
+40994 131539 40994 131369
+e 940 1
+41164 131539 41164 131369
+e 941 1
+41164 131539 40994 131539
+e 942 1
+41514 131539 41514 131369
+e 943 1
+41684 131539 41684 131369
+e 944 1
+41684 131539 41514 131539
+e 945 1
+41944 131539 41944 131369
+e 946 1
+42114 131539 42114 131369
+e 947 1
+42114 131539 41944 131539
+e 948 1
+42374 131539 42374 131369
+e 949 1
+42544 131539 42544 131369
+e 950 1
+42544 131539 42374 131539
+e 951 1
+39444 131709 39274 131709
+e 952 1
+39874 131709 39704 131709
+e 953 1
+40304 131709 40134 131709
+e 954 1
+40734 131709 40564 131709
+e 955 1
+41164 131709 40994 131709
+e 956 1
+41684 131709 41514 131709
+e 957 1
+42114 131709 41944 131709
+e 958 1
+42544 131709 42374 131709
+e 959 1
+39274 131879 39274 131709
+e 960 1
+39444 131879 39444 131709
+e 961 1
+39444 131879 39274 131879
+e 962 1
+39704 131879 39704 131709
+e 963 1
+39874 131879 39874 131709
+e 964 1
+39874 131879 39704 131879
+e 965 1
+40134 131879 40134 131709
+e 966 1
+40304 131879 40304 131709
+e 967 1
+40304 131879 40134 131879
+e 968 1
+40564 131879 40564 131709
+e 969 1
+40734 131879 40734 131709
+e 970 1
+40734 131879 40564 131879
+e 971 1
+40994 131879 40994 131709
+e 972 1
+41164 131879 41164 131709
+e 973 1
+41164 131879 40994 131879
+e 974 1
+41514 131879 41514 131709
+e 975 1
+41684 131879 41684 131709
+e 976 1
+41684 131879 41514 131879
+e 977 1
+41944 131879 41944 131709
+e 978 1
+42114 131879 42114 131709
+e 979 1
+42114 131879 41944 131879
+e 980 1
+42374 131879 42374 131709
+e 981 1
+42544 131879 42544 131709
+e 982 1
+42544 131879 42374 131879
+e 983 1
+39444 132049 39274 132049
+e 984 1
+39874 132049 39704 132049
+e 985 1
+40304 132049 40134 132049
+e 986 1
+40734 132049 40564 132049
+e 987 1
+41164 132049 40994 132049
+e 988 1
+41684 132049 41514 132049
+e 989 1
+42114 132049 41944 132049
+e 990 1
+42544 132049 42374 132049
+e 991 1
+39274 132219 39274 132049
+e 992 1
+39444 132219 39444 132049
+e 993 1
+39444 132219 39274 132219
+e 994 1
+39704 132219 39704 132049
+e 995 1
+39874 132219 39874 132049
+e 996 1
+39874 132219 39704 132219
+e 997 1
+40134 132219 40134 132049
+e 998 1
+40304 132219 40304 132049
+e 999 1
+40304 132219 40134 132219
+e 1000 1
+40564 132219 40564 132049
+e 1001 1
+40734 132219 40734 132049
+e 1002 1
+40734 132219 40564 132219
+e 1003 1
+40994 132219 40994 132049
+e 1004 1
+41164 132219 41164 132049
+e 1005 1
+41164 132219 40994 132219
+e 1006 1
+41514 132219 41514 132049
+e 1007 1
+41684 132219 41684 132049
+e 1008 1
+41684 132219 41514 132219
+e 1009 1
+41944 132219 41944 132049
+e 1010 1
+42114 132219 42114 132049
+e 1011 1
+42114 132219 41944 132219
+e 1012 1
+42374 132219 42374 132049
+e 1013 1
+42544 132219 42544 132049
+e 1014 1
+42544 132219 42374 132219
+e 1015 1
+39659 132849 39489 132849
+e 1016 1
+39999 132849 39829 132849
+e 1017 1
+40564 132849 40394 132849
+e 1018 1
+40904 132849 40734 132849
+e 1019 1
+41944 132849 41774 132849
+e 1020 1
+42284 132849 42114 132849
+e 1021 1
+39489 133019 39489 132849
+e 1022 1
+39659 133019 39659 132849
+e 1023 1
+39659 133019 39489 133019
+e 1024 1
+39829 133019 39829 132849
+e 1025 1
+39999 133019 39999 132849
+e 1026 1
+39999 133019 39829 133019
+e 1027 1
+40394 133019 40394 132849
+e 1028 1
+40564 133019 40564 132849
+e 1029 1
+40564 133019 40394 133019
+e 1030 1
+40734 133019 40734 132849
+e 1031 1
+40904 133019 40904 132849
+e 1032 1
+40904 133019 40734 133019
+e 1033 1
+41774 133019 41774 132849
+e 1034 1
+41944 133019 41944 132849
+e 1035 1
+41944 133019 41774 133019
+e 1036 1
+42114 133019 42114 132849
+e 1037 1
+42284 133019 42284 132849
+e 1038 1
+42284 133019 42114 133019
+e 1039 1
+39444 133554 39274 133554
+e 1040 1
+39874 133554 39704 133554
+e 1041 1
+40304 133554 40134 133554
+e 1042 1
+40734 133554 40564 133554
+e 1043 1
+41164 133554 40994 133554
+e 1044 1
+41684 133554 41514 133554
+e 1045 1
+42114 133554 41944 133554
+e 1046 1
+42544 133554 42374 133554
+e 1047 1
+39274 133724 39274 133554
+e 1048 1
+39444 133724 39444 133554
+e 1049 1
+39444 133724 39274 133724
+e 1050 1
+39704 133724 39704 133554
+e 1051 1
+39874 133724 39874 133554
+e 1052 1
+39874 133724 39704 133724
+e 1053 1
+40134 133724 40134 133554
+e 1054 1
+40304 133724 40304 133554
+e 1055 1
+40304 133724 40134 133724
+e 1056 1
+40564 133724 40564 133554
+e 1057 1
+40734 133724 40734 133554
+e 1058 1
+40734 133724 40564 133724
+e 1059 1
+40994 133724 40994 133554
+e 1060 1
+41164 133724 41164 133554
+e 1061 1
+41164 133724 40994 133724
+e 1062 1
+41514 133724 41514 133554
+e 1063 1
+41684 133724 41684 133554
+e 1064 1
+41684 133724 41514 133724
+e 1065 1
+41944 133724 41944 133554
+e 1066 1
+42114 133724 42114 133554
+e 1067 1
+42114 133724 41944 133724
+e 1068 1
+42374 133724 42374 133554
+e 1069 1
+42544 133724 42544 133554
+e 1070 1
+42544 133724 42374 133724
+e 1071 1
+39444 133894 39274 133894
+e 1072 1
+39874 133894 39704 133894
+e 1073 1
+40304 133894 40134 133894
+e 1074 1
+40734 133894 40564 133894
+e 1075 1
+41164 133894 40994 133894
+e 1076 1
+41684 133894 41514 133894
+e 1077 1
+42114 133894 41944 133894
+e 1078 1
+42544 133894 42374 133894
+e 1079 1
+39274 134064 39274 133894
+e 1080 1
+39444 134064 39444 133894
+e 1081 1
+39444 134064 39274 134064
+e 1082 1
+39704 134064 39704 133894
+e 1083 1
+39874 134064 39874 133894
+e 1084 1
+39874 134064 39704 134064
+e 1085 1
+40134 134064 40134 133894
+e 1086 1
+40304 134064 40304 133894
+e 1087 1
+40304 134064 40134 134064
+e 1088 1
+40564 134064 40564 133894
+e 1089 1
+40734 134064 40734 133894
+e 1090 1
+40734 134064 40564 134064
+e 1091 1
+40994 134064 40994 133894
+e 1092 1
+41164 134064 41164 133894
+e 1093 1
+41164 134064 40994 134064
+e 1094 1
+41514 134064 41514 133894
+e 1095 1
+41684 134064 41684 133894
+e 1096 1
+41684 134064 41514 134064
+e 1097 1
+41944 134064 41944 133894
+e 1098 1
+42114 134064 42114 133894
+e 1099 1
+42114 134064 41944 134064
+e 1100 1
+42374 134064 42374 133894
+e 1101 1
+42544 134064 42544 133894
+e 1102 1
+42544 134064 42374 134064
+e 1103 1
+39644 134694 39474 134694
+e 1104 1
+40104 134694 39934 134694
+e 1105 1
+40564 134694 40394 134694
+e 1106 1
+41024 134694 40854 134694
+e 1107 1
+41484 134694 41314 134694
+e 1108 1
+41944 134694 41774 134694
+e 1109 1
+42404 134694 42234 134694
+e 1110 1
+39644 134695 39644 134694
+e 1111 1
+39645 134695 39644 134695
+e 1112 1
+40104 134695 40104 134694
+e 1113 1
+40105 134695 40104 134695
+e 1114 1
+40564 134695 40564 134694
+e 1115 1
+40565 134695 40564 134695
+e 1116 1
+41024 134695 41024 134694
+e 1117 1
+41025 134695 41024 134695
+e 1118 1
+41484 134695 41484 134694
+e 1119 1
+41485 134695 41484 134695
+e 1120 1
+41944 134695 41944 134694
+e 1121 1
+41945 134695 41944 134695
+e 1122 1
+42404 134695 42404 134694
+e 1123 1
+42405 134695 42404 134695
+e 1124 1
+39474 134864 39474 134694
+e 1125 1
+39475 134864 39474 134864
+e 1126 1
+39934 134864 39934 134694
+e 1127 1
+39935 134864 39934 134864
+e 1128 1
+40394 134864 40394 134694
+e 1129 1
+40395 134864 40394 134864
+e 1130 1
+40854 134864 40854 134694
+e 1131 1
+40855 134864 40854 134864
+e 1132 1
+41314 134864 41314 134694
+e 1133 1
+41315 134864 41314 134864
+e 1134 1
+41774 134864 41774 134694
+e 1135 1
+41775 134864 41774 134864
+e 1136 1
+42234 134864 42234 134694
+e 1137 1
+42235 134864 42234 134864
+e 1138 1
+39475 134865 39475 134864
+e 1139 1
+39645 134865 39645 134695
+e 1140 1
+39645 134865 39475 134865
+e 1141 1
+39935 134865 39935 134864
+e 1142 1
+40105 134865 40105 134695
+e 1143 1
+40105 134865 39935 134865
+e 1144 1
+40395 134865 40395 134864
+e 1145 1
+40565 134865 40565 134695
+e 1146 1
+40565 134865 40395 134865
+e 1147 1
+40855 134865 40855 134864
+e 1148 1
+41025 134865 41025 134695
+e 1149 1
+41025 134865 40855 134865
+e 1150 1
+41315 134865 41315 134864
+e 1151 1
+41485 134865 41485 134695
+e 1152 1
+41485 134865 41315 134865
+e 1153 1
+41775 134865 41775 134864
+e 1154 1
+41945 134865 41945 134695
+e 1155 1
+41945 134865 41775 134865
+e 1156 1
+42235 134865 42235 134864
+e 1157 1
+42405 134865 42405 134695
+e 1158 1
+42405 134865 42235 134865
+e 1159 1
+40564 130765 38925 130765
+e 1160 1
+41944 130765 40734 130765
+e 1161 1
+42955 130765 42114 130765
+e 1162 1
+39444 131229 39274 131229
+e 1163 1
+39874 131229 39704 131229
+e 1164 1
+40304 131229 40134 131229
+e 1165 1
+41164 131229 40994 131229
+e 1166 1
+41684 131229 41514 131229
+e 1167 1
+42544 131229 42374 131229
+e 1168 1
+39274 132359 39274 131229
+e 1169 1
+39444 132359 39444 131229
+e 1170 1
+39444 132359 39274 132359
+e 1171 1
+39704 132359 39704 131229
+e 1172 1
+39874 132359 39874 131229
+e 1173 1
+39874 132359 39704 132359
+e 1174 1
+40134 132359 40134 131229
+e 1175 1
+40304 132359 40304 131229
+e 1176 1
+40304 132359 40134 132359
+e 1177 1
+40564 132359 40564 130765
+e 1178 1
+40734 132359 40734 130765
+e 1179 1
+40734 132359 40564 132359
+e 1180 1
+40994 132359 40994 131229
+e 1181 1
+41164 132359 41164 131229
+e 1182 1
+41164 132359 40994 132359
+e 1183 1
+41514 132359 41514 131229
+e 1184 1
+41684 132359 41684 131229
+e 1185 1
+41684 132359 41514 132359
+e 1186 1
+41944 132359 41944 130765
+e 1187 1
+42114 132359 42114 130765
+e 1188 1
+42114 132359 41944 132359
+e 1189 1
+42374 132359 42374 131229
+e 1190 1
+42544 132359 42544 131229
+e 1191 1
+42544 132359 42374 132359
+e 1192 1
+40079 132849 39395 132849
+e 1193 1
+40984 132849 40314 132849
+e 1194 1
+42364 132849 41694 132849
+e 1195 1
+39395 133019 39395 132849
+e 1196 1
+40079 133019 40079 132849
+e 1197 1
+40079 133019 39395 133019
+e 1198 1
+40314 133019 40314 132849
+e 1199 1
+40984 133019 40984 132849
+e 1200 1
+40984 133019 40314 133019
+e 1201 1
+41694 133019 41694 132849
+e 1202 1
+42364 133019 42364 132849
+e 1203 1
+42364 133019 41694 133019
+e 1204 1
+39444 133429 39274 133429
+e 1205 1
+39874 133429 39704 133429
+e 1206 1
+40304 133429 40134 133429
+e 1207 1
+40734 133429 40564 133429
+e 1208 1
+41164 133429 40994 133429
+e 1209 1
+41684 133429 41514 133429
+e 1210 1
+42114 133429 41944 133429
+e 1211 1
+42544 133429 42374 133429
+e 1212 1
+41164 134085 41164 133429
+e 1213 1
+41165 134085 41164 134085
+e 1214 1
+39704 134189 39704 133429
+e 1215 1
+39874 134189 39874 133429
+e 1216 1
+39874 134189 39704 134189
+e 1217 1
+40564 134189 40564 133429
+e 1218 1
+40734 134189 40734 133429
+e 1219 1
+40734 134189 40564 134189
+e 1220 1
+40994 134189 40994 133429
+e 1221 1
+40995 134189 40994 134189
+e 1222 1
+41514 134189 41514 133429
+e 1223 1
+41684 134189 41684 133429
+e 1224 1
+41684 134189 41514 134189
+e 1225 1
+41944 134189 41944 133429
+e 1226 1
+42114 134189 42114 133429
+e 1227 1
+42114 134189 41944 134189
+e 1228 1
+42374 134189 42374 133429
+e 1229 1
+42544 134189 42544 133429
+e 1230 1
+42544 134189 42374 134189
+e 1231 1
+39274 134655 39274 133429
+e 1232 1
+39274 134655 38925 134655
+e 1233 1
+39444 134655 39444 133429
+e 1234 1
+40134 134655 40134 133429
+e 1235 1
+40134 134655 39444 134655
+e 1236 1
+40304 134655 40304 133429
+e 1237 1
+40995 134655 40995 134189
+e 1238 1
+40995 134655 40304 134655
+e 1239 1
+41165 134655 41165 134085
+e 1240 1
+99082 65805 98535 65805
+e 1241 1
+99082 65975 99082 65805
+e 1242 1
+99082 65975 98535 65975
+e 1243 1
+99985 66380 99161 66380
+e 1244 1
+99161 66550 99161 66380
+e 1245 1
+99985 66550 99161 66550
+e 1246 1
+100390 66830 99148 66830
+e 1247 1
+99148 67000 99148 66830
+e 1248 1
+100390 67000 99148 67000
+e 1249 1
+39644 130554 39474 130554
+e 1250 1
+40104 130554 39934 130554
+e 1251 1
+40564 130554 40394 130554
+e 1252 1
+41024 130554 40854 130554
+e 1253 1
+41484 130554 41314 130554
+e 1254 1
+41944 130554 41774 130554
+e 1255 1
+42404 130554 42234 130554
+e 1256 1
+39644 130555 39644 130554
+e 1257 1
+39645 130555 39644 130555
+e 1258 1
+40564 130555 40564 130554
+e 1259 1
+40565 130555 40564 130555
+e 1260 1
+41024 130555 41024 130554
+e 1261 1
+41025 130555 41024 130555
+e 1262 1
+41944 130555 41944 130554
+e 1263 1
+41945 130555 41944 130555
+e 1264 1
+42404 130555 42404 130554
+e 1265 1
+42405 130555 42404 130555
+e 1266 1
+39474 130724 39474 130554
+e 1267 1
+39475 130724 39474 130724
+e 1268 1
+39934 130724 39934 130554
+e 1269 1
+40104 130724 40104 130554
+e 1270 1
+40104 130724 39934 130724
+e 1271 1
+40394 130724 40394 130554
+e 1272 1
+40395 130724 40394 130724
+e 1273 1
+40854 130724 40854 130554
+e 1274 1
+40855 130724 40854 130724
+e 1275 1
+41314 130724 41314 130554
+e 1276 1
+41484 130724 41484 130554
+e 1277 1
+41484 130724 41314 130724
+e 1278 1
+41774 130724 41774 130554
+e 1279 1
+41775 130724 41774 130724
+e 1280 1
+42234 130724 42234 130554
+e 1281 1
+42235 130724 42234 130724
+e 1282 1
+39475 130725 39475 130724
+e 1283 1
+39645 130725 39645 130555
+e 1284 1
+39645 130725 39475 130725
+e 1285 1
+40395 130725 40395 130724
+e 1286 1
+40565 130725 40565 130555
+e 1287 1
+40565 130725 40395 130725
+e 1288 1
+40855 130725 40855 130724
+e 1289 1
+41025 130725 41025 130555
+e 1290 1
+41025 130725 40855 130725
+e 1291 1
+41775 130725 41775 130724
+e 1292 1
+41945 130725 41945 130555
+e 1293 1
+41945 130725 41775 130725
+e 1294 1
+42235 130725 42235 130724
+e 1295 1
+42405 130725 42405 130555
+e 1296 1
+42405 130725 42235 130725
+e 1297 1
+39444 131339 39274 131339
+e 1298 1
+40304 131339 40134 131339
+e 1299 1
+41164 131339 40994 131339
+e 1300 1
+41684 131339 41514 131339
+e 1301 1
+42544 131339 42374 131339
+e 1302 1
+39274 131509 39274 131339
+e 1303 1
+39444 131509 39444 131339
+e 1304 1
+39444 131509 39274 131509
+e 1305 1
+40134 131509 40134 131339
+e 1306 1
+40304 131509 40304 131339
+e 1307 1
+40304 131509 40134 131509
+e 1308 1
+40994 131509 40994 131339
+e 1309 1
+41164 131509 41164 131339
+e 1310 1
+41164 131509 40994 131509
+e 1311 1
+41514 131509 41514 131339
+e 1312 1
+41684 131509 41684 131339
+e 1313 1
+41684 131509 41514 131509
+e 1314 1
+42374 131509 42374 131339
+e 1315 1
+42544 131509 42544 131339
+e 1316 1
+42544 131509 42374 131509
+e 1317 1
+39874 131795 39704 131795
+e 1318 1
+39704 131965 39704 131795
+e 1319 1
+39874 131965 39874 131795
+e 1320 1
+39874 131965 39704 131965
+e 1321 1
+39645 132849 39475 132849
+e 1322 1
+40565 132849 40395 132849
+e 1323 1
+41944 132849 41774 132849
+e 1324 1
+39475 133019 39475 132849
+e 1325 1
+39645 133019 39645 132849
+e 1326 1
+39645 133019 39475 133019
+e 1327 1
+40395 133019 40395 132849
+e 1328 1
+40565 133019 40565 132849
+e 1329 1
+40565 133019 40395 133019
+e 1330 1
+41774 133019 41774 132849
+e 1331 1
+41944 133019 41944 132849
+e 1332 1
+41944 133019 41774 133019
+e 1333 1
+40734 133509 40564 133509
+e 1334 1
+42114 133509 41944 133509
+e 1335 1
+42544 133579 42374 133579
+e 1336 1
+40564 133679 40564 133509
+e 1337 1
+40734 133679 40734 133509
+e 1338 1
+40734 133679 40564 133679
+e 1339 1
+41944 133679 41944 133509
+e 1340 1
+42114 133679 42114 133509
+e 1341 1
+42114 133679 41944 133679
+e 1342 1
+42374 133749 42374 133579
+e 1343 1
+42544 133749 42544 133579
+e 1344 1
+42544 133749 42374 133749
+e 1345 1
+39874 133924 39704 133924
+e 1346 1
+41684 133939 41514 133939
+e 1347 1
+42544 133939 42374 133939
+e 1348 1
+39704 134094 39704 133924
+e 1349 1
+39874 134094 39874 133924
+e 1350 1
+39874 134094 39704 134094
+e 1351 1
+41514 134109 41514 133939
+e 1352 1
+41684 134109 41684 133939
+e 1353 1
+41684 134109 41514 134109
+e 1354 1
+42374 134109 42374 133939
+e 1355 1
+42544 134109 42544 133939
+e 1356 1
+42544 134109 42374 134109
+e 1357 1
+39644 134694 39474 134694
+e 1358 1
+40104 134694 39934 134694
+e 1359 1
+40564 134694 40394 134694
+e 1360 1
+41024 134694 40854 134694
+e 1361 1
+41484 134694 41314 134694
+e 1362 1
+41944 134694 41774 134694
+e 1363 1
+42404 134694 42234 134694
+e 1364 1
+39644 134695 39644 134694
+e 1365 1
+39645 134695 39644 134695
+e 1366 1
+40104 134695 40104 134694
+e 1367 1
+40105 134695 40104 134695
+e 1368 1
+40564 134695 40564 134694
+e 1369 1
+40565 134695 40564 134695
+e 1370 1
+41024 134695 41024 134694
+e 1371 1
+41025 134695 41024 134695
+e 1372 1
+41484 134695 41484 134694
+e 1373 1
+41485 134695 41484 134695
+e 1374 1
+41944 134695 41944 134694
+e 1375 1
+41945 134695 41944 134695
+e 1376 1
+42404 134695 42404 134694
+e 1377 1
+42405 134695 42404 134695
+e 1378 1
+39474 134864 39474 134694
+e 1379 1
+39475 134864 39474 134864
+e 1380 1
+39934 134864 39934 134694
+e 1381 1
+39935 134864 39934 134864
+e 1382 1
+40394 134864 40394 134694
+e 1383 1
+40395 134864 40394 134864
+e 1384 1
+40854 134864 40854 134694
+e 1385 1
+40855 134864 40854 134864
+e 1386 1
+41314 134864 41314 134694
+e 1387 1
+41315 134864 41314 134864
+e 1388 1
+41774 134864 41774 134694
+e 1389 1
+41775 134864 41774 134864
+e 1390 1
+42234 134864 42234 134694
+e 1391 1
+42235 134864 42234 134864
+e 1392 1
+39475 134865 39475 134864
+e 1393 1
+39645 134865 39645 134695
+e 1394 1
+39645 134865 39475 134865
+e 1395 1
+39935 134865 39935 134864
+e 1396 1
+40105 134865 40105 134695
+e 1397 1
+40105 134865 39935 134865
+e 1398 1
+40395 134865 40395 134864
+e 1399 1
+40565 134865 40565 134695
+e 1400 1
+40565 134865 40395 134865
+e 1401 1
+40855 134865 40855 134864
+e 1402 1
+41025 134865 41025 134695
+e 1403 1
+41025 134865 40855 134865
+e 1404 1
+41315 134865 41315 134864
+e 1405 1
+41485 134865 41485 134695
+e 1406 1
+41485 134865 41315 134865
+e 1407 1
+41775 134865 41775 134864
+e 1408 1
+41945 134865 41945 134695
+e 1409 1
+41945 134865 41775 134865
+e 1410 1
+42235 134865 42235 134864
+e 1411 1
+42405 134865 42405 134695
+e 1412 1
+42405 134865 42235 134865
+e 1413 1
+99215 65072 99045 65072
+e 1414 1
+100135 65129 99965 65129
+e 1415 1
+99045 65242 99045 65072
+e 1416 1
+99215 65242 99215 65072
+e 1417 1
+99215 65242 99045 65242
+e 1418 1
+99965 65299 99965 65129
+e 1419 1
+100135 65299 100135 65129
+e 1420 1
+100135 65299 99965 65299
+e 1421 1
+98987 65805 98817 65805
+e 1422 1
+98817 65975 98817 65805
+e 1423 1
+98987 65975 98987 65805
+e 1424 1
+98987 65975 98817 65975
+e 1425 1
+99398 66830 99228 66830
+e 1426 1
+99228 67000 99228 66830
+e 1427 1
+99398 67000 99398 66830
+e 1428 1
+99398 67000 99228 67000
+e 1429 1
+14850 40269 14590 40269
+e 1430 1
+13010 40654 12750 40654
+e 1431 1
+14590 40810 14590 40269
+e 1432 1
+14850 40810 14850 40269
+e 1433 1
+14590 41509 14590 41070
+e 1434 1
+14850 41509 14850 41070
+e 1435 1
+14850 41509 14590 41509
+e 1436 1
+14850 41654 14590 41654
+e 1437 1
+12750 41730 12750 40654
+e 1438 1
+13010 41730 13010 40654
+e 1439 1
+14590 42650 14590 41654
+e 1440 1
+14850 42650 14850 41654
+e 1441 1
+12810 44506 12810 44230
+e 1442 1
+12810 44506 12750 44506
+e 1443 1
+12950 44506 12950 44090
+e 1444 1
+13010 44506 12950 44506
+e 1445 1
+16230 44776 15970 44776
+e 1446 1
+15970 44950 15970 44776
+e 1447 1
+16230 44950 16230 44776
+e 1448 1
+12750 45746 12750 44506
+e 1449 1
+13010 45746 13010 44506
+e 1450 1
+13010 45746 12750 45746
+e 1451 1
+13010 45891 12750 45891
+e 1452 1
+15970 46016 15970 45210
+e 1453 1
+16230 46016 16230 45210
+e 1454 1
+16230 46016 15970 46016
+e 1455 1
+12750 46330 12750 45891
+e 1456 1
+13010 46330 13010 45891
+e 1457 1
+12750 47131 12750 46590
+e 1458 1
+13010 47131 13010 46590
+e 1459 1
+13010 47131 12750 47131
+e 1460 1
+25890 7534 25630 7534
+e 1461 1
+30950 7534 30690 7534
+e 1462 1
+25630 8150 25630 7534
+e 1463 1
+25890 8150 25890 7534
+e 1464 1
+30690 8610 30690 7534
+e 1465 1
+30950 8610 30950 7534
+e 1466 1
+25630 8774 25630 8410
+e 1467 1
+25890 8774 25890 8410
+e 1468 1
+25890 8774 25630 8774
+e 1469 1
+24970 11772 24710 11772
+e 1470 1
+25890 11783 25630 11783
+e 1471 1
+24710 12290 24710 11772
+e 1472 1
+24970 12290 24970 11772
+e 1473 1
+25630 12750 25630 11783
+e 1474 1
+25890 12750 25890 11783
+e 1475 1
+24710 13012 24710 12550
+e 1476 1
+24970 13012 24970 12550
+e 1477 1
+24970 13012 24710 13012
+e 1478 1
+25630 13023 25630 13010
+e 1479 1
+25890 13023 25890 13010
+e 1480 1
+25890 13023 25630 13023
+e 1481 1
+25430 13399 25430 11630
+e 1482 1
+25705 13399 25430 13399
+e 1483 1
+25705 13689 25705 13399
+e 1484 1
+25705 13689 25430 13689
+e 1485 1
+25430 13690 25430 13689
+e 1486 1
+25430 13690 25170 13690
+e 1487 1
+25430 15750 25170 15750
+e 1488 1
+30490 15750 30230 15750
+e 1489 1
+25430 15751 25430 15750
+e 1490 1
+25705 15751 25430 15751
+e 1491 1
+30490 15751 30490 15750
+e 1492 1
+30765 15751 30490 15751
+e 1493 1
+25705 16041 25705 15751
+e 1494 1
+25705 16041 25430 16041
+e 1495 1
+30765 16041 30765 15751
+e 1496 1
+30765 16041 30490 16041
+e 1497 1
+25890 16417 25630 16417
+e 1498 1
+30950 16417 30690 16417
+e 1499 1
+24970 16428 24710 16428
+e 1500 1
+30030 16428 29770 16428
+e 1501 1
+24710 16430 24710 16428
+e 1502 1
+24970 16430 24970 16428
+e 1503 1
+29770 16430 29770 16428
+e 1504 1
+30030 16430 30030 16428
+e 1505 1
+32530 16430 32530 16428
+e 1506 1
+25630 17350 25630 16417
+e 1507 1
+25890 17350 25890 16417
+e 1508 1
+30690 17350 30690 16417
+e 1509 1
+30950 17350 30950 16417
+e 1510 1
+25630 17657 25630 17610
+e 1511 1
+25890 17657 25890 17610
+e 1512 1
+25890 17657 25630 17657
+e 1513 1
+30690 17657 30690 17610
+e 1514 1
+30950 17657 30950 17610
+e 1515 1
+30950 17657 30690 17657
+e 1516 1
+24710 17668 24710 16690
+e 1517 1
+24970 17668 24970 16690
+e 1518 1
+24970 17668 24710 17668
+e 1519 1
+29770 17668 29770 16690
+e 1520 1
+30030 17668 30030 16690
+e 1521 1
+30030 17668 29770 17668
+e 1522 1
+32530 17668 32530 16690
+e 1523 1
+25430 17810 25430 16041
+e 1524 1
+30490 17810 30490 16041
+e 1525 1
+24050 20052 23790 20052
+e 1526 1
+23130 20063 22870 20063
+e 1527 1
+22870 20110 22870 20063
+e 1528 1
+23130 20110 23130 20063
+e 1529 1
+23790 21030 23790 20052
+e 1530 1
+24050 21030 24050 20052
+e 1531 1
+23790 21292 23790 21290
+e 1532 1
+24050 21292 24050 21290
+e 1533 1
+24050 21292 23790 21292
+e 1534 1
+22870 21303 22870 20370
+e 1535 1
+23130 21303 23130 20370
+e 1536 1
+23130 21303 22870 21303
+e 1537 1
+23330 21679 23330 19910
+e 1538 1
+23330 21679 23055 21679
+e 1539 1
+23055 21969 23055 21679
+e 1540 1
+23330 21969 23055 21969
+e 1541 1
+23330 21970 23330 21969
+e 1542 1
+23590 21970 23330 21970
+e 1543 1
+32330 24030 32070 24030
+e 1544 1
+32070 24031 32070 24030
+e 1545 1
+32070 24031 31795 24031
+e 1546 1
+31795 24321 31795 24031
+e 1547 1
+32070 24321 31795 24321
+e 1548 1
+31870 24697 31610 24697
+e 1549 1
+31610 24710 31610 24697
+e 1550 1
+31870 24710 31870 24697
+e 1551 1
+32530 25630 32530 24708
+e 1552 1
+31610 25937 31610 24970
+e 1553 1
+31870 25937 31870 24970
+e 1554 1
+31870 25937 31610 25937
+e 1555 1
+32530 25948 32530 25890
+e 1556 1
+32070 26090 32070 24321
+e 1557 1
+31870 32310 31610 32310
+e 1558 1
+31610 32311 31610 32310
+e 1559 1
+31610 32311 31335 32311
+e 1560 1
+27730 32374 27470 32374
+e 1561 1
+31335 32601 31335 32311
+e 1562 1
+31610 32601 31335 32601
+e 1563 1
+31410 32977 31150 32977
+e 1564 1
+32330 32988 32070 32988
+e 1565 1
+27470 33450 27470 32374
+e 1566 1
+27730 33450 27730 32374
+e 1567 1
+31150 33910 31150 32977
+e 1568 1
+31410 33910 31410 32977
+e 1569 1
+32070 33910 32070 32988
+e 1570 1
+32330 33910 32330 32988
+e 1571 1
+31150 34217 31150 34170
+e 1572 1
+31410 34217 31410 34170
+e 1573 1
+31410 34217 31150 34217
+e 1574 1
+32070 34228 32070 34170
+e 1575 1
+32330 34228 32330 34170
+e 1576 1
+32330 34228 32070 34228
+e 1577 1
+31610 34370 31610 32601
+e 1578 1
+26350 40590 26090 40590
+e 1579 1
+30030 40590 29770 40590
+e 1580 1
+26350 40591 26350 40590
+e 1581 1
+26625 40591 26350 40591
+e 1582 1
+29770 40591 29770 40590
+e 1583 1
+29770 40591 29495 40591
+e 1584 1
+26625 40881 26625 40591
+e 1585 1
+26625 40881 26350 40881
+e 1586 1
+29495 40881 29495 40591
+e 1587 1
+29770 40881 29495 40881
+e 1588 1
+26810 41257 26550 41257
+e 1589 1
+29570 41257 29310 41257
+e 1590 1
+25890 41268 25630 41268
+e 1591 1
+30490 41268 30230 41268
+e 1592 1
+25630 41270 25630 41268
+e 1593 1
+25890 41270 25890 41268
+e 1594 1
+18070 41384 17810 41384
+e 1595 1
+26550 41730 26550 41257
+e 1596 1
+26810 41730 26810 41257
+e 1597 1
+29310 41730 29310 41257
+e 1598 1
+29570 41730 29570 41257
+e 1599 1
+30230 42190 30230 41268
+e 1600 1
+30490 42190 30490 41268
+e 1601 1
+17810 42250 17810 41384
+e 1602 1
+26550 42497 26550 41990
+e 1603 1
+26810 42497 26810 41990
+e 1604 1
+26810 42497 26550 42497
+e 1605 1
+29310 42497 29310 41990
+e 1606 1
+29570 42497 29570 41990
+e 1607 1
+29570 42497 29310 42497
+e 1608 1
+25630 42508 25630 41530
+e 1609 1
+25890 42508 25890 41530
+e 1610 1
+25890 42508 25630 42508
+e 1611 1
+30230 42508 30230 42450
+e 1612 1
+30490 42508 30490 42450
+e 1613 1
+30490 42508 30230 42508
+e 1614 1
+17810 42624 17810 42390
+e 1615 1
+18070 42624 18070 41384
+e 1616 1
+18070 42624 17810 42624
+e 1617 1
+26350 42650 26350 40881
+e 1618 1
+29770 42650 29770 40881
+e 1619 1
+16690 48549 16430 48549
+e 1620 1
+28190 48934 27930 48934
+e 1621 1
+30030 48934 29770 48934
+e 1622 1
+16430 49090 16430 48549
+e 1623 1
+16690 49090 16690 48549
+e 1624 1
+27930 49090 27930 48934
+e 1625 1
+28190 49090 28190 48934
+e 1626 1
+29770 49090 29770 48934
+e 1627 1
+30030 49090 30030 48934
+e 1628 1
+19910 49664 19650 49664
+e 1629 1
+16430 49789 16430 49350
+e 1630 1
+16690 49789 16690 49350
+e 1631 1
+16690 49789 16430 49789
+e 1632 1
+16690 49934 16430 49934
+e 1633 1
+19650 50070 19650 49664
+e 1634 1
+27930 50174 27930 49350
+e 1635 1
+28190 50174 28190 49350
+e 1636 1
+28190 50174 27930 50174
+e 1637 1
+29770 50174 29770 49350
+e 1638 1
+30030 50174 30030 49350
+e 1639 1
+30030 50174 29770 50174
+e 1640 1
+19650 50904 19650 50210
+e 1641 1
+19910 50904 19910 49664
+e 1642 1
+19910 50904 19650 50904
+e 1643 1
+16430 51174 16430 49934
+e 1644 1
+16490 51174 16430 51174
+e 1645 1
+16690 51174 16690 49934
+e 1646 1
+16690 51174 16630 51174
+e 1647 1
+16490 51450 16490 51174
+e 1648 1
+16630 51590 16630 51174
+e 1649 1
+28190 53786 27930 53786
+e 1650 1
+27930 54150 27930 53786
+e 1651 1
+28190 54150 28190 53786
+e 1652 1
+27930 55026 27930 54410
+e 1653 1
+28190 55026 28190 54410
+e 1654 1
+28190 55026 27930 55026
+e 1655 1
+31610 55026 31610 53950
+e 1656 1
+31870 55026 31870 53950
+e 1657 1
+31870 55026 31610 55026
+e 1658 1
+27070 61452 27070 60650
+e 1659 1
+27070 61452 27010 61452
+e 1660 1
+27210 61452 27210 60790
+e 1661 1
+27270 61452 27210 61452
+e 1662 1
+31870 61452 31610 61452
+e 1663 1
+28190 61463 27930 61463
+e 1664 1
+30950 61463 30690 61463
+e 1665 1
+31610 61510 31610 61452
+e 1666 1
+31870 61510 31870 61452
+e 1667 1
+32530 62030 32530 61452
+e 1668 1
+27930 62430 27930 61463
+e 1669 1
+28190 62430 28190 61463
+e 1670 1
+30690 62430 30690 61463
+e 1671 1
+30950 62430 30950 61463
+e 1672 1
+27010 62490 27010 61452
+e 1673 1
+27010 62692 27010 62630
+e 1674 1
+27270 62692 27270 61452
+e 1675 1
+27270 62692 27010 62692
+e 1676 1
+31610 62692 31610 61770
+e 1677 1
+31870 62692 31870 61770
+e 1678 1
+31870 62692 31610 62692
+e 1679 1
+32530 62692 32530 62170
+e 1680 1
+27930 62703 27930 62690
+e 1681 1
+28190 62703 28190 62690
+e 1682 1
+28190 62703 27930 62703
+e 1683 1
+30690 62703 30690 62690
+e 1684 1
+30950 62703 30950 62690
+e 1685 1
+30950 62703 30690 62703
+e 1686 1
+27730 63079 27730 61770
+e 1687 1
+28005 63079 27730 63079
+e 1688 1
+31150 63079 31150 61310
+e 1689 1
+31150 63079 30875 63079
+e 1690 1
+28005 63369 28005 63079
+e 1691 1
+28005 63369 27730 63369
+e 1692 1
+30875 63369 30875 63079
+e 1693 1
+31150 63369 30875 63369
+e 1694 1
+27730 63370 27730 63369
+e 1695 1
+27730 63370 27470 63370
+e 1696 1
+31150 63370 31150 63369
+e 1697 1
+31410 63370 31150 63370
+e 1698 1
+20830 65109 20570 65109
+e 1699 1
+20570 65190 20570 65109
+e 1700 1
+20830 65190 20830 65109
+e 1701 1
+24050 66224 23790 66224
+e 1702 1
+20570 66349 20570 65450
+e 1703 1
+20830 66349 20830 65450
+e 1704 1
+20830 66349 20570 66349
+e 1705 1
+20830 66494 20570 66494
+e 1706 1
+31610 66999 31610 65910
+e 1707 1
+31870 66999 31870 65910
+e 1708 1
+31870 66999 31610 66999
+e 1709 1
+23790 67090 23790 66224
+e 1710 1
+23790 67464 23790 67230
+e 1711 1
+24050 67464 24050 66224
+e 1712 1
+24050 67464 23790 67464
+e 1713 1
+20570 67734 20570 66494
+e 1714 1
+20630 67734 20570 67734
+e 1715 1
+20830 67734 20830 66494
+e 1716 1
+20830 67734 20770 67734
+e 1717 1
+20630 68010 20630 67734
+e 1718 1
+20770 68150 20770 67734
+e 1719 1
+31870 69732 31610 69732
+e 1720 1
+30950 69743 30690 69743
+e 1721 1
+31610 69790 31610 69732
+e 1722 1
+31870 69790 31870 69732
+e 1723 1
+30690 70710 30690 69743
+e 1724 1
+30950 70710 30950 69743
+e 1725 1
+31610 70972 31610 70050
+e 1726 1
+31870 70972 31870 70050
+e 1727 1
+31870 70972 31610 70972
+e 1728 1
+30690 70983 30690 70970
+e 1729 1
+30950 70983 30950 70970
+e 1730 1
+30950 70983 30690 70983
+e 1731 1
+31150 71359 31150 69590
+e 1732 1
+31150 71359 30875 71359
+e 1733 1
+30875 71649 30875 71359
+e 1734 1
+31150 71649 30875 71649
+e 1735 1
+31150 71650 31150 71649
+e 1736 1
+31410 71650 31150 71650
+e 1737 1
+25430 73710 25170 73710
+e 1738 1
+25430 73711 25430 73710
+e 1739 1
+25705 73711 25430 73711
+e 1740 1
+25705 74001 25705 73711
+e 1741 1
+25705 74001 25430 74001
+e 1742 1
+25890 74377 25630 74377
+e 1743 1
+24970 74388 24710 74388
+e 1744 1
+24710 74390 24710 74388
+e 1745 1
+24970 74390 24970 74388
+e 1746 1
+25630 74390 25630 74377
+e 1747 1
+25890 74390 25890 74377
+e 1748 1
+25630 75617 25630 74650
+e 1749 1
+25890 75617 25890 74650
+e 1750 1
+25890 75617 25630 75617
+e 1751 1
+24710 75628 24710 74650
+e 1752 1
+24970 75628 24970 74650
+e 1753 1
+24970 75628 24710 75628
+e 1754 1
+25430 75770 25430 74001
+e 1755 1
+30690 83464 30690 82470
+e 1756 1
+30950 83464 30950 82470
+e 1757 1
+30950 83464 30690 83464
+e 1758 1
+30659 85740 28575 85740
+e 1759 1
+28190 85906 27930 85906
+e 1760 1
+27930 85950 27930 85906
+e 1761 1
+30030 86227 29770 86227
+e 1762 1
+29110 86251 28850 86251
+e 1763 1
+30659 86410 30659 85740
+e 1764 1
+31150 86410 30659 86410
+e 1765 1
+28650 86426 28390 86426
+e 1766 1
+31150 86550 30659 86550
+e 1767 1
+27930 87146 27930 86090
+e 1768 1
+28190 87146 28190 85906
+e 1769 1
+28190 87146 27930 87146
+e 1770 1
+28850 87270 28850 86251
+e 1771 1
+29110 87270 29110 86251
+e 1772 1
+29770 87270 29770 86227
+e 1773 1
+30030 87270 30030 86227
+e 1774 1
+28390 87330 28390 86426
+e 1775 1
+30659 87365 30659 86550
+e 1776 1
+30660 87365 30659 87365
+e 1777 1
+28390 87666 28390 87470
+e 1778 1
+28650 87666 28650 86426
+e 1779 1
+28650 87666 28390 87666
+e 1780 1
+29310 87666 29310 86610
+e 1781 1
+29570 87666 29570 86610
+e 1782 1
+29570 87666 29310 87666
+e 1783 1
+25170 88146 25170 87070
+e 1784 1
+25430 88146 25430 87070
+e 1785 1
+25430 88146 25170 88146
+e 1786 1
+30660 88315 30660 87365
+e 1787 1
+30030 91064 29770 91064
+e 1788 1
+30030 91470 30030 91064
+e 1789 1
+29770 92304 29770 91064
+e 1790 1
+30030 92304 30030 91610
+e 1791 1
+30030 92304 29770 92304
+e 1792 1
+29110 94572 28850 94572
+e 1793 1
+28190 94583 27930 94583
+e 1794 1
+27930 95550 27930 94583
+e 1795 1
+28190 95550 28190 94583
+e 1796 1
+28850 95550 28850 94572
+e 1797 1
+29110 95550 29110 94572
+e 1798 1
+28850 95812 28850 95810
+e 1799 1
+29110 95812 29110 95810
+e 1800 1
+29110 95812 28850 95812
+e 1801 1
+27930 95823 27930 95810
+e 1802 1
+28190 95823 28190 95810
+e 1803 1
+28190 95823 27930 95823
+e 1804 1
+28390 96199 28390 94430
+e 1805 1
+28390 96199 28115 96199
+e 1806 1
+28115 96489 28115 96199
+e 1807 1
+28390 96489 28115 96489
+e 1808 1
+28390 96490 28390 96489
+e 1809 1
+28650 96490 28390 96490
+e 1810 1
+30490 99094 30230 99094
+e 1811 1
+31410 99094 31150 99094
+e 1812 1
+30230 99230 30230 99094
+e 1813 1
+30490 99230 30490 99094
+e 1814 1
+31150 99230 31150 99094
+e 1815 1
+31410 99230 31410 99094
+e 1816 1
+30030 99293 29770 99293
+e 1817 1
+29140 99395 29140 98445
+e 1818 1
+29141 99395 29140 99395
+e 1819 1
+31870 99614 31610 99614
+e 1820 1
+29770 100150 29770 99293
+e 1821 1
+30030 100150 30030 99293
+e 1822 1
+30230 100334 30230 99490
+e 1823 1
+30490 100334 30490 99490
+e 1824 1
+30490 100334 30230 100334
+e 1825 1
+31150 100334 31150 99490
+e 1826 1
+31410 100334 31410 99490
+e 1827 1
+31410 100334 31150 100334
+e 1828 1
+30690 100509 30690 99490
+e 1829 1
+30950 100509 30950 99490
+e 1830 1
+30950 100509 30690 100509
+e 1831 1
+29770 100533 29770 100410
+e 1832 1
+30030 100533 30030 100410
+e 1833 1
+30030 100533 29770 100533
+e 1834 1
+31610 100610 31610 99614
+e 1835 1
+31870 100610 31870 99614
+e 1836 1
+29141 100670 29141 99395
+e 1837 1
+29141 100670 28680 100670
+e 1838 1
+29141 100810 28680 100810
+e 1839 1
+29141 101020 29141 100810
+e 1840 1
+31225 101020 29141 101020
+e 1841 1
+24970 106509 24710 106509
+e 1842 1
+24710 107050 24710 106509
+e 1843 1
+24970 107050 24970 106509
+e 1844 1
+28190 107624 27930 107624
+e 1845 1
+24710 107749 24710 107310
+e 1846 1
+24970 107749 24970 107310
+e 1847 1
+24970 107749 24710 107749
+e 1848 1
+24970 107894 24710 107894
+e 1849 1
+27930 108430 27930 107624
+e 1850 1
+28190 108430 28190 107624
+e 1851 1
+27930 108864 27930 108690
+e 1852 1
+28190 108864 28190 108690
+e 1853 1
+28190 108864 27930 108864
+e 1854 1
+24710 109134 24710 107894
+e 1855 1
+24770 109134 24710 109134
+e 1856 1
+24970 109134 24970 107894
+e 1857 1
+24970 109134 24910 109134
+e 1858 1
+24910 109410 24910 109134
+e 1859 1
+24770 109550 24770 109134
+e 1860 1
+30950 115344 30690 115344
+e 1861 1
+30690 116250 30690 115344
+e 1862 1
+30950 116250 30950 115344
+e 1863 1
+30690 116584 30690 116510
+e 1864 1
+30950 116584 30950 116510
+e 1865 1
+30950 116584 30690 116584
+e 1866 1
+32530 125050 32530 124068
+e 1867 1
+32530 125308 32530 125190
+e 1868 1
+30490 131670 30230 131670
+e 1869 1
+30490 131671 30490 131670
+e 1870 1
+30765 131671 30490 131671
+e 1871 1
+30765 131961 30765 131671
+e 1872 1
+30765 131961 30490 131961
+e 1873 1
+30950 132337 30690 132337
+e 1874 1
+30030 132348 29770 132348
+e 1875 1
+29770 132410 29770 132348
+e 1876 1
+30690 133270 30690 132337
+e 1877 1
+30950 133270 30950 132337
+e 1878 1
+30690 133577 30690 133530
+e 1879 1
+30950 133577 30950 133530
+e 1880 1
+30950 133577 30690 133577
+e 1881 1
+29770 133588 29770 132550
+e 1882 1
+30030 133588 30030 132348
+e 1883 1
+30030 133588 29770 133588
+e 1884 1
+30490 133730 30490 131961
+e 1885 1
+23130 144226 22870 144226
+e 1886 1
+23130 145290 23130 144226
+e 1887 1
+22870 145466 22870 144226
+e 1888 1
+23130 145466 23130 145430
+e 1889 1
+23130 145466 22870 145466
+e 1890 1
+25170 149799 25170 148710
+e 1891 1
+25430 149799 25430 148710
+e 1892 1
+25430 149799 25170 149799
+e 1893 1
+21290 156574 21030 156574
+e 1894 1
+23130 156574 22870 156574
+e 1895 1
+22870 156730 22870 156574
+e 1896 1
+23130 156730 23130 156574
+e 1897 1
+21030 157190 21030 156574
+e 1898 1
+21290 157190 21290 156574
+e 1899 1
+21030 157814 21030 157450
+e 1900 1
+21290 157814 21290 157450
+e 1901 1
+21290 157814 21030 157814
+e 1902 1
+22870 157814 22870 156990
+e 1903 1
+23130 157814 23130 156990
+e 1904 1
+23130 157814 22870 157814
+e 1905 1
+37850 7534 37590 7534
+e 1906 1
+41990 7534 41730 7534
+e 1907 1
+47050 7534 46790 7534
+e 1908 1
+37590 8610 37590 7534
+e 1909 1
+37850 8610 37850 7534
+e 1910 1
+41730 8610 41730 7534
+e 1911 1
+41990 8610 41990 7534
+e 1912 1
+46790 8610 46790 7534
+e 1913 1
+47050 8610 47050 7534
+e 1914 1
+41070 11772 40810 11772
+e 1915 1
+40150 11783 39890 11783
+e 1916 1
+41070 11890 41070 11772
+e 1917 1
+39890 12750 39890 11783
+e 1918 1
+40150 12750 40150 11783
+e 1919 1
+40810 13012 40810 11772
+e 1920 1
+41070 13012 41070 12030
+e 1921 1
+41070 13012 40810 13012
+e 1922 1
+39890 13023 39890 13010
+e 1923 1
+40150 13023 40150 13010
+e 1924 1
+40150 13023 39890 13023
+e 1925 1
+40350 13399 40350 11630
+e 1926 1
+40350 13399 40075 13399
+e 1927 1
+40075 13689 40075 13399
+e 1928 1
+40350 13689 40075 13689
+e 1929 1
+40350 13690 40350 13689
+e 1930 1
+40610 13690 40350 13690
+e 1931 1
+33250 15750 32990 15750
+e 1932 1
+33250 15751 33250 15750
+e 1933 1
+33525 15751 33250 15751
+e 1934 1
+33525 16041 33525 15751
+e 1935 1
+33525 16041 33280 16041
+e 1936 1
+33280 16230 33280 16041
+e 1937 1
+33710 16417 33450 16417
+e 1938 1
+32790 16428 32530 16428
+e 1939 1
+32790 16430 32790 16428
+e 1940 1
+33450 17350 33450 16417
+e 1941 1
+33710 17350 33710 16417
+e 1942 1
+33450 17657 33450 17610
+e 1943 1
+33710 17657 33710 17610
+e 1944 1
+33710 17657 33450 17657
+e 1945 1
+32790 17668 32790 16690
+e 1946 1
+32790 17668 32530 17668
+e 1947 1
+45010 20052 45010 19390
+e 1948 1
+45010 20052 44950 20052
+e 1949 1
+45150 20052 45150 19850
+e 1950 1
+45210 20052 45150 20052
+e 1951 1
+47970 20052 47710 20052
+e 1952 1
+44290 20063 44030 20063
+e 1953 1
+47050 20063 46790 20063
+e 1954 1
+44030 20110 44030 20063
+e 1955 1
+44290 20110 44290 20063
+e 1956 1
+46790 20110 46790 20063
+e 1957 1
+47050 20110 47050 20063
+e 1958 1
+47710 20110 47710 20052
+e 1959 1
+47970 20110 47970 20052
+e 1960 1
+44950 21292 44950 20052
+e 1961 1
+45210 21292 45210 20052
+e 1962 1
+45210 21292 44950 21292
+e 1963 1
+47710 21292 47710 20370
+e 1964 1
+47970 21292 47970 20370
+e 1965 1
+47970 21292 47710 21292
+e 1966 1
+44030 21303 44030 20370
+e 1967 1
+44290 21303 44290 20370
+e 1968 1
+44290 21303 44030 21303
+e 1969 1
+46790 21303 46790 20370
+e 1970 1
+47050 21303 47050 20370
+e 1971 1
+47050 21303 46790 21303
+e 1972 1
+44490 21679 44490 19910
+e 1973 1
+44490 21679 44215 21679
+e 1974 1
+47250 21679 47250 19910
+e 1975 1
+47250 21679 46975 21679
+e 1976 1
+44215 21969 44215 21679
+e 1977 1
+44490 21969 44215 21969
+e 1978 1
+46975 21969 46975 21679
+e 1979 1
+47250 21969 46975 21969
+e 1980 1
+44490 21970 44490 21969
+e 1981 1
+44750 21970 44490 21970
+e 1982 1
+47250 21970 47250 21969
+e 1983 1
+47510 21970 47250 21970
+e 1984 1
+36470 24030 36210 24030
+e 1985 1
+36210 24031 36210 24030
+e 1986 1
+36210 24031 35935 24031
+e 1987 1
+38310 24094 38050 24094
+e 1988 1
+35935 24321 35935 24031
+e 1989 1
+36210 24321 35935 24321
+e 1990 1
+36010 24697 35750 24697
+e 1991 1
+32790 24708 32530 24708
+e 1992 1
+36930 24708 36670 24708
+e 1993 1
+35750 24710 35750 24697
+e 1994 1
+36010 24710 36010 24697
+e 1995 1
+36670 24710 36670 24708
+e 1996 1
+36930 24710 36930 24708
+e 1997 1
+36210 25170 36210 24321
+e 1998 1
+38050 25170 38050 24094
+e 1999 1
+38310 25170 38310 24094
+e 2000 1
+32790 25630 32790 24708
+e 2001 1
+35750 25937 35750 24970
+e 2002 1
+36010 25937 36010 24970
+e 2003 1
+36010 25937 35750 25937
+e 2004 1
+32790 25948 32790 25890
+e 2005 1
+32790 25948 32530 25948
+e 2006 1
+36670 25948 36670 24970
+e 2007 1
+36930 25948 36930 24970
+e 2008 1
+36930 25948 36670 25948
+e 2009 1
+44290 32494 44030 32494
+e 2010 1
+44030 33450 44030 32494
+e 2011 1
+44290 33450 44290 32494
+e 2012 1
+44030 33734 44030 33710
+e 2013 1
+44290 33734 44290 33710
+e 2014 1
+44290 33734 44030 33734
+e 2015 1
+36010 36612 35750 36612
+e 2016 1
+36930 36623 36670 36623
+e 2017 1
+35750 36670 35750 36612
+e 2018 1
+36010 36670 36010 36612
+e 2019 1
+36670 36670 36670 36623
+e 2020 1
+36930 36670 36930 36623
+e 2021 1
+39230 37106 38970 37106
+e 2022 1
+35750 37852 35750 36930
+e 2023 1
+36010 37852 36010 36930
+e 2024 1
+36010 37852 35750 37852
+e 2025 1
+36670 37863 36670 36930
+e 2026 1
+36930 37863 36930 36930
+e 2027 1
+36930 37863 36670 37863
+e 2028 1
+38970 38050 38970 37106
+e 2029 1
+39230 38050 39230 37106
+e 2030 1
+36470 38239 36470 36470
+e 2031 1
+36745 38239 36470 38239
+e 2032 1
+38970 38346 38970 38310
+e 2033 1
+39230 38346 39230 38310
+e 2034 1
+39230 38346 38970 38346
+e 2035 1
+36745 38529 36745 38239
+e 2036 1
+36745 38529 36470 38529
+e 2037 1
+36470 38530 36470 38529
+e 2038 1
+36470 38530 36210 38530
+e 2039 1
+42450 40590 42190 40590
+e 2040 1
+46130 40590 45870 40590
+e 2041 1
+42450 40591 42450 40590
+e 2042 1
+42725 40591 42450 40591
+e 2043 1
+45870 40591 45870 40590
+e 2044 1
+45870 40591 45595 40591
+e 2045 1
+42725 40881 42725 40591
+e 2046 1
+42725 40881 42450 40881
+e 2047 1
+45595 40881 45595 40591
+e 2048 1
+45870 40881 45595 40881
+e 2049 1
+42910 41257 42650 41257
+e 2050 1
+45670 41257 45410 41257
+e 2051 1
+41990 41268 41730 41268
+e 2052 1
+46590 41268 46330 41268
+e 2053 1
+42650 41270 42650 41257
+e 2054 1
+42910 41270 42910 41257
+e 2055 1
+45410 41270 45410 41257
+e 2056 1
+45670 41270 45670 41257
+e 2057 1
+46330 41270 46330 41268
+e 2058 1
+46590 41270 46590 41268
+e 2059 1
+41730 42190 41730 41268
+e 2060 1
+41990 42190 41990 41268
+e 2061 1
+42650 42497 42650 41530
+e 2062 1
+42910 42497 42910 41530
+e 2063 1
+42910 42497 42650 42497
+e 2064 1
+45410 42497 45410 41530
+e 2065 1
+45670 42497 45670 41530
+e 2066 1
+45670 42497 45410 42497
+e 2067 1
+41730 42508 41730 42450
+e 2068 1
+41990 42508 41990 42450
+e 2069 1
+41990 42508 41730 42508
+e 2070 1
+46330 42508 46330 41530
+e 2071 1
+46590 42508 46590 41530
+e 2072 1
+46590 42508 46330 42508
+e 2073 1
+42450 42650 42450 40881
+e 2074 1
+45870 42650 45870 40881
+e 2075 1
+33710 44506 33450 44506
+e 2076 1
+36930 44776 36670 44776
+e 2077 1
+36670 44950 36670 44776
+e 2078 1
+36930 44950 36930 44776
+e 2079 1
+33450 45410 33450 44506
+e 2080 1
+33710 45410 33710 44506
+e 2081 1
+33450 45746 33450 45670
+e 2082 1
+33710 45746 33710 45670
+e 2083 1
+33710 45746 33450 45746
+e 2084 1
+33710 45891 33450 45891
+e 2085 1
+36670 46016 36670 45210
+e 2086 1
+36930 46016 36930 45210
+e 2087 1
+36930 46016 36670 46016
+e 2088 1
+33450 46790 33450 45891
+e 2089 1
+33710 46790 33710 45891
+e 2090 1
+33450 47131 33450 47050
+e 2091 1
+33710 47131 33710 47050
+e 2092 1
+33710 47131 33450 47131
+e 2093 1
+33250 48934 32990 48934
+e 2094 1
+35090 48934 34830 48934
+e 2095 1
+46590 48934 46330 48934
+e 2096 1
+32990 49090 32990 48934
+e 2097 1
+33250 49090 33250 48934
+e 2098 1
+34830 49550 34830 48934
+e 2099 1
+35090 49550 35090 48934
+e 2100 1
+46330 49550 46330 48934
+e 2101 1
+46590 49550 46590 48934
+e 2102 1
+32990 50174 32990 49350
+e 2103 1
+33250 50174 33250 49350
+e 2104 1
+33250 50174 32990 50174
+e 2105 1
+34830 50174 34830 49810
+e 2106 1
+35090 50174 35090 49810
+e 2107 1
+35090 50174 34830 50174
+e 2108 1
+46330 50174 46330 49810
+e 2109 1
+46590 50174 46590 49810
+e 2110 1
+46590 50174 46330 50174
+e 2111 1
+37850 57150 37590 57150
+e 2112 1
+40610 57150 40350 57150
+e 2113 1
+43370 57150 43110 57150
+e 2114 1
+37850 57151 37850 57150
+e 2115 1
+38125 57151 37850 57151
+e 2116 1
+40610 57151 40610 57150
+e 2117 1
+40885 57151 40610 57151
+e 2118 1
+43370 57151 43370 57150
+e 2119 1
+43645 57151 43370 57151
+e 2120 1
+38125 57441 38125 57151
+e 2121 1
+38125 57441 37850 57441
+e 2122 1
+40885 57441 40885 57151
+e 2123 1
+40885 57441 40610 57441
+e 2124 1
+43645 57441 43645 57151
+e 2125 1
+43645 57441 43400 57441
+e 2126 1
+43400 57630 43400 57441
+e 2127 1
+38310 57817 38050 57817
+e 2128 1
+41070 57817 40810 57817
+e 2129 1
+43830 57817 43570 57817
+e 2130 1
+37390 57828 37130 57828
+e 2131 1
+40150 57828 39890 57828
+e 2132 1
+42910 57828 42650 57828
+e 2133 1
+40810 57830 40810 57817
+e 2134 1
+41070 57830 41070 57817
+e 2135 1
+43570 58290 43570 57817
+e 2136 1
+43830 58290 43830 57817
+e 2137 1
+37130 58750 37130 57828
+e 2138 1
+37390 58750 37390 57828
+e 2139 1
+38050 58750 38050 57817
+e 2140 1
+38310 58750 38310 57817
+e 2141 1
+42650 58750 42650 57828
+e 2142 1
+42910 58750 42910 57828
+e 2143 1
+38050 59057 38050 59010
+e 2144 1
+38310 59057 38310 59010
+e 2145 1
+38310 59057 38050 59057
+e 2146 1
+40810 59057 40810 58090
+e 2147 1
+41070 59057 41070 58090
+e 2148 1
+41070 59057 40810 59057
+e 2149 1
+43570 59057 43570 58550
+e 2150 1
+43830 59057 43830 58550
+e 2151 1
+43830 59057 43570 59057
+e 2152 1
+37130 59068 37130 59010
+e 2153 1
+37390 59068 37390 59010
+e 2154 1
+37390 59068 37130 59068
+e 2155 1
+39890 59068 39890 57828
+e 2156 1
+39950 59068 39890 59068
+e 2157 1
+40150 59068 40150 57828
+e 2158 1
+40150 59068 40090 59068
+e 2159 1
+42650 59068 42650 59010
+e 2160 1
+42910 59068 42910 59010
+e 2161 1
+42910 59068 42650 59068
+e 2162 1
+37850 59210 37850 57441
+e 2163 1
+39950 59210 39950 59068
+e 2164 1
+40090 59210 40090 59068
+e 2165 1
+40610 59210 40610 57441
+e 2166 1
+32790 61452 32530 61452
+e 2167 1
+46590 61452 46330 61452
+e 2168 1
+33710 61463 33450 61463
+e 2169 1
+47510 61463 47250 61463
+e 2170 1
+47250 61510 47250 61463
+e 2171 1
+47510 61510 47510 61463
+e 2172 1
+46330 61570 46330 61452
+e 2173 1
+33450 62430 33450 61463
+e 2174 1
+33710 62430 33710 61463
+e 2175 1
+32790 62692 32790 61452
+e 2176 1
+32790 62692 32530 62692
+e 2177 1
+46330 62692 46330 61710
+e 2178 1
+46590 62692 46590 61452
+e 2179 1
+46590 62692 46330 62692
+e 2180 1
+33450 62703 33450 62690
+e 2181 1
+33710 62703 33710 62690
+e 2182 1
+33710 62703 33450 62703
+e 2183 1
+47250 62703 47250 61770
+e 2184 1
+47510 62703 47510 61770
+e 2185 1
+47510 62703 47250 62703
+e 2186 1
+33250 63079 33250 61310
+e 2187 1
+33525 63079 33250 63079
+e 2188 1
+47050 63079 47050 61310
+e 2189 1
+47325 63079 47050 63079
+e 2190 1
+33525 63369 33525 63079
+e 2191 1
+33525 63369 33250 63369
+e 2192 1
+47325 63369 47325 63079
+e 2193 1
+47325 63369 47050 63369
+e 2194 1
+33250 63370 33250 63369
+e 2195 1
+33250 63370 32990 63370
+e 2196 1
+47050 63370 47050 63369
+e 2197 1
+47050 63370 46790 63370
+e 2198 1
+36930 69732 36670 69732
+e 2199 1
+47970 69732 47710 69732
+e 2200 1
+36010 69743 35750 69743
+e 2201 1
+48890 69743 48630 69743
+e 2202 1
+36670 69790 36670 69732
+e 2203 1
+36930 69790 36930 69732
+e 2204 1
+47710 69790 47710 69732
+e 2205 1
+47970 69790 47970 69732
+e 2206 1
+35750 70710 35750 69743
+e 2207 1
+36010 70710 36010 69743
+e 2208 1
+48630 70710 48630 69743
+e 2209 1
+48890 70710 48890 69743
+e 2210 1
+36670 70972 36670 70050
+e 2211 1
+36930 70972 36930 70050
+e 2212 1
+36930 70972 36670 70972
+e 2213 1
+47710 70972 47710 70050
+e 2214 1
+47970 70972 47970 70050
+e 2215 1
+47970 70972 47710 70972
+e 2216 1
+35750 70983 35750 70970
+e 2217 1
+36010 70983 36010 70970
+e 2218 1
+36010 70983 35750 70983
+e 2219 1
+48630 70983 48630 70970
+e 2220 1
+48890 70983 48890 70970
+e 2221 1
+48890 70983 48630 70983
+e 2222 1
+36210 71359 36210 69590
+e 2223 1
+36210 71359 35935 71359
+e 2224 1
+48430 71359 48430 69590
+e 2225 1
+48705 71359 48430 71359
+e 2226 1
+35935 71649 35935 71359
+e 2227 1
+36210 71649 35935 71649
+e 2228 1
+48705 71649 48705 71359
+e 2229 1
+48705 71649 48430 71649
+e 2230 1
+36210 71650 36210 71649
+e 2231 1
+36470 71650 36210 71650
+e 2232 1
+48430 71650 48430 71649
+e 2233 1
+48430 71650 48170 71650
+e 2234 1
+38310 73710 38050 73710
+e 2235 1
+42910 73710 42650 73710
+e 2236 1
+38050 73711 38050 73710
+e 2237 1
+38050 73711 37775 73711
+e 2238 1
+42910 73711 42910 73710
+e 2239 1
+43185 73711 42910 73711
+e 2240 1
+37775 74001 37775 73711
+e 2241 1
+38050 74001 37775 74001
+e 2242 1
+43185 74001 43185 73711
+e 2243 1
+43185 74001 42910 74001
+e 2244 1
+37850 74377 37590 74377
+e 2245 1
+43370 74377 43110 74377
+e 2246 1
+38770 74388 38510 74388
+e 2247 1
+42450 74388 42190 74388
+e 2248 1
+38510 74390 38510 74388
+e 2249 1
+38770 74390 38770 74388
+e 2250 1
+42190 74390 42190 74388
+e 2251 1
+42450 74390 42450 74388
+e 2252 1
+43110 74390 43110 74377
+e 2253 1
+43370 74390 43370 74377
+e 2254 1
+37590 74850 37590 74377
+e 2255 1
+37850 74850 37850 74377
+e 2256 1
+37590 75617 37590 75110
+e 2257 1
+37850 75617 37850 75110
+e 2258 1
+37850 75617 37590 75617
+e 2259 1
+43110 75617 43110 74650
+e 2260 1
+43370 75617 43370 74650
+e 2261 1
+43370 75617 43110 75617
+e 2262 1
+38510 75628 38510 74650
+e 2263 1
+38770 75628 38770 74650
+e 2264 1
+38770 75628 38510 75628
+e 2265 1
+42190 75628 42190 74650
+e 2266 1
+42450 75628 42450 74650
+e 2267 1
+42450 75628 42190 75628
+e 2268 1
+38050 75770 38050 74001
+e 2269 1
+42910 75770 42910 74001
+e 2270 1
+34170 81669 33910 81669
+e 2271 1
+33910 81750 33910 81669
+e 2272 1
+34170 81750 34170 81669
+e 2273 1
+37390 82784 37130 82784
+e 2274 1
+33910 82909 33910 82010
+e 2275 1
+34170 82909 34170 82010
+e 2276 1
+34170 82909 33910 82909
+e 2277 1
+34170 83054 33910 83054
+e 2278 1
+33910 83130 33910 83054
+e 2279 1
+34170 83130 34170 83054
+e 2280 1
+37130 83590 37130 82784
+e 2281 1
+37390 83590 37390 82784
+e 2282 1
+37130 84024 37130 83850
+e 2283 1
+37390 84024 37390 83850
+e 2284 1
+37390 84024 37130 84024
+e 2285 1
+33910 84294 33910 83390
+e 2286 1
+34170 84294 34170 83390
+e 2287 1
+34170 84294 33910 84294
+e 2288 1
+34630 86148 34370 86148
+e 2289 1
+43370 86292 43110 86292
+e 2290 1
+42450 86303 42190 86303
+e 2291 1
+36470 86429 36210 86429
+e 2292 1
+36010 86588 35750 86588
+e 2293 1
+35090 86593 34830 86593
+e 2294 1
+39230 86736 38970 86736
+e 2295 1
+34370 86810 34370 86148
+e 2296 1
+34630 86810 34630 86148
+e 2297 1
+36210 86810 36210 86429
+e 2298 1
+36470 86810 36470 86429
+e 2299 1
+38970 86810 38970 86736
+e 2300 1
+39230 86810 39230 86736
+e 2301 1
+42190 86810 42190 86303
+e 2302 1
+42450 86810 42450 86303
+e 2303 1
+43110 86810 43110 86292
+e 2304 1
+43370 86810 43370 86292
+e 2305 1
+34830 87270 34830 86593
+e 2306 1
+35090 87270 35090 86593
+e 2307 1
+35750 87270 35750 86588
+e 2308 1
+36010 87270 36010 86588
+e 2309 1
+34370 87388 34370 87070
+e 2310 1
+34630 87388 34630 87070
+e 2311 1
+34630 87388 34370 87388
+e 2312 1
+43110 87532 43110 87070
+e 2313 1
+43370 87532 43370 87070
+e 2314 1
+43370 87532 43110 87532
+e 2315 1
+42190 87543 42190 87070
+e 2316 1
+42450 87543 42450 87070
+e 2317 1
+42450 87543 42190 87543
+e 2318 1
+36210 87669 36210 87070
+e 2319 1
+36470 87669 36470 87070
+e 2320 1
+36470 87669 36210 87669
+e 2321 1
+35750 87828 35750 87530
+e 2322 1
+36010 87828 36010 87530
+e 2323 1
+36010 87828 35750 87828
+e 2324 1
+34830 87833 34830 87530
+e 2325 1
+35090 87833 35090 87530
+e 2326 1
+35090 87833 34830 87833
+e 2327 1
+42620 87919 42620 87730
+e 2328 1
+42620 87919 42375 87919
+e 2329 1
+38970 87976 38970 87070
+e 2330 1
+39230 87976 39230 87070
+e 2331 1
+39230 87976 38970 87976
+e 2332 1
+42375 88209 42375 87919
+e 2333 1
+42650 88209 42375 88209
+e 2334 1
+42650 88210 42650 88209
+e 2335 1
+42910 88210 42650 88210
+e 2336 1
+33250 89949 32990 89949
+e 2337 1
+48430 90270 48170 90270
+e 2338 1
+48170 90271 48170 90270
+e 2339 1
+48170 90271 47895 90271
+e 2340 1
+32990 90490 32990 89949
+e 2341 1
+33250 90490 33250 89949
+e 2342 1
+47895 90561 47895 90271
+e 2343 1
+48170 90561 47895 90561
+e 2344 1
+47970 90937 47710 90937
+e 2345 1
+48890 90948 48630 90948
+e 2346 1
+32990 91189 32990 90750
+e 2347 1
+33250 91189 33250 90750
+e 2348 1
+33250 91189 32990 91189
+e 2349 1
+33250 91334 32990 91334
+e 2350 1
+47710 91870 47710 90937
+e 2351 1
+47970 91870 47970 90937
+e 2352 1
+48890 91930 48890 90948
+e 2353 1
+47710 92177 47710 92130
+e 2354 1
+47970 92177 47970 92130
+e 2355 1
+47970 92177 47710 92177
+e 2356 1
+48630 92188 48630 90948
+e 2357 1
+48890 92188 48890 92070
+e 2358 1
+48890 92188 48630 92188
+e 2359 1
+48170 92330 48170 90561
+e 2360 1
+32990 92574 32990 91334
+e 2361 1
+33050 92574 32990 92574
+e 2362 1
+33250 92574 33250 91334
+e 2363 1
+33250 92574 33190 92574
+e 2364 1
+33050 92850 33050 92574
+e 2365 1
+33190 92990 33190 92574
+e 2366 1
+39230 94428 38970 94428
+e 2367 1
+38970 94690 38970 94428
+e 2368 1
+41070 94709 40810 94709
+e 2369 1
+40610 94868 40350 94868
+e 2370 1
+39690 94873 39430 94873
+e 2371 1
+39430 95090 39430 94873
+e 2372 1
+39690 95090 39690 94873
+e 2373 1
+40350 95090 40350 94868
+e 2374 1
+40610 95090 40610 94868
+e 2375 1
+40810 95550 40810 94709
+e 2376 1
+41070 95550 41070 94709
+e 2377 1
+38970 95668 38970 94830
+e 2378 1
+39230 95668 39230 94428
+e 2379 1
+39230 95668 38970 95668
+e 2380 1
+40810 95949 40810 95810
+e 2381 1
+41070 95949 41070 95810
+e 2382 1
+41070 95949 40810 95949
+e 2383 1
+40350 96108 40350 95350
+e 2384 1
+40610 96108 40610 95350
+e 2385 1
+40610 96108 40350 96108
+e 2386 1
+39430 96113 39430 95350
+e 2387 1
+39690 96113 39690 95350
+e 2388 1
+39690 96113 39430 96113
+e 2389 1
+41070 102708 40810 102708
+e 2390 1
+47970 102708 47710 102708
+e 2391 1
+33250 102852 32990 102852
+e 2392 1
+34170 102863 33910 102863
+e 2393 1
+33910 102910 33910 102863
+e 2394 1
+34170 102910 34170 102863
+e 2395 1
+41070 102970 41070 102708
+e 2396 1
+39230 102989 38970 102989
+e 2397 1
+46130 102989 45870 102989
+e 2398 1
+39690 103148 39430 103148
+e 2399 1
+46590 103148 46330 103148
+e 2400 1
+40610 103153 40350 103153

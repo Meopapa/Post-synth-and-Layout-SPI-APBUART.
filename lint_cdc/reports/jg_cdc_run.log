@@ -1,0 +1,145 @@
+Jasper Apps 2025.03p001 64 bits 2025.04.22 13:40:17 UTC
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2025 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc.
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+Jasper Apps Analysis Session - /home/viethung_k67/Desktop/uart2/lint_cdc/jg_cdc_proj/sessionLogs/session_0
+
+WARNING (WG017): [session]: The system's locale is "ISO-8859-1", which is not UTF-8. Non-ASCII characters might not be handled correctly.
+WARNING (WG017): [jg_console]: The system's locale is "ISO-8859-1", which is not UTF-8. Non-ASCII characters might not be handled correctly.
+INFO: successfully checked out license "jasper_dao".
+INFO: reading configuration file "/home/viethung_k67/.config/cadence/jasper.conf".
+% check_cdc -init
+INFO (ICDC010): Enabling the following configuration rules: "database_session_save_restore".
+% check_cdc -init
+% analyze -v2k {
+    ../rtl/baud_rate_gen.v
+    ../rtl/uart_tx.v
+    ../rtl/uart_rx.v
+    ../rtl/apb_uart.v
+    ../rtl/spi2apb.v
+    ../rtl/top_spi2apb_uart.v
+}
+WARNING (WCD032): Passing arguments to "analyze" as lists has been deprecated.
+    For message help, type "help -message WCD032".
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/baud_rate_gen.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/uart_tx.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/uart_rx.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/apb_uart.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/spi2apb.v'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/top_spi2apb_uart.v'
+% elaborate -top top_spi2apb_uart
+INFO (ISW003): Top module name is "top_spi2apb_uart".
+[INFO (HIER-8002)] ../rtl/top_spi2apb_uart.v(135): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] ../rtl/spi2apb.v(28): compiling module 'spi2apb'
+[INFO (VERI-1018)] ../rtl/baud_rate_gen.v(3): compiling module 'baud_rate_gen'
+[INFO (VERI-1018)] ../rtl/uart_tx.v(3): compiling module 'uart_tx'
+[INFO (VERI-1018)] ../rtl/uart_rx.v(3): compiling module 'uart_rx'
+[INFO (VERI-1018)] ../rtl/apb_uart.v(3): compiling module 'apb_uart'
+[INFO (VERI-1018)] ../rtl/top_spi2apb_uart.v(29): compiling module 'top_spi2apb_uart'
+INFO (INL208): Elaboration synthesis summary:
+  Number of synthesized netlists          6 (0 packages)
+  Single run mode                         On
+  Pipeline                                On (6 pipelined netlists)
+  Late hierarchical reference connection  On
+  Number of analyzed Verilog modules      6 (6 synthesized)
+  Number of analyzed VHDL entities        0 (0 synthesized)
+  Advanced Incremental run mode           Off
+INFO (INL003): Clearing all state information (assumes, stopats, and so forth).
+top_spi2apb_uart
+[<embedded>] % clock clk
+[<embedded>] % reset -expression {!rst_n}
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst_n".
+[<embedded>] % check_cdc -clock_domain -find
+WARNING (WCD010): The switch "-find" has been deprecated.
+    Use "check_cdc -extract" instead.
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (ISIM006): Running simulation: {mode = single, probe = all}.
+INFO (IRS024): Reset iterations 0 to 3 analyzed.
+INFO (ISIM008): Simulation is processing trace data. Total number of nets in analysis 1245.
+INFO (IRS018): Reset analysis simulation executed for 2 iterations. Assigned values for 260 of 260 design flops, 0 of 0 design latches, 0 of 0 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (ICDC030): Only resets declared with the "config_rtlds -reset" command will be considered in the structural analysis.
+INFO (ICDC019): 23:41:27 Creating Abstractions for Hierarchical Flow (step 1 of 1).
+INFO (ICDC019): 23:41:27 Detecting CDC units (step 1 of 1).
+INFO (ICDC019): 23:41:27 Getting information from clock API (step 1 of 1).
+INFO (ICDC019): 23:41:27 Finding design clocks (step 1 of 1).
+INFO (ICDC019): 23:41:27 Add flop units (step 1 of 1).
+INFO (ICDC019): 23:41:27 Apply clock sense (step 1 of 1).
+INFO (ICDC019): 23:41:27 Building CDC unit graph (step 1 of 1).
+INFO (IGPH001): Filtering Graph (10% completed).
+INFO (IGPH001): Filtering Graph (20% completed).
+INFO (IGPH001): Filtering Graph (100% completed).
+INFO (ICDC019): 23:41:27 Building CDC hier graph (step 1 of 1).
+INFO (ICDC019): 23:41:27 Handling ports (step 1 of 1).
+INFO (ICDC019): 23:41:27 Adding parent relationships for abstracted clocks (step 1 of 1).
+INFO (ICDC019): 23:41:27 Building design clock tree (step 1 of 1).
+INFO (ICDC019): 23:41:27 Update units status (step 1 of 1).
+INFO (ICDC019): 23:41:27 Update Clock domains status (step 1 of 1).
+INFO (ICDC019): 23:41:27 Add clock related violations (step 1 of 1).
+INFO (ICDC019): 23:41:27 Add integration violations (step 1 of 1).
+INFO (ICDC019): 23:41:27 Adding Hierarchy Waiver (step 1 of 1).
+Clock Domains Found: 1
+1
+[<embedded>] % check_cdc -pair -find
+WARNING (WCD010): The switch "-find" has been deprecated.
+    Use "check_cdc -extract" instead.
+CDC Pairs Found: 0
+0
+[<embedded>] % check_cdc -scheme -find
+WARNING (WCD010): The switch "-find" has been deprecated.
+    Use "check_cdc -extract" instead.
+INFO (ICDC019): 23:41:27 Finding user-defined schemes (step 1 of 3).
+INFO (ICDC019): 23:41:27 Finding external synchronizers (step 2 of 3).
+INFO (ICDC019): 23:41:27 Finding automatic schemes (step 3 of 3).
+INFO (ICDC019): 23:41:27   Finding NDFF schemes (step 1 of 3).
+INFO (ICDC019): 23:41:27   Finding Pulse And Edge schemes (step 2 of 3).
+INFO (ICDC019): 23:41:27   Finding Composite schemes (step 3 of 3).
+INFO (ICDC019): 23:41:27     Finding Handshake schemes (step 1 of 6).
+INFO (ICDC019): 23:41:27     Finding Glitch Protector schemes (step 2 of 6).
+INFO (ICDC019): 23:41:27     Finding Mux schemes (step 3 of 6).
+INFO (ICDC019): 23:41:27     Finding Gated_clock schemes (step 4 of 6).
+INFO (ICDC019): 23:41:27     Finding Sync Enabler schemes (step 5 of 6).
+CDC Schemes Found: 0
+0
+[<embedded>] % check_cdc -report -file reports/cdc_report.txt -force
+[<embedded>] % exit
+[<embedded>] % INFO (IPL005): Received request to exit from the console.
+INFO (IPL018): The peak resident set memory use for this session was 0.000 GB.
+INFO (IPL014): Waiting for the Tcl-thread to exit.
+INFO (IPL015): The Tcl-thread exited with status 0.
+INFO (IPL016): Exiting the analysis session with status 0.

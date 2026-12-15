@@ -1,0 +1,394 @@
+cmd: /Cadence/INNOVUS211/tools.lnx86/ssvtools/bin/64bit/voltus_power /tmp/innovus_temp_45749_edabk_viethung_k67_2cxjLc/voltus_power_45749_1.cmd -x 0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43D912C60CB3E81B769B07C3D8B3FC4A925B72625887FC6BD0F867D64CE60EFF406BB6A319975D4BB20EE16388E75C4C161DC690FC92687A15EF82B2694739F823EEE3F3F8C4FC0C23EBC7764C22587EB3A923470C27DD4AF34E37D69DB7389A83D7DFCF83B10B0A53CF5323E9C78C5A25F885850FB7BB09702D23C6FFB2F8FA83DED3C50FB10B0A83DED3C50FB10B0C31DDCBC617B7B9000005155
+---------------------------------------------------------------------------------------------
+Voltus Power Analysis - Power Calculator - Version v21.19-s026_1 64-bit (04/03/2024 18:35:31)
+---------------------------------------------------------------------------------------------
+Copyright 2007, Cadence Design Systems, Inc.
+
+~~~~~~~~~~~~~~~~~~~~ System Information ~~~~~~~~~~~~~~~~~~~~
+Hardware/Operating System information:
+  Username                 = "viethung_k67"
+  Hostname                 = "edabk"
+  Main Process Id          = 49041
+  Working directory        = /home/viethung_k67/Desktop/uart2/physical_design
+  Number of processors     = 48
+  Open Access Version      = <No Open Access Version>
+  Hardware                 = x86_64
+  Operating System         = Linux 3.10.0-1160.119.1.el7.x86_64
+                             [CentOS Linux release 7.9.2009 (Core)]
+  Memory page size         = 4,096 bytes
+  Total physical RAM       = 405,447,450,624 bytes
+  Available RAM            = 60,970,127,360 bytes
+  Available shared mem     = 0 bytes
+  Buffer space used        = 258,048 bytes
+  Total swap space         = 137,430,560,768 bytes
+  Available swap           = 136,268,079,104 bytes
+  OS additional info       = #1 SMP Tue Jun 4 14:43:51 UTC 2024
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Number of command line arguments: 3
+Arguments:
+ "/tmp/innovus_temp_45749_edabk_viethung_k67_2cxjLc/voltus_power_45749_1.cmd"
+ "-x"
+ "0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43D912C60CB3E81B769B07C3D8B3FC4A925B72625887FC6BD0F867D64CE60EFF406BB6A319975D4BB20EE16388E75C4C161DC690FC92687A15EF82B2694739F823EEE3F3F8C4FC0C23EBC7764C22587EB3A923470C27DD4AF34E37D69DB7389A83D7DFCF83B10B0A53CF5323E9C78C5A25F885850FB7BB09702D23C6FFB2F8FA83DED3C50FB10B0A83DED3C50FB10B0C31DDCBC617B7B9000005155"
+
+Executing: set_message -limit 20 
+Executing: sxclDesign design ./rail_run_dynamic
+Executing: design rIgnoreMissingCells  1
+Executing: design rDesignHierarchySeparator /
+Executing: design rUseSfeDefParser  1
+Executing: design calDef /tmp/innovus_temp_45749_edabk_viethung_k67_2cxjLc/eps_out_45749.def.gz
+Executing: design calSynopsysTimingLib /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/sky130_ss_1.62_125_nldm.lib
+Executing: design calLef /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.tlef
+Executing: design calLef /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.lef
+Executing: design rPMMode gatevcd
+Executing: sxclPowerMeter ChipPwr design
+Executing: ChipPwr rEnableTristate 0
+Executing: ChipPwr rCorrectInout 0
+Executing: ChipPwr rEnableClockBuffer 0
+Executing: ChipPwr rNumCpus 8
+Executing: ChipPwr rReportMissingNets 0
+Executing: ChipPwr rNewClockgateHeuristic 0
+Executing: ChipPwr rDefaultSeqActivity 0.200000
+Executing: ChipPwr rTwfTransitionTimeMethod max
+Executing: ChipPwr calWireSpef design.spef1
+Executing: ChipPwr rGenerateCurrentForRail {true}
+Executing: ChipPwr rGenerateCurrentForRail {true}
+Executing: ChipPwr calRailVoltage {VDD} 1.62V
+Executing: ChipPwr calRailVoltage {VSS} 0V
+Executing: ChipPwr rDefaultSupplyVoltage 1.980000V
+Executing: ChipPwr rAlternatingSchedule 1
+Executing: ChipPwr rDecimalPrecisionVal 8
+Executing: ChipPwr rTwfTransitionTimeMethod max
+Executing: ChipPwr rDynamicStepSize 500ps
+Executing: ChipPwr rWriteStaticUTIFiles 1
+Executing: ChipPwr calVcdFile ../gate_level_simulation/mapped.vcd {tb_gls/dut} 10000ns 30000ns "" "" 1.0 "" ""
+Executing: ChipPwr rDynamicVectorStartTime 10000ns
+Executing: ChipPwr rDynamicVectorStopTime 30000ns
+Executing: ChipPwr calTwfFile design.twf.gz
+Executing: ChipPwr rUseMinPointForArrivalTime 0
+Executing: ChipPwr rUseMidPointForArrivalTime 1
+Executing: ChipPwr rGenerateFSDBFromRTLFlow 0
+Executing: ChipPwr rIgnoreNetsWithoutTimingAnnot 0
+Executing: ChipPwr rUseTcfFreqForRGEDAGE 1
+Executing: ChipPwr rUseClockAtClockPin 1
+Executing: ChipPwr rUseSerialization 1
+Executing: ChipPwr rEnableMTInVectorBasedFlow 1
+Executing: ChipPwr rWriteDefaultStaticReport 0
+Executing: ChipPwr rDynamicUseVectorForWaveform 1
+Executing: ChipPwr fnExecute dynamic
+
+
+
+Started Power Analysis at 01:12:15 12/15/2026
+
+
+Begin Processing Timing Library for Power Calculation
+/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/sky130_ss_1.62_125_nldm.lib
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=78.21MB/5570.42MB/2393.80MB)
+
+
+/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.tlef
+/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.lef
+Begin Processing Netlist for Power Calculation
+** INFO:  (VOLTUS_POWR-3013): Loading DEF file "/tmp/innovus_temp_45749_edabk_viethung_k67_2cxjLc/eps_out_45749.def.gz".
+
+
+  Netlist Statistics:
+    Cell         :  116
+    Instance     :  1151
+    Decap/Filler :  0
+    Net          :  1405
+    Port         :  43
+
+Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=595.63MB/12526.88MB/2516.18MB)
+
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+
+Rail status:
+  0V    VSS
+  1.62V    VDD
+  
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=595.91MB/12526.88MB/2516.45MB)
+
+
+Begin Processing Timing Window Data for Power Calculation
+   clk(25MHz) 
+
+  Timing Window Statistics:
+    Waveform definitions parsed             : 2
+    Clock roots assigned/parsed             : 2/2 (100%)
+    Constants assigned/parsed               : 19/19 (100%)
+    External loads assigned/parsed          : 24/24 (100%)
+    Slews assigned/parsed                   : 72/96 (75%)
+    Nets with slew/Nets in design           : 16/1403 (1.14041%)
+    Slew range                              : 5.16667e-12s - 2.5e-10s
+
+
+
+  SPEF    : design.spef1
+    Name matched: 1205/1205
+    Annotation coverage for this file      : 1205/1403 (85.8874%)
+
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=596.35MB/12524.88MB/2516.88MB)
+
+
+Begin Processing VCD Vectors
+Parsing VCD file ../gate_level_simulation/mapped.vcd
+
+
+Starting Reading VCD variables
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 10%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 20%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 30%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 40%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 50%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 60%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 70%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 80%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 90%
+
+Finished Reading VCD variables
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+
+Starting Reading VCD toggles
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 10%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 20%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 30%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 40%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 50%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 60%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 70%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 80%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 90%
+   
+The vcd command required:
+
+   		0.05 user, 0.01 system, and 0.12 real seconds
+
+
+   Total number of value changes: 34801.
+
+
+   Total simulation time: 3e-05s.
+
+
+
+Finished Reading VCD toggles
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+   With this vcd command,  21857 value changes and 2e-05 second simulation time were counted for power consumption calculation.
+
+  Filename (activity)                    : ../gate_level_simulation/mapped.vcd
+  Names in file that matched to design   : 5708/10560
+  Annotation coverage for this file
+   (Unique nets matched/Total nets)       : 1403/1403 = 100%
+
+
+  4852 nets were found in the VCD file(s) but were not in
+  the design.  These nets are not reported because set_power_analysis_mode -report_missing_nets
+  is set to false.
+
+
+  Total annotation coverage for all files of type VCD: 1403/1403 = 100%
+  Percent of VCD annotated nets with zero toggles: 1025/1403 = 73.0577%
+
+
+Ended Processing VCD Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=603.11MB/12528.88MB/2523.64MB)
+
+
+Begin Processing FSDB Vectors
+Ended Processing FSDB Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=603.12MB/12528.88MB/2523.64MB)
+
+
+Begin Processing User Attributes
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=603.12MB/12528.88MB/2523.65MB)
+
+
+Begin Processing Signal Activity
+
+Starting Levelizing
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 10%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 20%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 30%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 40%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 50%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 60%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 70%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 80%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 90%
+
+Finished Levelizing
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+
+Starting Activity Propagation
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+
+Finished Activity Propagation
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+
+Activity annotation summary:
+        Primary Inputs : 19/19 = 100%
+          Flop outputs : 428/428 = 100%
+  Memory/Macro outputs : 0/0 = 0%
+      Tristate outputs : 0/0 = 0%
+            Total Nets : 1403/1403 = 100%
+
+
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=603.36MB/12528.88MB/2523.89MB)
+
+
+Begin Power Analysis
+  ----------------------------------------------------------
+  # of cell(s) missing both power/leakage table: 7
+  # of cell(s) missing power table: 2
+  # of cell(s) missing leakage table: 0
+  ----------------------------------------------------------
+  CellName                                  Missing Table(s)
+  FILL1                                     power data, lib data, 
+  FILL16                                    power data, lib data, 
+  FILL2                                     power data, lib data, 
+  FILL32                                    power data, lib data, 
+  FILL4                                     power data, lib data, 
+  FILL64                                    power data, lib data, 
+  FILL8                                     power data, lib data, 
+  TIEHI                                     internal power, 
+  TIELO                                     internal power, 
+  
+
+
+Starting Calculating power
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 10%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 20%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 30%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 40%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 50%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 60%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 70%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 80%
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT): 90%
+
+Finished Calculating power
+2026-Dec-15 01:12:20 (2026-Dec-14 18:12:20 GMT)
+  # of MSMV cell(s) missing power_level: 0
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=604.86MB/12524.88MB/2525.39MB)
+
+
+Begin Writing Current Files
+  This vectcorbased dynamic simulation is from 1e-05 second to 3e-05 second.
+  CPU              : 8
+  Simulation Period: 20000ns
+  Step Size        : 500ps
+
+** WARN:  (VOLTUS_POWR-1812): Provided step size is very small compared to the simulation period.
+This may have a significant impact on runtime and output file size.
+You may want to increase the step size for better performance.
+
+
+Starting Processing toggles for instances
+2026-Dec-15 01:12:26 (2026-Dec-14 18:12:26 GMT)
+** INFO:  (VOLTUS_POWR-2042): Beginning parallel processing, using 8 CPUs
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): 
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VSS is unconnected from rail. Connect it to the rail of VSS instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+
+** WARN:  (VOLTUS_POWR-3447): Power pin VDD is unconnected from rail. Connect it to the rail of VDD instead.
+** WARN:  (EMS-27): 
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3447) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3447) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3447) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+** WARN:  (EMS-27): Message (VOLTUS_POWR-3447) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+
+** WARN:  (EMS-27): 
+2026-Dec-15 01:12:26 (2026-Dec-14 18:12:26 GMT): 10%
+2026-Dec-15 01:12:26 (2026-Dec-14 18:12:26 GMT): 20%
+2026-Dec-15 01:12:26 (2026-Dec-14 18:12:26 GMT): 30%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 40%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 50%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 60%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 70%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 80%
+2026-Dec-15 01:12:27 (2026-Dec-14 18:12:27 GMT): 90%
+
+----------------------   FATAL   ----------------------
+Tcl command failed.
+--> 
+** ERROR: (VOLTUS_POWR-1151): Voltus Power Analysis was unable to complete
+during the processing of Dynamic Power Calculation.
+The Error was: 
+** ERROR: (EMS-20): emsIssueMsg failed because the message number 3447 does not exist in any of the compiled message table(s).
+Update the message file with this message number. Rerun the message file through emsMkError and recompile the newly created C file with the module.
+
+
+    while executing
+"ChipPwr fnExecute dynamic"
+    (file "/tmp/innovus_temp_45749_edabk_viethung_k67_2cxjLc/voltus_power_45749_1.cmd" line 45)
+
+[ShortDescription::ErrorExcpFromTcl]
+-------------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~ Process Information ~~~~~~~~~~~~~~~~~~~~
+Process Info :
+  User time          = 6 seconds
+  System time        = 5 seconds
+  Children user time = 0 seconds
+  Children sys time  = 0 seconds
+  Virtual mem. size  = 8,720,846,848 bytes
+  Total alloc size   = 0 bytes
+  In use alloc size  = 0 bytes
+  Page fault w/o IO  = 181,033
+  Page fault w/  IO  = 488
+  No. of swaps       = 0
+  Page size          = 4,096 bytes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Exit code 2.
+Voltus Power Analysis exited unsuccessfully.

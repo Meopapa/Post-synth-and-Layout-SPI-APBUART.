@@ -1,0 +1,85 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[23:46:39.445913] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+Version: 21.19-s055_1, built Wed May 29 02:33:07 PDT 2024
+Options: -batch -files gen_lec.tcl -log gen_lec.log 
+Date:    Mon Dec 14 23:46:39 2026
+Host:    edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*2physical cpus*AMD EPYC 7402 24-Core Processor 512KB) (395944776KB)
+PID:     39523
+OS:      CentOS Linux release 7.9.2009 (Core)
+
+
+[23:46:39.260392] Periodic Lic check successful
+[23:46:39.260410] Feature usage summary:
+[23:46:39.260411] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (9 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source gen_lec.tcl
+#@ Begin verbose source ./gen_lec.tcl
+@file(gen_lec.tcl) 1: read_db outputs/design.db
+Reading database file 'outputs/design.db'.
+
+Threads Configured:3
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.620000, 125.000000) in library 'sky130_ss_1.62_125_nldm.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Warning : Unusable clock gating integrated cell found at the time of loading libraries. This warning happens because a particular library cell is defined as 'clock_gating_integrated_cell', but 'dont_use' attribute is defined as true in the liberty library. To make Genus use this cell for clock gating insertion, 'dont_use' attribute should be set to false. [LBR-101]
+        : Clock gating integrated cell name: 'ICGX1'
+        : To make the cell usable, change the value of 'dont_use' attribute to false.
+Info   : Enabled hdl_track_filename_row_col attribute.
+       : Setting this attribute to 'true' can have an impact on the run time. Use this attribute only when filename, line number, and column information are needed in reports.
+==================================
+Stage : incr_opt 
+==================================
+  =================
+   Message Summary
+  =================
+--------------------------------------------------------------------------------
+|   Id    |  Sev   |Count |                   Message Text                     |
+--------------------------------------------------------------------------------
+| LBR-101 |Warning |    1 |Unusable clock gating integrated cell found at the  |
+|         |        |      | time of loading libraries. This warning happens    |
+|         |        |      | because a particular library cell is defined as    |
+|         |        |      | 'clock_gating_integrated_cell', but 'dont_use'     |
+|         |        |      | attribute is defined as true in the liberty        |
+|         |        |      | library. To make Genus use this cell for clock     |
+|         |        |      | gating insertion, 'dont_use' attribute should be   |
+|         |        |      | set to false.                                      |
+|         |        |      |To make the cell usable, change the value of        |
+|         |        |      | 'dont_use' attribute to false.                     |
+| LBR-412 |Info    |    1 |Created nominal operating condition.                |
+|         |        |      |The nominal operating condition is represented,     |
+|         |        |      | either by the nominal PVT values specified in the  |
+|         |        |      | library source                                     |
+|         |        |      | (via nom_process,nom_voltage and nom_temperature r |
+|         |        |      | espectively)                                       |
+|         |        |      | , or by the default PVT values (1.0,1.0,1.0).      |
+--------------------------------------------------------------------------------
+@file(gen_lec.tcl) 2: write_do_lec -golden_design rtl -revised_design outputs/top_spi2apb_uart_syn.v -logfile ../equivalence_checking/lec_synth.log -no_exit > ../equivalence_checking/lec_synth_genus.do
+Info    : Wrote formal verification information. [CFM-5]
+        : Wrote 'fv/top_spi2apb_uart/top_spi2apb_uart_synv.fv.json' for netlist 'outputs/top_spi2apb_uart_syn.v'.
+Info    : Forcing flat compare. [CFM-212]
+        : No hierarchies found in design.
+Info    : Wrote composite dofile. [CFM-2]
+        : The composite dofile '../equivalence_checking/lec_synth_genus.do' includes two compare operations: rtl-to-fv_map and fv_map-to-revised. The 'fv_map' netlist was automatically written in the verification directory during the syn_map command.
+@file(gen_lec.tcl) 3: exit
+
+Lic Summary:
+[23:46:51.046458] Cdslmd servers: vm-fsemi-edu02-h4l0gt0b
+[23:46:51.046475] Feature usage summary:
+[23:46:51.046475] Genus_Synthesis
+

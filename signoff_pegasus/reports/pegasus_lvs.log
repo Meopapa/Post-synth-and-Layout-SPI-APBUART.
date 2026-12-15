@@ -1,0 +1,94 @@
+Pegasus 24.11-s021 XAiQ65t/w7Fk1C994e92Sg 2026-12-15 17:16:52 24190 edabk
+Copyright 2025 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+WARNING: -dp option is obsolete and will be deprecated. Use mp/mt or resource option instead.
+INFO:    Command Line Options: -lvs -dp 8 -run_dir lvs_run -log reports/pegasus_lvs.log -control lvs_run/pegasus_lvs.ctrl /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl
+INFO:    Launch host CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 2800 MHz
+         Launch host Memory: MemTotal: 386664 MB,  MemFree: 90742 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Current path: /home/viethung_k67/Desktop/uart2/signoff_pegasus
+INFO:    Run directory: /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run
+INFO:    Log directory: /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/pegasus-1797329812-edabk-24190
+INFO:    Setting LAYOUT_PATH to /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds
+INFO:    Setting LAYOUT_PRIMARY to top_spi2apb_uart
+INFO:    Setting SCHEMATIC_PATH to /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/top_spi2apb_uart.cdl
+INFO:    Setting SCHEMATIC_PRIMARY to top_spi2apb_uart
+INFO:    PVL parsing results:
+WARNING: LAYOUT_FORMAT at line 24 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl is skipped. It is set in control file.
+WARNING: LAYOUT_PATH at line 28 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl is skipped. It is set in control file.
+WARNING: LAYOUT_PRIMARY at line 32 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl is skipped. Pegasus only takes the first LAYOUT_PRIMARY command.
+WARNING: REPORT_SUMMARY statement at line 36 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl is ignored.
+INFO:           summary file has been specified as /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.sum
+WARNING: option -drc is skipped at line 40 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl
+WARNING: option -drc is skipped at line 48 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl
+WARNING: LVS_RECOGNIZE_GATES at line 972 in file /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_LVS/sky130.lvs.pvl is skipped. Pegasus only takes the first LVS_RECOGNIZE_GATES command.
+INFO:    See /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/pegasus-1797329812-edabk-24190/pvl.log for additional details
+INFO:    Worker 2 started on host edabk with 4 threads
+         CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 2800 MHz
+         Memory: MemTotal: 386664 MB,  MemFree: 90523 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Worker 1 started on host edabk with 4 threads
+         CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 2800 MHz
+         Memory: MemTotal: 386664 MB,  MemFree: 90522 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Worker 1 is on the same host (edabk) as worker 2, worker 2 will now use 8 threads
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_LVS' version 24.1
+INFO:    License checkout successful ... 2026-12-15 17:16:54 (0s) (License)
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_16nm' version 24.1
+INFO:    License checkout successful ... 2026-12-15 17:16:55 (0s) (License)
+INFO:    Gdsii input summary
+         File name: /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds
+         File size: 2232466
+         Version: 5.0
+         Library name: DesignLib
+         Last modified: 2026-12-15 16:06:59
+         Last accessed: 2026-12-15 16:06:59
+         Database unit in user units: 0.001
+         Database unit in meters: 1e-09
+         Magnification: 1
+INFO:    CHIP EXTENT: 0 390 154560 149930
+INFO:    Extraction report file: /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep (Worker 2)
+INFO:    Extracted layout netlist: /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/top_spi2apb_uart.net (Worker 2)
+INFO:    Comparing netlists ... (Worker 2)
+INFO:    Reading schematic network
+INFO:     inputting cdl netlist /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/top_spi2apb_uart.cdl...
+INFO:     finished loading cdl netlist /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/top_spi2apb_uart.cdl (0s)
+INFO:    Reading layout network (Worker 2)
+INFO:     inputting (fast parser) cdl netlist  top_spi2apb_uart.net...
+INFO:     finished loading cdl netlist top_spi2apb_uart.net (0s)
+INFO:    Netlists preprocessing ... (Worker 2)
+INFO:    Finished netlists preprocessing ...
+INFO:    Comparing cells ... (Worker 2)
+INFO:    Finished comparing cells ... (Worker 2)
+INFO: ####################################################################################################################
+      #                                                                                                                  #
+      # Comparison Run Result  : MATCH                                                                                   #
+      # Comparison Run Summary : [INFO]  Unconnected Corresponding Top Cell Pin(s) Exists                                #
+      # Comparison Report File : /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.rep.cls            #
+      #                                                                                                                  #
+      ####################################################################################################################
+INFO:    See /home/viethung_k67/Desktop/uart2/signoff_pegasus/lvs_run/pegasus-1797329812-edabk-24190/nvn.log for additional details (Worker 2)
+INFO:    Status: Runset Finished as of 2026-12-15 17:17:26   Elapsed: 00:00:34   CPU time[s]: 21
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  Threads    CPU       Peak Total  Peak Active
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+              1:        0       30          4      0.00         540            6
+              2:       21       31          4     16.94         695           70  Peak ExtMem: 523 MB
+         Worker resource usage  summary: Total CPU[s]: 21  Run duration[s]: 31  Max peak memory[MB]: 695
+         Worker CPU utilization summary: 21 of 244 available CPU seconds (8.61%) with 8 average available CPUs
+INFO:    Extraction result: CLEAN (Reporter)
+INFO:    Generating ERC summary in /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_lvs.sum
+INFO:    ############################################
+         #                                          #
+         # Extraction Run Summary : Clean           #
+         # Extraction Report File : pegasus_lvs.rep #
+         # ERC Results            : Empty           #
+         # ERC Summary File       : pegasus_lvs.sum #
+         #                                          #
+         ############################################
+         Total CPU Time                    : 21(s)
+         Total Real Time                   : 31(s)
+         Total Original Geometry           : 21531 (380090)
+         Total ERC RuleChecks              : 0
+         Total ERC Results                 : 0 (0)
+INFO:    Checking in all SoftShare licenses.
+
+Pegasus finished normally. 2026-12-15 17:17:27

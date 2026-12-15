@@ -1,0 +1,133 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Dec 14, 2026 at 23:38:53 +07
+xrun
+	-64bit
+	-clean
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	-coverage all
+	-covoverwrite
+	-covworkdir cov_work_top
+	-covtest top_spi2apb_uart
+	../rtl/baud_rate_gen.v
+	../rtl/uart_tx.v
+	../rtl/uart_rx.v
+	../rtl/apb_uart.v
+	../rtl/spi2apb.v
+	../rtl/top_spi2apb_uart.v
+	../tb/tb_spi2apb_uart.v
+	-l xrun_top_spi2apb_uart.log
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: ../rtl/baud_rate_gen.v
+	module worklib.baud_rate_gen:v
+		errors: 0, warnings: 0
+file: ../rtl/uart_tx.v
+	module worklib.uart_tx:v
+		errors: 0, warnings: 0
+file: ../rtl/uart_rx.v
+	module worklib.uart_rx:v
+		errors: 0, warnings: 0
+file: ../rtl/apb_uart.v
+	module worklib.apb_uart:v
+		errors: 0, warnings: 0
+file: ../rtl/spi2apb.v
+	module worklib.spi2apb:v
+		errors: 0, warnings: 0
+file: ../rtl/top_spi2apb_uart.v
+	module worklib.top_spi2apb_uart:v
+		errors: 0, warnings: 0
+file: ../tb/tb_spi2apb_uart.v
+	module worklib.tb_spi2apb_uart:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_spi2apb_uart
+
+	Extracting FSMs for coverage:
+		worklib.spi2apb
+			FSM extracted for state register apb_state
+		worklib.baud_rate_gen
+		worklib.uart_tx
+			FSM extracted for state register state
+		worklib.uart_rx
+			FSM extracted for state register state
+		worklib.apb_uart
+		worklib.top_spi2apb_uart
+		worklib.tb_spi2apb_uart
+	Total FSMs extracted = 3
+	Building instance overlay tables: ........
+xmelab: *W,COVFDP: FSM description matching across instance of a module for "COVFDM" warning has been moved from elaboration to simulation dumping. To restore old matching behavior, use "set_backward_compat -COVFDM_during_elab". Also, it is recommended to use set_parameterized_module_coverage CCF command to avoid coverage loss due to FSM description difference across instances of a module.
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+............ Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.uart_rx:v <0x4cc7ee7d>
+			streams:  26, words: 26061
+		worklib.uart_tx:v <0x672433d5>
+			streams:  16, words: 16162
+		worklib.baud_rate_gen:v <0x08698165>
+			streams:   7, words:  4546
+		worklib.apb_uart:v <0x6302a2c5>
+			streams:  35, words: 38133
+		worklib.spi2apb:v <0x325deca2>
+			streams:  28, words: 24305
+		worklib.top_spi2apb_uart:v <0x4aa2a93a>
+			streams:   6, words:  1969
+		worklib.tb_spi2apb_uart:v <0x03f6a120>
+			streams:  19, words: 146499
+    integer pass_cnt = 0;
+                   |
+xmelab: *W,COVUTA (../tb/tb_spi2apb_uart.v,49|19): Toggle coverage is not supported for SystemVerilog integer, real array, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 7       7
+		Registers:             105     105
+		Scalar wires:           58       -
+		Vectored wires:         23       -
+		Always blocks:          14      14
+		Initial blocks:          5       5
+		Parallel blocks:         1       1
+		Cont. assignments:      30      47
+		Pseudo assignments:     13       -
+		Process Clocks:         12       2
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_spi2apb_uart:v
+Loading snapshot worklib.tb_spi2apb_uart:v .................... Done
+xcelium> source /Cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+=== [PASS] SPI-001 ===
+=== [PASS] SPI-002 ===
+=== [PASS] SPI-003 ===
+=== [PASS] SPI-004 ===
+=== [PASS] SPI-005 ===
+=== [PASS] SPI-006 ===
+=== [PASS] SPI-007 ===
+=== [PASS] SPI-008 ===
+=== [PASS] SPI-009 ===
+=== [PASS] SPI-010 ===
+=== [PASS] SPI-011 ===
+=== [PASS] SPI-012 ===
+=== [PASS] SPI-013 ===
+=== [PASS] SPI-014 ===
+============================================================
+SPI2APB WRAPPER SUMMARY: PASSED=14 / 14 | ERRORS=0
+============================================================
+Simulation complete via $finish(1) at time 3206200 NS + 0
+../tb/tb_spi2apb_uart.v:455         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  cov_work_top
+  dutinst  :  tb_spi2apb_uart(tb_spi2apb_uart)
+  scope    :  scope
+  testname :  top_spi2apb_uart
+
+coverage files:
+  model(design data) :  cov_work_top/scope/icc_30fbd828_00000000.ucm
+  data               :  cov_work_top/scope/top_spi2apb_uart/icc_30fbd828_00000000.ucd
+TOOL:	xrun(64)	24.09-s013: Exiting on Dec 14, 2026 at 23:38:54 +07  (total: 00:00:01)

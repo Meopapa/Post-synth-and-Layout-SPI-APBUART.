@@ -1,0 +1,77 @@
+Begin: Design checking
+        Checking 'power_intent' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 1394.7M)
+
+        Checking 'timing' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 1812.6M)
+
+        Checking 'hierarchical' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 1812.6M)
+
+        Checking 'pin_assign' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 1812.6M)
+
+        Checking 'budget' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 1812.6M)
+
+        Checking 'assign_statements' category...
+        Messages issued during checks:
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                       |
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| ASN-1             | warning   | 17          | The net '%s' has connections that will produce an assign statement in the output Verilog netlist. |
+---------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:00.0, Memory: 1812.6M)
+
+        Checking 'place' category...
+        Messages issued during checks:
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                                                                    |
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| IMPPP-4422        | error     | 20          | Followpin wire is missing at row {%f %f}. This may cause PG connectivity issues for cells that are placed at this location.                    |
+| CHKPLC-51         | warning   | 1           | %d unplaced pins detected, please place them properly or add "set_db place_global_place_io_pins true" to place them automatically in the flow. |
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:01.0, Memory: 1894.7M)
+
+        Checking 'opt' category...
+        Messages issued during checks:
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                                                   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| IMPOPT-2901       | warning   | 1           | Design is not placed. Place the design before running                                                                         |
+| IMPOPT-2908       | warning   | 1           | Maximum transition %.3f is too small compared to maximum transition threshold %.3f, this would result in excessive buffering. |
+| IMPOPT-7276       | warning   | 1           | %d instance(s) out of %d are unplaced.                                                                                        |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:01.0, Memory: 2051.7M)
+
+        Checking 'cts' category...
+        No issues found during checks.
+		(Real time: 0:00:00.0, Memory: 2052.7M)
+
+        Checking 'route' category...
+        Messages issued during checks:
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                           |
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| NRIG-1313         | warning   | 43          | Top level pin %s is unplaced and is a part of routing net %s. Place the top level pin before routing. |
+| NRIG-69           | warning   | 1070        | %s %s is unplaced. All instances must be placed before routing. Place the instance before continuing. |
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:01.0, Memory: 2156.4M)
+
+        Checking 'signoff' category...
+        Messages issued during checks:
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| ID                | Severity  | Count       | Description                                                                                           |
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| IMPESO-441        | error     | 1           | The placement density is reported a 0%% which means that LEF is loaded but not the DEF.               |
+| IMPESO-444        | error     | 1           | There has to be at least one host and some threads per hosts to run distributed MMMC timing analysis. |
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+		(Real time: 0:00:00.0, Memory: 2156.4M)
+
+**INFO: Identified 22 error(s) and 1134 warning(s) during 'check_design -type {all}'.
+End: Design checking

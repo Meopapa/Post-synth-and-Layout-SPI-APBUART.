@@ -1,0 +1,1687 @@
+hal(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+hal: Options:   -logfile reports/hal_lint.log -64bit -top top_spi2apb_uart ../rtl/baud_rate_gen.v ../rtl/uart_tx.v ../rtl/uart_rx.v ../rtl/apb_uart.v ../rtl/spi2apb.v ../rtl/top_spi2apb_uart.v .
+hal: Workspace: /home/viethung_k67/Desktop/uart2/lint_cdc.
+hal: Date: Mon Dec 14 23:37:59 +07 2026.
+
+hal: Running on design source files.....
+hal: Snapshot:  worklib.top_spi2apb_uart:v.
+
+  ==========================================================================
+Compiling design 
+
+
+	Top level design units:
+		top_spi2apb_uart
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+visadev(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/top_spi2apb_uart.v,1|0): The compiler directive '`timescale' is used in the RTL.
+//   Tiny Tapeout top-level wrapper integrating spi2apb bridge and apb_uart core.
+|
+halcheck: *W,MAXLEN (../rtl/top_spi2apb_uart.v,6|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module top_spi2apb_uart (
+|
+halcheck: *N,PRTCNT (../rtl/top_spi2apb_uart.v,29|0): Module/Entity 'top_spi2apb_uart' contains '8' ports.
+halcheck: (../rtl/top_spi2apb_uart.v,29): Number of Input ports: 5.
+halcheck: (../rtl/top_spi2apb_uart.v,29): Number of Output ports: 3.
+    input  wire [7:0] ui_in,    // Dedicated inputs
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,30|0): Numeric value '7' used for identifier 'ui_in'. Use constants to avoid portability issues.
+    output wire [7:0] uo_out,   // Dedicated outputs
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,31|0): Numeric value '7' used for identifier 'uo_out'. Use constants to avoid portability issues.
+    input  wire [7:0] uio_in,   // IOs: Input path (unused)
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,32|0): Numeric value '7' used for identifier 'uio_in'. Use constants to avoid portability issues.
+    output wire [7:0] uio_out,  // IOs: Output path
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,33|0): Numeric value '7' used for identifier 'uio_out'. Use constants to avoid portability issues.
+    output wire [7:0] uio_oe,   // IOs: Enable path (0=input, 1=output)
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,34|0): Numeric value '7' used for identifier 'uio_oe'. Use constants to avoid portability issues.
+    wire [11:0] paddr;
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,57|0): Numeric value '11' used for identifier 'paddr'. Use constants to avoid portability issues.
+    wire [3:0]  pstrb;
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,58|0): Numeric value '3' used for identifier 'pstrb'. Use constants to avoid portability issues.
+    wire [31:0] pwdata;
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,59|0): Numeric value '31' used for identifier 'pwdata'. Use constants to avoid portability issues.
+    wire [31:0] prdata;
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,62|0): Numeric value '31' used for identifier 'prdata'. Use constants to avoid portability issues.
+    reg [1:0] rst_sync;
+|
+halcheck: *W,STYVAL (../rtl/top_spi2apb_uart.v,65|0): Numeric value '1' used for identifier 'rst_sync'. Use constants to avoid portability issues.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (../rtl/top_spi2apb_uart.v,66|0): Each block should be labeled with a meaningful name.
+        if (!rst_n)
+|
+halcheck: *W,NBGEND (../rtl/top_spi2apb_uart.v,67|0): Missing begin/end statement in the 'if' block.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/spi2apb.v,1|0): The compiler directive '`timescale' is used in the RTL.
+//   B2-B5 (bits 16..47): MOSI = pwdata[31:0] (if rw=1)   | MISO = prdata[31:0] (if rw=0)
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,12|0): The HDL source line is 89 characters, which exceeds the recommended length of 80 characters.
+//   B6    (bits 48..55): MOSI = 0x00                     | MISO = {6'b0, cmd_err, pslverr}
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,13|0): The HDL source line is 91 characters, which exceeds the recommended length of 80 characters.
+//   - spi_cs_n, spi_sclk, spi_mosi pass through 2-FF synchronizers in pclk domain.
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,16|0): The HDL source line is 83 characters, which exceeds the recommended length of 80 characters.
+//   - READ  (rw=0): APB transaction starts immediately after 8th SCLK rising edge
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,18|0): The HDL source line is 82 characters, which exceeds the recommended length of 80 characters.
+//   - WRITE (rw=1): APB transaction starts immediately after 48th SCLK rising edge
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,20|0): The HDL source line is 83 characters, which exceeds the recommended length of 80 characters.
+//   - cmd[3:0] > 6 (with cmd[6:4]==000): APB transaction runs, apb_uart returns pslverr = 1 (E1).
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,23|0): The HDL source line is 98 characters, which exceeds the recommended length of 80 characters.
+//   - spi_cs_n = 1 before bit 56: aborts frame, forces spi_miso = 0; an already-started
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,24|0): The HDL source line is 88 characters, which exceeds the recommended length of 80 characters.
+    reg [31:0] rdata_shift;   // Snapshot PRDATA shifted MSB-first on MISO during B2..B5
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,85|0): The HDL source line is 88 characters, which exceeds the recommended length of 80 characters.
+    wire apb_rd_done  = (apb_state == APB_ACCESS) && pready && !pwrite && cs_active;
+|
+halcheck: *W,MAXLEN (../rtl/spi2apb.v,97|0): The HDL source line is 84 characters, which exceeds the recommended length of 80 characters.
+module spi2apb (
+|
+halcheck: *N,PRTCNT (../rtl/spi2apb.v,28|0): Module/Entity 'spi2apb' contains '15' ports.
+halcheck: (../rtl/spi2apb.v,28): Number of Input ports: 8.
+halcheck: (../rtl/spi2apb.v,28): Number of Output ports: 7.
+    output reg  [11:0] paddr,
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,42|0): Numeric value '11' used for identifier 'paddr'. Use constants to avoid portability issues.
+    output reg  [3:0]  pstrb,
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,43|0): Numeric value '3' used for identifier 'pstrb'. Use constants to avoid portability issues.
+    output reg  [31:0] pwdata,
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,44|0): Numeric value '31' used for identifier 'pwdata'. Use constants to avoid portability issues.
+    input  wire [31:0] prdata
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,47|0): Numeric value '31' used for identifier 'prdata'. Use constants to avoid portability issues.
+    wire [7:0]  cmd_full   = {cmd_reg[6:0], mosi_bit};
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,90|0): Numeric value '7' used for identifier 'cmd_full'. Use constants to avoid portability issues.
+    wire [31:0] wdata_full = {wdata_shift[30:0], mosi_bit};
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,91|0): Numeric value '31' used for identifier 'wdata_full'. Use constants to avoid portability issues.
+    reg [1:0] cs_n_sync;
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,53|0): Numeric value '1' used for identifier 'cs_n_sync'. Use constants to avoid portability issues.
+    reg [2:0] sclk_sync;
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,54|0): Numeric value '2' used for identifier 'sclk_sync'. Use constants to avoid portability issues.
+    reg [1:0] mosi_sync;
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,55|0): Numeric value '1' used for identifier 'mosi_sync'. Use constants to avoid portability issues.
+    reg [1:0]  apb_state;
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,81|0): Numeric value '1' used for identifier 'apb_state'. Use constants to avoid portability issues.
+    reg [5:0]  bit_cnt;       // 0..55 (saturates at 56)
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,82|0): Numeric value '5' used for identifier 'bit_cnt'. Use constants to avoid portability issues.
+    reg [7:0]  cmd_reg;       // Captured B0 command byte
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,83|0): Numeric value '7' used for identifier 'cmd_reg'. Use constants to avoid portability issues.
+    reg [31:0] wdata_shift;   // Captured B2..B5 MOSI data
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,84|0): Numeric value '31' used for identifier 'wdata_shift'. Use constants to avoid portability issues.
+    reg [31:0] rdata_shift;   // Snapshot PRDATA shifted MSB-first on MISO during B2..B5
+|
+halcheck: *W,STYVAL (../rtl/spi2apb.v,85|0): Numeric value '31' used for identifier 'rdata_shift'. Use constants to avoid portability issues.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/spi2apb.v,57|0): Each block should be labeled with a meaningful name.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/spi2apb.v,58|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/spi2apb.v,100|0): Each block should be labeled with a meaningful name.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/spi2apb.v,101|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/spi2apb.v,167|0): Each block should be labeled with a meaningful name.
+                    bit_cnt <= bit_cnt + 6'd1;
+|
+halcheck: *W,POIASG (../rtl/spi2apb.v,200|0): The result of addition operation may lead to a potential overflow in module/design-unit u_spi2apb.
+halcheck: (../rtl/spi2apb.v,200): LHS operand 'bit_cnt' is 6 bit(s), RHS operand 'bit_cnt + 6'd1' is 7 bit(s).
+halcheck: (../rtl/spi2apb.v,200): Increase the size of LHS by 1 bit(s).
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/spi2apb.v,168|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    reg [31:0] wdata_shift;   // Captured B2..B5 MOSI data
+|
+halcheck: *W,URDREG (../rtl/spi2apb.v,84|0): Local register variable 'wdata_shift[31]' is not read, but is assigned at least once in module 'spi2apb'.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/apb_uart.v,1|0): The compiler directive '`timescale' is used in the RTL.
+                // E3: Write TXDATA (pstrb[0]) or start_tx (pstrb[0] & pwdata[0]) when tx_done == 0
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,81|0): The HDL source line is 99 characters, which exceeds the recommended length of 80 characters.
+                                      (paddr == 12'h00C && pstrb[0] && pwdata[0]))) begin
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,83|0): The HDL source line is 89 characters, which exceeds the recommended length of 80 characters.
+                // E4: Write CFG (pstrb[0]) or BAUD (pstrb[0]|pstrb[1]) when tx_done == 0 or rx_busy == 1
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,86|0): The HDL source line is 105 characters, which exceeds the recommended length of 80 characters.
+                    12'h008: prdata_comb = {25'd0, cfg_rx_dis, cfg_tx_dis, cfg_parity_type, cfg_parity_en, cfg_stop_bits, cfg_data_bits};
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,103|0): The HDL source line is 137 characters, which exceeds the recommended length of 80 characters.
+                    12'h010: prdata_comb = {24'd0, overrun, frame_err, cfg_rx_dis, cfg_tx_dis, rx_busy, parity_err, rx_done, tx_done};
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,105|0): The HDL source line is 134 characters, which exceeds the recommended length of 80 characters.
+                    12'h018: prdata_comb = {29'd0, ier_err, ier_rx_done, ier_tx_done};
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,107|0): The HDL source line is 86 characters, which exceeds the recommended length of 80 characters.
+    wire is_soft_rst_write = apb_write_commit && (paddr == 12'h00C) && pstrb[1] && pwdata[8];
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,122|0): The HDL source line is 93 characters, which exceeds the recommended length of 80 characters.
+    // Detect start tx write (CTRL[0]) - suppressed if soft reset is commanded simultaneously
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,124|0): The HDL source line is 93 characters, which exceeds the recommended length of 80 characters.
+    wire is_start_tx = apb_write_commit && (paddr == 12'h00C) && pstrb[0] && pwdata[0] && !(pstrb[1] && pwdata[8]);
+|
+halcheck: *W,MAXLEN (../rtl/apb_uart.v,125|0): The HDL source line is 115 characters, which exceeds the recommended length of 80 characters.
+                default: begin end
+|
+halcheck: *W,SEPLIN (../rtl/apb_uart.v,200|0): Use a separate line for each HDL statement.
+module apb_uart (
+|
+halcheck: *N,PRTCNT (../rtl/apb_uart.v,3|0): Module/Entity 'apb_uart' contains '19' ports.
+halcheck: (../rtl/apb_uart.v,3): Number of Input ports: 10.
+halcheck: (../rtl/apb_uart.v,3): Number of Output ports: 9.
+    input  wire [11:0] paddr,
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,9|0): Numeric value '11' used for identifier 'paddr'. Use constants to avoid portability issues.
+    input  wire [3:0]  pstrb,
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,10|0): Numeric value '3' used for identifier 'pstrb'. Use constants to avoid portability issues.
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,11|0): Numeric value '31' used for identifier 'pwdata'. Use constants to avoid portability issues.
+    output wire [31:0] prdata,
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,14|0): Numeric value '31' used for identifier 'prdata'. Use constants to avoid portability issues.
+    wire [7:0] rx_data;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,40|0): Numeric value '7' used for identifier 'rx_data'. Use constants to avoid portability issues.
+    wire [11:0] next_div_int = {
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,52|0): Numeric value '11' used for identifier 'next_div_int'. Use constants to avoid portability issues.
+    reg [7:0]  tx_data;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,26|0): Numeric value '7' used for identifier 'tx_data'. Use constants to avoid portability issues.
+    reg [1:0]  cfg_data_bits;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,27|0): Numeric value '1' used for identifier 'cfg_data_bits'. Use constants to avoid portability issues.
+    reg [11:0] baud_div_int;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,33|0): Numeric value '11' used for identifier 'baud_div_int'. Use constants to avoid portability issues.
+    reg [3:0]  baud_div_frac;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,34|0): Numeric value '3' used for identifier 'baud_div_frac'. Use constants to avoid portability issues.
+    reg [1:0] soft_rst_cnt;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,47|0): Numeric value '1' used for identifier 'soft_rst_cnt'. Use constants to avoid portability issues.
+    reg [31:0] prdata_comb;
+|
+halcheck: *W,STYVAL (../rtl/apb_uart.v,58|0): Numeric value '31' used for identifier 'prdata_comb'. Use constants to avoid portability issues.
+    always @* begin
+|
+halcheck: *W,NOBLKN (../rtl/apb_uart.v,60|0): Each block should be labeled with a meaningful name.
+                !(paddr == 12'h000 || paddr == 12'h004 || paddr == 12'h008 ||
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,67|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                  paddr == 12'h00C || paddr == 12'h010 || paddr == 12'h014 ||
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,68|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                  paddr == 12'h018)) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,69|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                if (paddr == 12'h004 || paddr == 12'h010) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,74|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                else if (paddr == 12'h00C && pstrb[1] && pwdata[8]) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,78|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                else if (!tx_done && ((paddr == 12'h000 && pstrb[0]) ||
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,82|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                                      (paddr == 12'h00C && pstrb[0] && pwdata[0]))) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,83|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                         ((paddr == 12'h008 && pstrb[0]) ||
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,88|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                          (paddr == 12'h014 && (pstrb[0] || pstrb[1])))) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,89|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                else if (paddr == 12'h014 && (pstrb[0] || pstrb[1])) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,93|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+                    if (next_div_int == 12'd0) begin
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,94|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/apb_uart.v,131|0): Each block should be labeled with a meaningful name.
+                soft_rst_cnt <= soft_rst_cnt - 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/apb_uart.v,138|0): Constant '1'b1' will be left-padded by 1 '0' bits.
+                soft_rst_cnt <= soft_rst_cnt - 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/apb_uart.v,138|0): Unequal length operand in bit/arithmetic operator MINUS in module/design-unit u_apb_uart.
+halcheck: (../rtl/apb_uart.v,138): LHS operand 'soft_rst_cnt' is 2 bits, RHS operand '1'b1' is 1 bits.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/apb_uart.v,132|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/apb_uart.v,144|0): Each block should be labeled with a meaningful name.
+                    if (pstrb[0]) tx_data <= pwdata[7:0];
+|
+halcheck: *W,NBGEND (../rtl/apb_uart.v,174|0): Missing begin/end statement in the 'if' block.
+                    if (pstrb[0]) tx_data <= pwdata[7:0];
+|
+halcheck: *W,SEPLIN (../rtl/apb_uart.v,174|0): Use a separate line for each HDL statement.
+                    if (pstrb[0]) baud_div_int[7:0]  <= pwdata[7:0];
+|
+halcheck: *W,NBGEND (../rtl/apb_uart.v,187|0): Missing begin/end statement in the 'if' block.
+                    if (pstrb[0]) baud_div_int[7:0]  <= pwdata[7:0];
+|
+halcheck: *W,SEPLIN (../rtl/apb_uart.v,187|0): Use a separate line for each HDL statement.
+                default: begin end
+|
+halcheck: *W,EMPBLK (../rtl/apb_uart.v,200|0): Module 'apb_uart' contains an empty begin/end block.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/apb_uart.v,145|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/apb_uart.v,210|0): Each block should be labeled with a meaningful name.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/apb_uart.v,211|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    assign pslverr = pslverr_comb;
+|
+halcheck: *W,REVROP (../rtl/apb_uart.v,115|0): Register 'pslverr_comb' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (../rtl/apb_uart.v,60): Assigned using blocking assignment in this process.
+    assign prdata  = pslverr_comb ? 32'd0 : prdata_comb;
+|
+halcheck: *W,REVROP (../rtl/apb_uart.v,116|0): Register 'pslverr_comb' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (../rtl/apb_uart.v,60): Assigned using blocking assignment in this process.
+    assign prdata  = pslverr_comb ? 32'd0 : prdata_comb;
+|
+halcheck: *W,REVROP (../rtl/apb_uart.v,116|0): Register 'prdata_comb' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (../rtl/apb_uart.v,60): Assigned using blocking assignment in this process.
+    wire apb_write_commit = apb_access && pwrite && !pslverr_comb;
+|
+halcheck: *W,REVROP (../rtl/apb_uart.v,118|0): Register 'pslverr_comb' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (../rtl/apb_uart.v,60): Assigned using blocking assignment in this process.
+    wire apb_read_commit  = apb_access && !pwrite && !pslverr_comb;
+|
+halcheck: *W,REVROP (../rtl/apb_uart.v,119|0): Register 'pslverr_comb' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (../rtl/apb_uart.v,60): Assigned using blocking assignment in this process.
+    wire is_soft_rst_write = apb_write_commit && (paddr == 12'h00C) && pstrb[1] && pwdata[8];
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,122|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+    wire is_start_tx = apb_write_commit && (paddr == 12'h00C) && pstrb[0] && pwdata[0] && !(pstrb[1] && pwdata[8]);
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,125|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+    wire rx_read_clr = apb_read_commit && (paddr == 12'h004);
+|
+halcheck: *W,LRGOPR (../rtl/apb_uart.v,128|0): Arithmetic or relational operation performed on large operands in module/design-unit u_apb_uart.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/baud_rate_gen.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module baud_rate_gen (
+|
+halcheck: *N,PRTCNT (../rtl/baud_rate_gen.v,3|0): Module/Entity 'baud_rate_gen' contains '6' ports.
+halcheck: (../rtl/baud_rate_gen.v,3): Number of Input ports: 5.
+halcheck: (../rtl/baud_rate_gen.v,3): Number of Output ports: 1.
+    input  wire [11:0] div_int,
+|
+halcheck: *W,STYVAL (../rtl/baud_rate_gen.v,7|0): Numeric value '11' used for identifier 'div_int'. Use constants to avoid portability issues.
+    input  wire [3:0]  div_frac,
+|
+halcheck: *W,STYVAL (../rtl/baud_rate_gen.v,8|0): Numeric value '3' used for identifier 'div_frac'. Use constants to avoid portability issues.
+    wire [12:0] limit = {1'b0, div_int} + {12'd0, carry};
+|
+halcheck: *W,STYVAL (../rtl/baud_rate_gen.v,16|0): Numeric value '12' used for identifier 'limit'. Use constants to avoid portability issues.
+    reg [12:0] cnt;
+|
+halcheck: *W,STYVAL (../rtl/baud_rate_gen.v,12|0): Numeric value '12' used for identifier 'cnt'. Use constants to avoid portability issues.
+    reg [4:0]  acc; // 5-bit accumulator: acc[3:0] is remainder, acc[4] is carry
+|
+halcheck: *W,STYVAL (../rtl/baud_rate_gen.v,13|0): Numeric value '4' used for identifier 'acc'. Use constants to avoid portability issues.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/baud_rate_gen.v,18|0): Each block should be labeled with a meaningful name.
+            if (cnt >= limit - 13'd1) begin
+|
+halcheck: *W,LRGOPR (../rtl/baud_rate_gen.v,28|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+                cnt  <= cnt + 13'd1;
+|
+halcheck: *W,POIASG (../rtl/baud_rate_gen.v,33|0): The result of addition operation may lead to a potential overflow in module/design-unit u_baud.
+halcheck: (../rtl/baud_rate_gen.v,33): LHS operand 'cnt' is 13 bit(s), RHS operand 'cnt + 13'd1' is 14 bit(s).
+halcheck: (../rtl/baud_rate_gen.v,33): Increase the size of LHS by 1 bit(s).
+                cnt  <= cnt + 13'd1;
+|
+halcheck: *W,LRGOPR (../rtl/baud_rate_gen.v,33|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/baud_rate_gen.v,19|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    wire [12:0] limit = {1'b0, div_int} + {12'd0, carry};
+|
+halcheck: *W,LRGOPR (../rtl/baud_rate_gen.v,16|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/uart_tx.v,1|0): The compiler directive '`timescale' is used in the RTL.
+    wire [7:0] masked_data = (data_bits == 2'b00) ? {3'b0, tx_data[4:0]} :
+|
+halcheck: *W,BITUNS (../rtl/uart_tx.v,50|0): Not all bits of constant '3'b0' are explicitly specified.
+halcheck: (../rtl/uart_tx.v,50): Constant extended by 2 bits to -> 3'b(00)0.
+                             (data_bits == 2'b01) ? {2'b0, tx_data[5:0]} :
+|
+halcheck: *W,BITUNS (../rtl/uart_tx.v,51|0): Not all bits of constant '2'b0' are explicitly specified.
+halcheck: (../rtl/uart_tx.v,51): Constant extended by 1 bit to -> 2'b(0)0.
+                             (data_bits == 2'b10) ? {1'b0, tx_data[6:0]} : tx_data[7:0];
+|
+halcheck: *W,MAXLEN (../rtl/uart_tx.v,52|0): The HDL source line is 88 characters, which exceeds the recommended length of 80 characters.
+                        par_bit   <= (parity_type == 1'b1) ? (^masked_data) : ~(^masked_data);
+|
+halcheck: *W,MAXLEN (../rtl/uart_tx.v,79|0): The HDL source line is 94 characters, which exceeds the recommended length of 80 characters.
+module uart_tx (
+|
+halcheck: *N,PRTCNT (../rtl/uart_tx.v,3|0): Module/Entity 'uart_tx' contains '14' ports.
+halcheck: (../rtl/uart_tx.v,3): Number of Input ports: 12.
+halcheck: (../rtl/uart_tx.v,3): Number of Output ports: 2.
+    input  wire [7:0]  tx_data,
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,9|0): Numeric value '7' used for identifier 'tx_data'. Use constants to avoid portability issues.
+    input  wire [1:0]  data_bits,
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,10|0): Numeric value '1' used for identifier 'data_bits'. Use constants to avoid portability issues.
+    wire [2:0] max_bits = (data_bits == 2'b00) ? 3'd4 :
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,46|0): Numeric value '2' used for identifier 'max_bits'. Use constants to avoid portability issues.
+    wire [7:0] masked_data = (data_bits == 2'b00) ? {3'b0, tx_data[4:0]} :
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,50|0): Numeric value '7' used for identifier 'masked_data'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,28|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] tick_cnt;
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,29|0): Numeric value '3' used for identifier 'tick_cnt'. Use constants to avoid portability issues.
+    reg [2:0] bit_idx;
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,30|0): Numeric value '2' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shift_reg;
+|
+halcheck: *W,STYVAL (../rtl/uart_tx.v,31|0): Numeric value '7' used for identifier 'shift_reg'. Use constants to avoid portability issues.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/uart_tx.v,36|0): Each block should be labeled with a meaningful name.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/uart_tx.v,37|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/uart_tx.v,54|0): Each block should be labeled with a meaningful name.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,105|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,105): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_tx.v,105): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,105|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,105|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,105): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,124|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,124): LHS operand 'bit_idx' is 3 bit(s), RHS operand 'bit_idx + 1'b1' is 4 bit(s).
+halcheck: (../rtl/uart_tx.v,124): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,124|0): Constant '1'b1' will be left-padded by 2 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,124|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,124): LHS operand 'bit_idx' is 3 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,128|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,128): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_tx.v,128): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,128|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,128|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,128): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,141|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,141): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_tx.v,141): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,141|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,141|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,141): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,159|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,159): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_tx.v,159): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,159|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,159|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,159): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_tx.v,173|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,173): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_tx.v,173): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_tx.v,173|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_tx.v,173|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx.
+halcheck: (../rtl/uart_tx.v,173): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/uart_tx.v,55|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (../rtl/uart_rx.v,1|0): The compiler directive '`timescale' is used in the RTL.
+    wire [7:0] masked_rx = (data_bits == 2'b00) ? {3'b0, shreg[4:0]} :
+|
+halcheck: *W,BITUNS (../rtl/uart_rx.v,59|0): Not all bits of constant '3'b0' are explicitly specified.
+halcheck: (../rtl/uart_rx.v,59): Constant extended by 2 bits to -> 3'b(00)0.
+                           (data_bits == 2'b01) ? {2'b0, shreg[5:0]} :
+|
+halcheck: *W,BITUNS (../rtl/uart_rx.v,60|0): Not all bits of constant '2'b0' are explicitly specified.
+halcheck: (../rtl/uart_rx.v,60): Constant extended by 1 bit to -> 2'b(0)0.
+                           (data_bits == 2'b10) ? {1'b0, shreg[6:0]} : shreg[7:0];
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,61|0): The HDL source line is 82 characters, which exceeds the recommended length of 80 characters.
+                            if (rx_sync != ((parity_type == 1'b1) ? par_calc : ~par_calc)) begin
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,176|0): The HDL source line is 96 characters, which exceeds the recommended length of 80 characters.
+                                // 1 stop bit: return to IDLE immediately at mid-stop
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,199|0): The HDL source line is 85 characters, which exceeds the recommended length of 80 characters.
+                                    frame_err  <= frame_err_detected | (rx_sync == 1'b0);
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,209|0): The HDL source line is 89 characters, which exceeds the recommended length of 80 characters.
+                            // Sample stop bit 2: return to IDLE immediately at mid-stop
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,227|0): The HDL source line is 88 characters, which exceeds the recommended length of 80 characters.
+                                frame_err  <= frame_err_detected | (rx_sync == 1'b0);
+|
+halcheck: *W,MAXLEN (../rtl/uart_rx.v,237|0): The HDL source line is 85 characters, which exceeds the recommended length of 80 characters.
+module uart_rx (
+|
+halcheck: *N,PRTCNT (../rtl/uart_rx.v,3|0): Module/Entity 'uart_rx' contains '18' ports.
+halcheck: (../rtl/uart_rx.v,3): Number of Input ports: 11.
+halcheck: (../rtl/uart_rx.v,3): Number of Output ports: 7.
+    input  wire [1:0]  data_bits,
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,9|0): Numeric value '1' used for identifier 'data_bits'. Use constants to avoid portability issues.
+    output reg  [7:0]  rx_data,
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,15|0): Numeric value '7' used for identifier 'rx_data'. Use constants to avoid portability issues.
+    wire [2:0] max_bits = (data_bits == 2'b00) ? 3'd4 :
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,55|0): Numeric value '2' used for identifier 'max_bits'. Use constants to avoid portability issues.
+    wire [7:0] masked_rx = (data_bits == 2'b00) ? {3'b0, shreg[4:0]} :
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,59|0): Numeric value '7' used for identifier 'masked_rx'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,31|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] tick_cnt;
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,32|0): Numeric value '3' used for identifier 'tick_cnt'. Use constants to avoid portability issues.
+    reg [2:0] bit_idx;
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,33|0): Numeric value '2' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shreg;
+|
+halcheck: *W,STYVAL (../rtl/uart_rx.v,34|0): Numeric value '7' used for identifier 'shreg'. Use constants to avoid portability issues.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/uart_rx.v,43|0): Each block should be labeled with a meaningful name.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/uart_rx.v,44|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    always @(posedge pclk or negedge presetn) begin
+|
+halcheck: *W,NOBLKN (../rtl/uart_rx.v,65|0): Each block should be labeled with a meaningful name.
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,132|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,132): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,132): Increase the size of LHS by 1 bit(s).
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,132|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,132|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,132): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,141|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,141): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,141): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,141|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,141|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,141): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt       <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,153|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,153): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,153): Increase the size of LHS by 1 bit(s).
+                            tick_cnt       <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,153|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt       <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,153|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,153): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,163|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,163): LHS operand 'bit_idx' is 3 bit(s), RHS operand 'bit_idx + 1'b1' is 4 bit(s).
+halcheck: (../rtl/uart_rx.v,163): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,163|0): Constant '1'b1' will be left-padded by 2 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,163|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,163): LHS operand 'bit_idx' is 3 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,166|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,166): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,166): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,166|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,166|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,166): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,179|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,179): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,179): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,179|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,179|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,179): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,184|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,184): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,184): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,184|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,184|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,184): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,212|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,212): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,212): Increase the size of LHS by 1 bit(s).
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,212|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,212|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,212): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,218|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,218): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,218): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,218|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,218|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,218): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,POIASG (../rtl/uart_rx.v,240|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,240): LHS operand 'tick_cnt' is 4 bit(s), RHS operand 'tick_cnt + 1'b1' is 5 bit(s).
+halcheck: (../rtl/uart_rx.v,240): Increase the size of LHS by 1 bit(s).
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (../rtl/uart_rx.v,240|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (../rtl/uart_rx.v,240|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx.
+halcheck: (../rtl/uart_rx.v,240): LHS operand 'tick_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            if (!stop_bits) begin
+|
+halcheck: *N,ALOWID (../rtl/uart_rx.v,198|0): Signal/variable name 'stop_bits' does not follow the active-low naming convention : should end with '_n'.
+        if (!presetn) begin
+|
+halcheck: *N,ALOWID (../rtl/uart_rx.v,66|0): Signal/variable name 'presetn' does not follow the active-low naming convention : should end with '_n'.
+    input  wire [3:0]  pstrb,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,10|0): The input/inout port 'pstrb[2]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [3:0]  pstrb,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,10|0): The input/inout port 'pstrb[3]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[17]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[20]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[23]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[26]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[29]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[18]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[21]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[24]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[27]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[30]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[16]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[19]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[22]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[25]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[28]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+    input  wire [31:0] pwdata,
+|
+halcheck: *W,USEPRT (../rtl/apb_uart.v,11|0): The input/inout port 'pwdata[31]' defined in the module 'apb_uart' is unused (neither read nor assigned).
+            if ((paddr[1:0] != 2'b00) ||
+|
+halcheck: *W,MPCMPE (../rtl/apb_uart.v,66|0): Expression uses '13' operands without parentheses, which exceeds the recommended limit of '5' operands.
+halcheck: Total errors   = 0.
+halcheck: Total warnings = 202.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+                    psel    <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/spi2apb.v,117|0): In module 'spi2apb', register 'psel' has multiple non-blocking assignments.
+                        psel      <= 1'b1;
+|
+halsynth: (../rtl/spi2apb.v,121|0): Source HDL information for the error/warning mentioned above.
+                        psel      <= 1'b1;
+|
+halsynth: (../rtl/spi2apb.v,129|0): Source HDL information for the error/warning mentioned above.
+                    penable <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/spi2apb.v,118|0): In module 'spi2apb', register 'penable' has multiple non-blocking assignments.
+                        penable   <= 1'b0;
+|
+halsynth: (../rtl/spi2apb.v,122|0): Source HDL information for the error/warning mentioned above.
+                        penable   <= 1'b0;
+|
+halsynth: (../rtl/spi2apb.v,130|0): Source HDL information for the error/warning mentioned above.
+                apb_err <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/spi2apb.v,112|0): In module 'spi2apb', register 'apb_err' has multiple non-blocking assignments.
+                            apb_err <= pslverr;
+|
+halsynth: (../rtl/spi2apb.v,150|0): Source HDL information for the error/warning mentioned above.
+                rdata_shift <= prdata;
+|
+halsynth: *W,MULNBA (../rtl/spi2apb.v,185|0): In module 'spi2apb', register 'rdata_shift' has multiple non-blocking assignments to same parts.
+                        rdata_shift <= {rdata_shift[30:0], 1'b0};
+|
+halsynth: (../rtl/spi2apb.v,209|0): Source HDL information for the error/warning mentioned above.
+            case (apb_state)
+|
+halsynth: *N,FSMIDN (../rtl/spi2apb.v,115|0): In module/design-unit 'spi2apb', FSM for state register 'apb_state' has been recognized.
+    always @(posedge pclk or negedge presetn) begin
+|
+halsynth: *W,BADFSM (../rtl/spi2apb.v,100|0): In module/design-unit 'spi2apb', FSM for state register 'apb_state' does not adhere to modeling style guidelines.
+                APB_SETUP: begin
+|
+halsynth: *W,TRNMBT (../rtl/spi2apb.v,138|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                    apb_state <= APB_ACCESS;
+|
+halsynth: (../rtl/spi2apb.v,141|0): Source HDL information for the error/warning mentioned above.
+module spi2apb (
+|
+halsynth: *W,EXTFSM (../rtl/spi2apb.v,28|0): Extraneous logic present in module/design-unit 'spi2apb' that encodes an FSM.
+                    tx_done <= 1'b1;
+|
+halsynth: *W,MULNBA (../rtl/uart_tx.v,75|0): In module 'uart_tx', register 'tx_done' has multiple non-blocking assignments.
+                        tx_done   <= 1'b0;
+|
+halsynth: (../rtl/uart_tx.v,77|0): Source HDL information for the error/warning mentioned above.
+                    tx      <= 1'b1;
+|
+halsynth: *W,MULNBA (../rtl/uart_tx.v,87|0): In module 'uart_tx', register 'tx' has multiple non-blocking assignments.
+                        tx       <= 1'b0;
+|
+halsynth: (../rtl/uart_tx.v,90|0): Source HDL information for the error/warning mentioned above.
+                    tx_done <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_tx.v,147|0): In module 'uart_tx', register 'tx_done' has multiple non-blocking assignments.
+                                tx_done <= 1'b1;
+|
+halsynth: (../rtl/uart_tx.v,156|0): Source HDL information for the error/warning mentioned above.
+                    tx_done <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_tx.v,165|0): In module 'uart_tx', register 'tx_done' has multiple non-blocking assignments.
+                            tx_done  <= 1'b1;
+|
+halsynth: (../rtl/uart_tx.v,171|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (../rtl/uart_tx.v,72|0): In module/design-unit 'uart_tx', FSM for state register 'state' has been recognized.
+    always @(posedge pclk or negedge presetn) begin
+|
+halsynth: *W,BADFSM (../rtl/uart_tx.v,54|0): In module/design-unit 'uart_tx', FSM for state register 'state' does not adhere to modeling style guidelines.
+                WAIT_CTS: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_tx.v,86|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                        state    <= START;
+|
+halsynth: (../rtl/uart_tx.v,92|0): Source HDL information for the error/warning mentioned above.
+                DATA: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_tx.v,110|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4, 5.
+                                    state <= PARITY;
+|
+halsynth: (../rtl/uart_tx.v,118|0): Source HDL information for the error/warning mentioned above.
+                                    state <= STOP1;
+|
+halsynth: (../rtl/uart_tx.v,121|0): Source HDL information for the error/warning mentioned above.
+                STOP1: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_tx.v,146|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 6, 0.
+                                state <= STOP2;
+|
+halsynth: (../rtl/uart_tx.v,153|0): Source HDL information for the error/warning mentioned above.
+                                state   <= IDLE;
+|
+halsynth: (../rtl/uart_tx.v,155|0): Source HDL information for the error/warning mentioned above.
+                STOP2: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_tx.v,164|0): For the specified state '6', the state value changes by more than one bits on transition to state(s): 0.
+                            state    <= IDLE;
+|
+halsynth: (../rtl/uart_tx.v,170|0): Source HDL information for the error/warning mentioned above.
+module uart_tx (
+|
+halsynth: *W,EXTFSM (../rtl/uart_tx.v,3|0): Extraneous logic present in module/design-unit 'uart_tx' that encodes an FSM.
+                    rx_busy <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,107|0): In module 'uart_rx', register 'rx_busy' has multiple non-blocking assignments.
+                        rx_busy            <= 1'b0;
+|
+halsynth: (../rtl/uart_rx.v,114|0): Source HDL information for the error/warning mentioned above.
+                        rx_idle_seen <= 1'b1;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,109|0): In module 'uart_rx', register 'rx_idle_seen' has multiple non-blocking assignments.
+                        rx_idle_seen       <= 1'b0;
+|
+halsynth: (../rtl/uart_rx.v,115|0): Source HDL information for the error/warning mentioned above.
+                    rx_busy <= 1'b1;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,190|0): In module 'uart_rx', register 'rx_busy' has multiple non-blocking assignments.
+                                rx_busy      <= 1'b0;
+|
+halsynth: (../rtl/uart_rx.v,201|0): Source HDL information for the error/warning mentioned above.
+                    rx_busy <= 1'b1;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,224|0): In module 'uart_rx', register 'rx_busy' has multiple non-blocking assignments.
+                            rx_busy      <= 1'b0;
+|
+halsynth: (../rtl/uart_rx.v,229|0): Source HDL information for the error/warning mentioned above.
+                overrun    <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,102|0): In module 'uart_rx', register 'overrun' has multiple non-blocking assignments.
+                                    overrun <= 1'b1;
+|
+halsynth: (../rtl/uart_rx.v,204|0): Source HDL information for the error/warning mentioned above.
+                                overrun <= 1'b1;
+|
+halsynth: (../rtl/uart_rx.v,232|0): Source HDL information for the error/warning mentioned above.
+                rx_done    <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,99|0): In module 'uart_rx', register 'rx_done' has multiple non-blocking assignments.
+                                    rx_done    <= 1'b1;
+|
+halsynth: (../rtl/uart_rx.v,207|0): Source HDL information for the error/warning mentioned above.
+                                rx_done    <= 1'b1;
+|
+halsynth: (../rtl/uart_rx.v,235|0): Source HDL information for the error/warning mentioned above.
+                parity_err <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,100|0): In module 'uart_rx', register 'parity_err' has multiple non-blocking assignments.
+                                    parity_err <= par_err_detected;
+|
+halsynth: (../rtl/uart_rx.v,208|0): Source HDL information for the error/warning mentioned above.
+                                parity_err <= par_err_detected;
+|
+halsynth: (../rtl/uart_rx.v,236|0): Source HDL information for the error/warning mentioned above.
+                frame_err  <= 1'b0;
+|
+halsynth: *W,MULNBA (../rtl/uart_rx.v,101|0): In module 'uart_rx', register 'frame_err' has multiple non-blocking assignments.
+                                    frame_err  <= frame_err_detected | (rx_sync == 1'b0);
+|
+halsynth: (../rtl/uart_rx.v,209|0): Source HDL information for the error/warning mentioned above.
+                                frame_err  <= frame_err_detected | (rx_sync == 1'b0);
+|
+halsynth: (../rtl/uart_rx.v,237|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (../rtl/uart_rx.v,105|0): In module/design-unit 'uart_rx', FSM for state register 'state' has been recognized.
+    always @(posedge pclk or negedge presetn) begin
+|
+halsynth: *W,BADFSM (../rtl/uart_rx.v,65|0): In module/design-unit 'uart_rx', FSM for state register 'state' does not adhere to modeling style guidelines.
+                START: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_rx.v,121|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                            state    <= DATA;
+|
+halsynth: (../rtl/uart_rx.v,139|0): Source HDL information for the error/warning mentioned above.
+                DATA: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_rx.v,146|0): For the specified state '2', the state value changes by more than one bits on transition to state(s): 4.
+                                    state <= STOP1;
+|
+halsynth: (../rtl/uart_rx.v,160|0): Source HDL information for the error/warning mentioned above.
+                PARITY: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_rx.v,171|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4.
+                            state    <= STOP1;
+|
+halsynth: (../rtl/uart_rx.v,182|0): Source HDL information for the error/warning mentioned above.
+                STOP2: begin
+|
+halsynth: *W,TRNMBT (../rtl/uart_rx.v,223|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 0.
+                            state        <= IDLE;
+|
+halsynth: (../rtl/uart_rx.v,228|0): Source HDL information for the error/warning mentioned above.
+module uart_rx (
+|
+halsynth: *W,EXTFSM (../rtl/uart_rx.v,3|0): Extraneous logic present in module/design-unit 'uart_rx' that encodes an FSM.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 31.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+visadev(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+                            tx       <= 1'b1;
+|
+halstruct: *W,POOBID (../rtl/uart_tx.v,169|0): Variable index/range selection of 'top_spi2apb_uart.u_apb_uart.u_tx.shift_reg' is potentially outside of the defined range.
+    assign uo_out = {
+|
+halstruct: *E,CBPAHI (../rtl/top_spi2apb_uart.v,124|0): Combinatorial path crossing multiple units drives 'uo_out[1]'.
+halstruct: (../rtl/top_spi2apb_uart.v,124): in instance 'top_spi2apb_uart', 'rts_n' drives 'uo_out[1]'.
+halstruct: (../rtl/top_spi2apb_uart.v,101): in instance 'top_spi2apb_uart', output 'rts_n' of instance 'u_apb_uart' drives 'rts_n'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', output 'rts_n' of instance 'u_rx' drives 'rts_n'.
+halstruct: (../rtl/uart_rx.v,63): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'rts_n'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+    assign uo_out = {
+|
+halstruct: *W,TPOUNR (../rtl/top_spi2apb_uart.v,124|0): Output 'uo_out[2]' of top-level module is not a register.
+    assign uo_out = {
+|
+halstruct: *W,TIELOG (../rtl/top_spi2apb_uart.v,124|0): The output/inout 'uo_out[7]' is assigned a constant logic value.
+    assign uio_out = 8'h00;
+|
+halstruct: *W,TIELOG (../rtl/top_spi2apb_uart.v,40|0): The output/inout 'uio_out' is assigned a constant logic value.
+    assign uio_oe  = 8'h00;
+|
+halstruct: *W,TIELOG (../rtl/top_spi2apb_uart.v,41|0): The output/inout 'uio_oe' is assigned a constant logic value.
+    wire unused_ok = &{1'b0, ena, uio_in, ui_in[7:5]};
+|
+halstruct: *N,INFNOT (../rtl/top_spi2apb_uart.v,44|0): Ignoring wire 'unused_ok' with no fanout to module/design-unit outputs or child instances.
+            rst_sync <= {rst_sync[0], 1'b1};
+|
+halstruct: *N,FFASRT (../rtl/top_spi2apb_uart.v,70|0): Flip-flop 'rst_sync[0]' has an asynchronous reset 'rst_n'.
+            rst_sync <= {rst_sync[0], 1'b1};
+|
+halstruct: *W,FFCSTD (../rtl/top_spi2apb_uart.v,70|0): Inferred flip-flop 'rst_sync[0]' has a constant data input.
+    input  wire       clk,      // System clock (pclk, 25 MHz)
+|
+halstruct: *N,CLKINF (../rtl/top_spi2apb_uart.v,36|0): Signal 'top_spi2apb_uart.clk' was inferred as clock.
+halstruct: (../rtl/top_spi2apb_uart.v,36): Clock source is signal 'top_spi2apb_uart.clk'.
+halstruct: (../rtl/top_spi2apb_uart.v,70): Drives the flip-flop 'top_spi2apb_uart.rst_sync[0]'.
+            rst_sync <= {rst_sync[0], 1'b1};
+|
+halstruct: *N,FFASRT (../rtl/top_spi2apb_uart.v,70|0): Flip-flop 'rst_sync[1]' has an asynchronous reset 'rst_n'.
+module spi2apb (
+|
+halstruct: *W,SYNASN (../rtl/spi2apb.v,28|0): The module/design-unit 'spi2apb' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/spi2apb.v,97): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.u_spi2apb.apb_rd_done'.
+halstruct: (../rtl/spi2apb.v,63): One instance/occurence of synchronous logic at 'top_spi2apb_uart.u_spi2apb.cs_n_sync[0]'.
+module apb_uart (
+|
+halstruct: *W,SYNASN (../rtl/apb_uart.v,3|0): The module/design-unit 'apb_uart' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/apb_uart.v,128): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.u_apb_uart.rx_read_clr'.
+halstruct: (../rtl/apb_uart.v,138): One instance/occurence of synchronous logic at 'top_spi2apb_uart.u_apb_uart.soft_rst_cnt'.
+    assign spi_miso = cs_active ? miso_reg : 1'b0;
+|
+halstruct: *W,SYNPRT (../rtl/spi2apb.v,225|0): Output port 'spi_miso' is assigned asynchronously.
+    wire [31:0] wdata_full = {wdata_shift[30:0], mosi_bit};
+|
+halstruct: *W,DALIAS (../rtl/spi2apb.v,91|0): Aliased constructs found. Wires 'wdata_full[0]' and 'cmd_full[0]' have same drivers.
+halstruct: (../rtl/spi2apb.v,90): cmd_full[0].
+            cs_n_sync <= {cs_n_sync[0], spi_cs_n};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,63|0): Flip-flop 'cs_n_sync[0]' has an asynchronous set 'presetn'.
+    spi2apb u_spi2apb (
+|
+halstruct: *W,DIFCLK (../rtl/top_spi2apb_uart.v,83|0): Clock 'clk' is being renamed to 'pclk'.
+    spi2apb u_spi2apb (
+|
+halstruct: *W,DIFRST (../rtl/top_spi2apb_uart.v,83|0): Set/Reset 'presetn_sync' is being renamed to 'presetn'.
+            cs_n_sync <= {cs_n_sync[0], spi_cs_n};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,63|0): Flip-flop 'cs_n_sync[1]' has an asynchronous set 'presetn'.
+            sclk_sync <= {sclk_sync[1:0], spi_sclk};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,64|0): Flip-flop 'sclk_sync[0]' has an asynchronous reset 'presetn'.
+            sclk_sync <= {sclk_sync[1:0], spi_sclk};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,64|0): Flip-flop 'sclk_sync[2:1]' has an asynchronous reset 'presetn'.
+            mosi_sync <= {mosi_sync[0], spi_mosi};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,65|0): Flip-flop 'mosi_sync[0]' has an asynchronous reset 'presetn'.
+            mosi_sync <= {mosi_sync[0], spi_mosi};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,65|0): Flip-flop 'mosi_sync[1]' has an asynchronous reset 'presetn'.
+                    apb_state <= APB_IDLE;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,156|0): Flip-flop 'apb_state' has an asynchronous reset 'presetn'.
+                    psel      <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,157|0): Flip-flop 'psel' has an asynchronous reset 'presetn'.
+                    penable   <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,158|0): Flip-flop 'penable' has an asynchronous reset 'presetn'.
+                        pwrite    <= 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,131|0): Flip-flop 'pwrite' has an asynchronous reset 'presetn'.
+                        paddr     <= {6'd0, cmd_reg[3:0], 2'b00};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,132|0): Flip-flop 'paddr[1:0]' has an asynchronous reset 'presetn'.
+                        paddr     <= {6'd0, cmd_reg[3:0], 2'b00};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,132|0): Flip-flop 'paddr[5:2]' has an asynchronous reset 'presetn'.
+                        paddr     <= {6'd0, cmd_reg[3:0], 2'b00};
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,132|0): Flip-flop 'paddr[11:6]' has an asynchronous reset 'presetn'.
+                        pstrb     <= 4'b1111;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,133|0): Flip-flop 'pstrb' has an asynchronous reset 'presetn'.
+                        pwdata    <= wdata_full;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,134|0): Flip-flop 'pwdata' has an asynchronous reset 'presetn'.
+                apb_err <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,112|0): Flip-flop 'apb_err' has an asynchronous reset 'presetn'.
+                apb_err <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/spi2apb.v,112|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_spi2apb.apb_err'.
+halstruct: (../rtl/spi2apb.v,112): in instance 'top_spi2apb_uart.u_spi2apb', combinatorial function of input 'pslverr' drives 'apb_err'.
+halstruct: (../rtl/top_spi2apb_uart.v,83): in instance 'top_spi2apb_uart', 'pslverr' drives input 'pslverr' of instance 'u_spi2apb'.
+halstruct: (../rtl/top_spi2apb_uart.v,101): in instance 'top_spi2apb_uart', output 'pslverr' of instance 'u_apb_uart' drives 'pslverr'.
+halstruct: (../rtl/apb_uart.v,115): in instance 'top_spi2apb_uart.u_apb_uart', 'pslverr_comb' drives 'pslverr'.
+halstruct: (../rtl/apb_uart.v,61): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'pslverr_comb'.
+                    bit_cnt <= bit_cnt + 6'd1;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,200|0): Flip-flop 'bit_cnt' has an asynchronous reset 'presetn'.
+                    cmd_reg <= cmd_full;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,191|0): Flip-flop 'cmd_reg' has an asynchronous reset 'presetn'.
+                    wdata_shift <= wdata_full;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,196|0): Flip-flop 'wdata_shift' has an asynchronous reset 'presetn'.
+                rdata_shift <= prdata;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,185|0): Flip-flop 'rdata_shift[0]' has an asynchronous reset 'presetn'.
+                rdata_shift <= prdata;
+|
+halstruct: *E,CBPAHI (../rtl/spi2apb.v,185|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_spi2apb.rdata_shift[0]'.
+halstruct: (../rtl/spi2apb.v,185): in instance 'top_spi2apb_uart.u_spi2apb', combinatorial function of input 'prdata' drives 'rdata_shift[0]'.
+halstruct: (../rtl/top_spi2apb_uart.v,83): in instance 'top_spi2apb_uart', 'prdata' drives input 'prdata' of instance 'u_spi2apb'.
+halstruct: (../rtl/top_spi2apb_uart.v,101): in instance 'top_spi2apb_uart', output 'prdata' of instance 'u_apb_uart' drives 'prdata'.
+halstruct: (../rtl/apb_uart.v,116): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'prdata'.
+                rdata_shift <= prdata;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,185|0): Flip-flop 'rdata_shift[31:1]' has an asynchronous reset 'presetn'.
+                rdata_shift <= prdata;
+|
+halstruct: *E,CBPAHI (../rtl/spi2apb.v,185|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_spi2apb.rdata_shift[31:1]'.
+halstruct: (../rtl/spi2apb.v,185): in instance 'top_spi2apb_uart.u_spi2apb', combinatorial function of input 'prdata' drives 'rdata_shift[31:1]'.
+halstruct: (../rtl/top_spi2apb_uart.v,83): in instance 'top_spi2apb_uart', 'prdata' drives input 'prdata' of instance 'u_spi2apb'.
+halstruct: (../rtl/top_spi2apb_uart.v,101): in instance 'top_spi2apb_uart', output 'prdata' of instance 'u_apb_uart' drives 'prdata'.
+halstruct: (../rtl/apb_uart.v,116): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'prdata'.
+                        cmd_err <= (cmd_full[6:4] != 3'b000);
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,193|0): Flip-flop 'cmd_err' has an asynchronous reset 'presetn'.
+                    miso_reg <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/spi2apb.v,218|0): Flip-flop 'miso_reg' has an asynchronous reset 'presetn'.
+    assign pready  = 1'b1;
+|
+halstruct: *W,TIELOG (../rtl/apb_uart.v,114|0): The output/inout 'pready' is assigned a constant logic value.
+    assign pslverr = pslverr_comb;
+|
+halstruct: *W,SYNPRT (../rtl/apb_uart.v,115|0): Output port 'pslverr' is assigned asynchronously.
+    assign prdata  = pslverr_comb ? 32'd0 : prdata_comb;
+|
+halstruct: *W,SYNPRT (../rtl/apb_uart.v,116|0): Output port 'prdata' is assigned asynchronously.
+    uart_rx u_rx (
+|
+halstruct: *W,SYNPRT (../rtl/apb_uart.v,247|0): Output port 'rts_n' is assigned asynchronously.
+    reg [11:0] baud_div_int;
+|
+halstruct: *W,DFDRVS (../rtl/apb_uart.v,33|0): Drivers of sub-parts of vector 'baud_div_int' are not of same type.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[0] : Flipflop with asynchronous SET .
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[1] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[2] : Flipflop with asynchronous SET .
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[3] : Flipflop with asynchronous SET .
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[4] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[5] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[6] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[7] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_int[11:8] : Flipflop with asynchronous RESET.
+    reg [3:0]  baud_div_frac;
+|
+halstruct: *W,DFDRVS (../rtl/apb_uart.v,34|0): Drivers of sub-parts of vector 'baud_div_frac' are not of same type.
+halstruct: (../rtl/apb_uart.v,145): baud_div_frac[0] : Flipflop with asynchronous SET .
+halstruct: (../rtl/apb_uart.v,145): baud_div_frac[1] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_frac[2] : Flipflop with asynchronous RESET.
+halstruct: (../rtl/apb_uart.v,145): baud_div_frac[3] : Flipflop with asynchronous SET .
+                soft_rst_cnt <= soft_rst_cnt - 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,138|0): Flip-flop 'soft_rst_cnt' has an asynchronous reset 'presetn'.
+    apb_uart u_apb_uart (
+|
+halstruct: *W,DIFCLK (../rtl/top_spi2apb_uart.v,101|0): Clock 'clk' is being renamed to 'pclk'.
+    apb_uart u_apb_uart (
+|
+halstruct: *W,DIFRST (../rtl/top_spi2apb_uart.v,101|0): Set/Reset 'presetn_sync' is being renamed to 'presetn'.
+                    if (pstrb[0]) tx_data <= pwdata[7:0];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,174|0): Flip-flop 'tx_data' has an asynchronous reset 'presetn'.
+                        cfg_data_bits   <= pwdata[1:0];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,178|0): Flip-flop 'cfg_data_bits' has an asynchronous reset 'presetn'.
+                        cfg_stop_bits   <= pwdata[2];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,179|0): Flip-flop 'cfg_stop_bits' has an asynchronous reset 'presetn'.
+                        cfg_parity_en   <= pwdata[3];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,180|0): Flip-flop 'cfg_parity_en' has an asynchronous reset 'presetn'.
+                        cfg_parity_type <= pwdata[4];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,181|0): Flip-flop 'cfg_parity_type' has an asynchronous reset 'presetn'.
+                        cfg_tx_dis      <= pwdata[5];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,182|0): Flip-flop 'cfg_tx_dis' has an asynchronous reset 'presetn'.
+                        cfg_rx_dis      <= pwdata[6];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,183|0): Flip-flop 'cfg_rx_dis' has an asynchronous reset 'presetn'.
+                    if (pstrb[0]) baud_div_int[7:0]  <= pwdata[7:0];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,187|0): Flip-flop 'baud_div_int[7:0]' has an asynchronous set .
+                    if (pstrb[0]) baud_div_int[7:0]  <= pwdata[7:0];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,187|0): Flip-flop 'baud_div_int[7:0]' has an asynchronous reset .
+                        baud_div_int[11:8] <= pwdata[11:8];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,189|0): Flip-flop 'baud_div_int[11:8]' has an asynchronous reset 'presetn'.
+                        baud_div_frac      <= pwdata[15:12];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,190|0): Flip-flop 'baud_div_frac' has an asynchronous set .
+                        baud_div_frac      <= pwdata[15:12];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,190|0): Flip-flop 'baud_div_frac' has an asynchronous reset .
+                        ier_tx_done <= pwdata[0];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,195|0): Flip-flop 'ier_tx_done' has an asynchronous reset 'presetn'.
+                        ier_rx_done <= pwdata[1];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,196|0): Flip-flop 'ier_rx_done' has an asynchronous reset 'presetn'.
+                        ier_err     <= pwdata[2];
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,197|0): Flip-flop 'ier_err' has an asynchronous reset 'presetn'.
+            irq <= irq_comb;
+|
+halstruct: *N,FFASRT (../rtl/apb_uart.v,216|0): Flip-flop 'irq' has an asynchronous reset 'presetn'.
+module baud_rate_gen (
+|
+halstruct: *W,SYNASN (../rtl/baud_rate_gen.v,3|0): The module/design-unit 'baud_rate_gen' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/baud_rate_gen.v,16): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.u_apb_uart.u_baud.limit'.
+halstruct: (../rtl/baud_rate_gen.v,33): One instance/occurence of synchronous logic at 'top_spi2apb_uart.u_apb_uart.u_baud.cnt'.
+module uart_tx (
+|
+halstruct: *W,SYNASN (../rtl/uart_tx.v,3|0): The module/design-unit 'uart_tx' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/uart_tx.v,52): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.u_apb_uart.u_tx.masked_data[7]'.
+halstruct: (../rtl/uart_tx.v,41): One instance/occurence of synchronous logic at 'top_spi2apb_uart.u_apb_uart.u_tx.cts_meta'.
+module uart_rx (
+|
+halstruct: *W,SYNASN (../rtl/uart_rx.v,3|0): The module/design-unit 'uart_rx' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/uart_rx.v,63): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.u_apb_uart.u_rx.rts_n'.
+halstruct: (../rtl/uart_rx.v,49): One instance/occurence of synchronous logic at 'top_spi2apb_uart.u_apb_uart.u_rx.rx_meta'.
+                cnt  <= cnt + 13'd1;
+|
+halstruct: *N,FFASRT (../rtl/baud_rate_gen.v,33|0): Flip-flop 'cnt' has an asynchronous reset 'presetn'.
+                cnt  <= cnt + 13'd1;
+|
+halstruct: *E,CBPAHI (../rtl/baud_rate_gen.v,33|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_baud.cnt'.
+halstruct: (../rtl/baud_rate_gen.v,33): in instance 'top_spi2apb_uart.u_apb_uart.u_baud', combinatorial function of input 'soft_rst' drives 'cnt'.
+halstruct: (../rtl/apb_uart.v,221): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_baud'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                acc  <= {1'b0, acc[3:0]} + {1'b0, div_frac};
+|
+halstruct: *N,FFASRT (../rtl/baud_rate_gen.v,31|0): Flip-flop 'acc' has an asynchronous reset 'presetn'.
+                acc  <= {1'b0, acc[3:0]} + {1'b0, div_frac};
+|
+halstruct: *E,CBPAHI (../rtl/baud_rate_gen.v,31|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_baud.acc'.
+halstruct: (../rtl/baud_rate_gen.v,31): in instance 'top_spi2apb_uart.u_apb_uart.u_baud', combinatorial function of input 'soft_rst' drives 'acc'.
+halstruct: (../rtl/apb_uart.v,221): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_baud'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                tick <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/baud_rate_gen.v,34|0): Flip-flop 'tick' has an asynchronous reset 'presetn'.
+                tick <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/baud_rate_gen.v,34|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_baud.tick'.
+halstruct: (../rtl/baud_rate_gen.v,34): in instance 'top_spi2apb_uart.u_apb_uart.u_baud', combinatorial function of input 'soft_rst' drives 'tick'.
+halstruct: (../rtl/apb_uart.v,221): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_baud'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+            cts_meta <= cts_n;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,41|0): Flip-flop 'cts_meta' has an asynchronous set 'presetn'.
+            cts_sync <= cts_meta;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,42|0): Flip-flop 'cts_sync' has an asynchronous set 'presetn'.
+                default: state <= IDLE;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,178|0): Flip-flop 'state' has an asynchronous reset 'presetn'.
+                default: state <= IDLE;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,178|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.state'.
+halstruct: (../rtl/uart_tx.v,178): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'state'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            tx       <= 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,169|0): Flip-flop 'tx' has an asynchronous set 'presetn'.
+                            tx       <= 1'b1;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,169|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.tx'.
+halstruct: (../rtl/uart_tx.v,169): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'tx'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                    tx_done <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,165|0): Flip-flop 'tx_done' has an asynchronous set 'presetn'.
+                    tx_done <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,165|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.tx_done'.
+halstruct: (../rtl/uart_tx.v,165): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'tx_done'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,173|0): Flip-flop 'tick_cnt' has an asynchronous reset 'presetn'.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,173|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.tick_cnt'.
+halstruct: (../rtl/uart_tx.v,173): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'tick_cnt'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                        bit_idx   <= 3'd0;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,81|0): Flip-flop 'bit_idx' has an asynchronous reset 'presetn'.
+                        bit_idx   <= 3'd0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,81|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.bit_idx'.
+halstruct: (../rtl/uart_tx.v,81): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'bit_idx'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                        shift_reg <= masked_data;
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,78|0): Flip-flop 'shift_reg' has an asynchronous reset 'presetn'.
+                        shift_reg <= masked_data;
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,78|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.shift_reg'.
+halstruct: (../rtl/uart_tx.v,78): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'shift_reg'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                        par_bit   <= (parity_type == 1'b1) ? (^masked_data) : ~(^masked_data);
+|
+halstruct: *N,FFASRT (../rtl/uart_tx.v,79|0): Flip-flop 'par_bit' has an asynchronous reset 'presetn'.
+                        par_bit   <= (parity_type == 1'b1) ? (^masked_data) : ~(^masked_data);
+|
+halstruct: *E,CBPAHI (../rtl/uart_tx.v,79|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_tx.par_bit'.
+halstruct: (../rtl/uart_tx.v,79): in instance 'top_spi2apb_uart.u_apb_uart.u_tx', combinatorial function of input 'soft_rst' drives 'par_bit'.
+halstruct: (../rtl/apb_uart.v,230): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_tx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+    assign rts_n = !presetn || rst_hold || soft_rst || rx_dis || rx_done;
+|
+halstruct: *W,SYNPRT (../rtl/uart_rx.v,63|0): Output port 'rts_n' is assigned asynchronously.
+            rx_meta  <= rx;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,49|0): Flip-flop 'rx_meta' has an asynchronous set 'presetn'.
+            rx_sync  <= rx_meta;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,50|0): Flip-flop 'rx_sync' has an asynchronous set 'presetn'.
+            rst_hold <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,51|0): Flip-flop 'rst_hold' has an asynchronous set 'presetn'.
+            rst_hold <= 1'b0;
+|
+halstruct: *W,FFCSTD (../rtl/uart_rx.v,51|0): Inferred flip-flop 'rst_hold' has a constant data input.
+                default: state <= IDLE;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,245|0): Flip-flop 'state' has an asynchronous reset 'presetn'.
+                default: state <= IDLE;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,245|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.state'.
+halstruct: (../rtl/uart_rx.v,245): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'state'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,240|0): Flip-flop 'tick_cnt' has an asynchronous reset 'presetn'.
+                            tick_cnt <= tick_cnt + 1'b1;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,240|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.tick_cnt'.
+halstruct: (../rtl/uart_rx.v,240): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'tick_cnt'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+            bit_idx            <= 3'd0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,84|0): Flip-flop 'bit_idx' has an asynchronous reset 'presetn'.
+            bit_idx            <= 3'd0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,84|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.bit_idx'.
+halstruct: (../rtl/uart_rx.v,84): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'bit_idx'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[0]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[0]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[0]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[1]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[1]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[1]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[2]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[2]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[2]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[3]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[3]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[3]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[4]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[4]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[4]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[5]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[5]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[5]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[6]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[6]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[6]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,151|0): Flip-flop 'shreg[7]' has an asynchronous reset 'presetn'.
+                            shreg[bit_idx] <= rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,151|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[7]'.
+halstruct: (../rtl/uart_rx.v,151): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'shreg[7]'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                            par_calc       <= par_calc ^ rx_sync;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,152|0): Flip-flop 'par_calc' has an asynchronous reset 'presetn'.
+                            par_calc       <= par_calc ^ rx_sync;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,152|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.par_calc'.
+halstruct: (../rtl/uart_rx.v,152): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'par_calc'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                        par_err_detected   <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,116|0): Flip-flop 'par_err_detected' has an asynchronous reset 'presetn'.
+                        par_err_detected   <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,116|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.par_err_detected'.
+halstruct: (../rtl/uart_rx.v,116): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'par_err_detected'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                        frame_err_detected <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,117|0): Flip-flop 'frame_err_detected' has an asynchronous reset 'presetn'.
+                        frame_err_detected <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,117|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.frame_err_detected'.
+halstruct: (../rtl/uart_rx.v,117): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'frame_err_detected'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                                rx_idle_seen <= 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,129|0): Flip-flop 'rx_idle_seen' has an asynchronous set 'presetn'.
+                                rx_idle_seen <= 1'b1;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,129|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.rx_idle_seen'.
+halstruct: (../rtl/uart_rx.v,129): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'rx_idle_seen'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                    rx_busy <= 1'b1;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,224|0): Flip-flop 'rx_busy' has an asynchronous reset 'presetn'.
+                    rx_busy <= 1'b1;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,224|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.rx_busy'.
+halstruct: (../rtl/uart_rx.v,224): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'rx_busy'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                rx_done    <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,99|0): Flip-flop 'rx_done' has an asynchronous reset 'presetn'.
+                rx_done    <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,99|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.rx_done'.
+halstruct: (../rtl/uart_rx.v,99): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'rx_done'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+            rx_data            <= 8'd0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,92|0): Flip-flop 'rx_data' has an asynchronous reset 'presetn'.
+            rx_data            <= 8'd0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,92|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.rx_data'.
+halstruct: (../rtl/uart_rx.v,92): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'rx_data'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                parity_err <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,100|0): Flip-flop 'parity_err' has an asynchronous reset 'presetn'.
+                parity_err <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,100|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.parity_err'.
+halstruct: (../rtl/uart_rx.v,100): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'parity_err'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                frame_err  <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,101|0): Flip-flop 'frame_err' has an asynchronous reset 'presetn'.
+                frame_err  <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,101|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.frame_err'.
+halstruct: (../rtl/uart_rx.v,101): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'frame_err'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+                overrun    <= 1'b0;
+|
+halstruct: *N,FFASRT (../rtl/uart_rx.v,102|0): Flip-flop 'overrun' has an asynchronous reset 'presetn'.
+                overrun    <= 1'b0;
+|
+halstruct: *E,CBPAHI (../rtl/uart_rx.v,102|0): Combinatorial path crossing multiple units drives 'top_spi2apb_uart.u_apb_uart.u_rx.overrun'.
+halstruct: (../rtl/uart_rx.v,102): in instance 'top_spi2apb_uart.u_apb_uart.u_rx', combinatorial function of input 'soft_rst' drives 'overrun'.
+halstruct: (../rtl/apb_uart.v,247): in instance 'top_spi2apb_uart.u_apb_uart', 'soft_rst_active' drives input 'soft_rst' of instance 'u_rx'.
+halstruct: (../rtl/apb_uart.v,48): in instance 'top_spi2apb_uart.u_apb_uart', combinatorial function drives 'soft_rst_active'.
+module top_spi2apb_uart (
+|
+halstruct: *W,SYNASN (../rtl/top_spi2apb_uart.v,29|0): The module/design-unit 'top_spi2apb_uart' contains synchronous as well as asynchronous logic.
+halstruct: (../rtl/top_spi2apb_uart.v,51): One instance/occurence of asynchronous logic at 'top_spi2apb_uart.spi_mosi'.
+halstruct: (../rtl/top_spi2apb_uart.v,70): One instance/occurence of synchronous logic at 'top_spi2apb_uart.rst_sync[0]'.
+module top_spi2apb_uart (
+|
+halstruct: *W,ATLGLC (../rtl/top_spi2apb_uart.v,29|0): Glue logic inferred in top-level module/design-unit 'top_spi2apb_uart'.
+halstruct: (../rtl/top_spi2apb_uart.v,40): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,41): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,44): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,47): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,48): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,49): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,50): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,51): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,72): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,124): HDL-statement inferred as glue logic.
+halstruct: (../rtl/top_spi2apb_uart.v,70): HDL-statement inferred as glue logic.
+            rst_sync <= {rst_sync[0], 1'b1};
+|
+halstruct: *W,FRSTDF (../rtl/top_spi2apb_uart.v,70|0): Set/Reset 'top_spi2apb_uart.u_apb_uart.presetn' is driven by flip-flop 'top_spi2apb_uart.rst_sync[1]'.
+halstruct: (../rtl/apb_uart.v,216): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.irq'.
+halstruct: (../rtl/apb_uart.v,197): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.ier_err'.
+halstruct: (../rtl/apb_uart.v,196): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.ier_rx_done'.
+halstruct: (../rtl/apb_uart.v,195): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.ier_tx_done'.
+halstruct: (../rtl/apb_uart.v,190): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.baud_div_frac'.
+halstruct: (../rtl/apb_uart.v,189): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.baud_div_int[11:8]'.
+halstruct: (../rtl/apb_uart.v,187): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.baud_div_int[7:0]'.
+halstruct: (../rtl/apb_uart.v,183): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_rx_dis'.
+halstruct: (../rtl/apb_uart.v,182): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_tx_dis'.
+halstruct: (../rtl/apb_uart.v,181): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_parity_type'.
+halstruct: (../rtl/apb_uart.v,180): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_parity_en'.
+halstruct: (../rtl/apb_uart.v,179): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_stop_bits'.
+halstruct: (../rtl/apb_uart.v,178): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.cfg_data_bits'.
+halstruct: (../rtl/apb_uart.v,174): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.tx_data'.
+halstruct: (../rtl/apb_uart.v,138): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.soft_rst_cnt'.
+halstruct: (../rtl/uart_rx.v,102): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.overrun'.
+halstruct: (../rtl/uart_rx.v,101): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.frame_err'.
+halstruct: (../rtl/uart_rx.v,100): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.parity_err'.
+halstruct: (../rtl/uart_rx.v,92): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_data'.
+halstruct: (../rtl/uart_rx.v,99): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_done'.
+halstruct: (../rtl/uart_rx.v,224): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_busy'.
+halstruct: (../rtl/uart_rx.v,129): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_idle_seen'.
+halstruct: (../rtl/uart_rx.v,117): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.frame_err_detected'.
+halstruct: (../rtl/uart_rx.v,116): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.par_err_detected'.
+halstruct: (../rtl/uart_rx.v,152): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.par_calc'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[7]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[6]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[5]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[4]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[3]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[2]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[1]'.
+halstruct: (../rtl/uart_rx.v,151): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.shreg[0]'.
+halstruct: (../rtl/uart_rx.v,84): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.bit_idx'.
+halstruct: (../rtl/uart_rx.v,240): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.tick_cnt'.
+halstruct: (../rtl/uart_rx.v,245): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.state'.
+halstruct: (../rtl/uart_rx.v,51): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rst_hold'.
+halstruct: (../rtl/uart_rx.v,50): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_sync'.
+halstruct: (../rtl/uart_rx.v,49): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_rx.rx_meta'.
+halstruct: (../rtl/uart_tx.v,79): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.par_bit'.
+halstruct: (../rtl/uart_tx.v,78): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.shift_reg'.
+halstruct: (../rtl/uart_tx.v,81): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.bit_idx'.
+halstruct: (../rtl/uart_tx.v,173): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.tick_cnt'.
+halstruct: (../rtl/uart_tx.v,165): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.tx_done'.
+halstruct: (../rtl/uart_tx.v,169): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.tx'.
+halstruct: (../rtl/uart_tx.v,178): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.state'.
+halstruct: (../rtl/uart_tx.v,42): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.cts_sync'.
+halstruct: (../rtl/uart_tx.v,41): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_tx.cts_meta'.
+halstruct: (../rtl/baud_rate_gen.v,34): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_baud.tick'.
+halstruct: (../rtl/baud_rate_gen.v,31): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_baud.acc'.
+halstruct: (../rtl/baud_rate_gen.v,33): Drives flip-flop 'top_spi2apb_uart.u_apb_uart.u_baud.cnt'.
+halstruct: (../rtl/spi2apb.v,218): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.miso_reg'.
+halstruct: (../rtl/spi2apb.v,193): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.cmd_err'.
+halstruct: (../rtl/spi2apb.v,185): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.rdata_shift[31:1]'.
+halstruct: (../rtl/spi2apb.v,185): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.rdata_shift[0]'.
+halstruct: (../rtl/spi2apb.v,196): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.wdata_shift'.
+halstruct: (../rtl/spi2apb.v,191): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.cmd_reg'.
+halstruct: (../rtl/spi2apb.v,200): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.bit_cnt'.
+halstruct: (../rtl/spi2apb.v,112): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.apb_err'.
+halstruct: (../rtl/spi2apb.v,134): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.pwdata'.
+halstruct: (../rtl/spi2apb.v,133): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.pstrb'.
+halstruct: (../rtl/spi2apb.v,132): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.paddr[11:6]'.
+halstruct: (../rtl/spi2apb.v,132): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.paddr[5:2]'.
+halstruct: (../rtl/spi2apb.v,132): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.paddr[1:0]'.
+halstruct: (../rtl/spi2apb.v,131): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.pwrite'.
+halstruct: (../rtl/spi2apb.v,158): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.penable'.
+halstruct: (../rtl/spi2apb.v,157): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.psel'.
+halstruct: (../rtl/spi2apb.v,156): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.apb_state'.
+halstruct: (../rtl/spi2apb.v,65): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.mosi_sync[1]'.
+halstruct: (../rtl/spi2apb.v,65): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.mosi_sync[0]'.
+halstruct: (../rtl/spi2apb.v,64): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.sclk_sync[2:1]'.
+halstruct: (../rtl/spi2apb.v,64): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.sclk_sync[0]'.
+halstruct: (../rtl/spi2apb.v,63): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.cs_n_sync[1]'.
+halstruct: (../rtl/spi2apb.v,63): Drives flip-flop 'top_spi2apb_uart.u_spi2apb.cs_n_sync[0]'.
+            rst_sync <= {rst_sync[0], 1'b1};
+|
+halstruct: *W,RSTUCL (../rtl/top_spi2apb_uart.v,70|0): The set/reset 'top_spi2apb_uart.rst_sync[1]' drives a combinational logic. Depth '1' exceeded at 'top_spi2apb_uart.u_apb_uart.u_rx.rts_n'.
+module top_spi2apb_uart (
+|
+halstruct: *W,RSTGNP (../rtl/top_spi2apb_uart.v,29|0): The set/reset generation logic is placed in module/design-unit 'top_spi2apb_uart', which also contains extraneous logic.
+halstruct: (../rtl/top_spi2apb_uart.v,70): Generation logic for set/reset 'rst_sync[1]' is placed in above module.
+module top_spi2apb_uart (
+|
+halstruct: *N,NUMDFF (../rtl/top_spi2apb_uart.v,29|0): Number of single-bit D flip-flops present in the hierarchy is 260.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 35.
+halstruct: Total warnings = 30.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (35)
+  CBPAHI (35)    
+
+ Warnings : (263)
+  ATLGLC (1)      BADFSM (3)      BITUNS (4)      DALIAS (1)     
+  DFDRVS (2)      DIFCLK (2)      DIFRST (2)      EMPBLK (1)     
+  EXTFSM (3)      FFCSTD (2)      FRSTDF (1)      LRGOPR (17)    
+  MAXLEN (27)     MPCMPE (1)      MULNBA (16)     NBGEND (3)     
+  NOBLKN (13)     PADMSB (17)     POIASG (18)     POOBID (1)     
+  REVROP (5)      RSTGNP (1)      RSTUCL (1)      SEPLIN (3)     
+  STYVAL (57)     SYNASN (6)      SYNPRT (5)      TIELOG (4)     
+  TPOUNR (1)      TRNMBT (9)      UELOPR (17)     URDREG (1)     
+  USEPRT (18)    
+
+ Notes    : (108)
+  ALOWID (12)     CDNOTE (6)      CLKINF (1)      FFASRT (78)    
+  FSMIDN (3)      INFNOT (1)      NUMDFF (1)      PRTCNT (6)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    xmbrowse -64bit -cdslib ./xcelium.d/run.d/cds.lib -hdlvar ./xcelium.d/run.d/hdl.var -sortby severity -sortby category -sortby tag reports/hal_lint.log
+

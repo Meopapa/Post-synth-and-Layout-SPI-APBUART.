@@ -1,0 +1,532 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+Options:	-stylus -no_gui -batch -files export_ppa_final.tcl 
+Date:		Tue Dec 15 14:51:40 2026
+Host:		edabk (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (24cores*48cpus*AMD EPYC 7402 24-Core Processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[14:51:40.445817] Configured Lic search path (21.01-s002): 5280@192.168.32.10
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_23379_edabk_viethung_k67_GDAja8.
+
+Change the soft stacksize limit to 0.2%RAM (773 mbytes). Set global soft_stack_size_limit to change the value.
+
+**INFO:  MMMC transition support version v31-84 
+
+[INFO] Loading Pegasus 24.11 fill procedures
+**WARN: Tk package not loaded. The Pegasus fill DRC monitor is disabled.
+#@ Processing -files option
+@innovus 1> source export_ppa_final.tcl
+#@ Begin verbose source (pre): source export_ppa_final.tcl
+@file 1: set DESIGN "top_spi2apb_uart"
+@@file 2: set_multi_cpu_usage -local_cpu 8
+@@file 3: read_db dbs/${DESIGN}_final
+#% Begin load design ... (date=12/15 14:52:01, mem=680.8M)
+AAE_INFO: switching -siAware from false to true ...
+AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPUDM-33):	Global variable "timing_enable_separate_device_slew_effect_sensitivities" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+**WARN: (IMPUDM-33):	Global variable "ptnAssignPinsOnLayerM1" is obsolete and will be removed in a future release. The obsolete variable still works in this release, but to avoid this warning and to ensure compatibility with future releases, remove the obsolete variable from your script.
+Loading design 'top_spi2apb_uart' saved by 'Innovus' '21.19-s058_1' on 'Tue Dec 15 14:31:40 2026'.
+Starting library reading in 'Multi-threaded flow' (with '8' threads)
+
+Threads Configured:8
+Reading lib_ss timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ss_1.62_125_nldm.lib.
+Read 109 cells in library sky130_ss_1.62_125.
+Library reading multithread flow ended.
+Starting library reading in 'Multi-threaded flow' (with '8' threads)
+
+Threads Configured:8
+Reading lib_ff timing library /home/viethung_k67/Desktop/uart2/pdk/lib/sky130_ff_1.98_0_nldm.lib.
+Read 109 cells in library sky130_ff_1.98_0.
+Library reading multithread flow ended.
+
+Loading LEF file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.tlef ...
+
+Loading LEF file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/lef/sky130_scl_9T.lef ...
+**WARN: (IMPLF-108):	There is no overlap layer defined in any LEF file
+so you are unable to create rectilinear partition in a hierarchical flow.
+Set DBUPerIGU to M2 pitch 460.
+**WARN: (IMPLF-201):	Pin 'ECK' in macro 'ICGX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QN' in macro 'TLATSRX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q' in macro 'TLATSRX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'QN' in macro 'TLATX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Q' in macro 'TLATX1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TIELO' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TIEHI' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'OAI222X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NAND2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NAND4X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'NOR3X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'AOI22X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY1X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'CLKXOR2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'AOI21X2' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY2X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'DLY4X4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'MX2X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'MX4X1' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (IMPLF-201):	Pin 'Y' in macro 'TBUFX4' has no ANTENNADIFFAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-201' for more detail.
+**WARN: (EMS-27):	Message (IMPLF-201) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/viewDefinition.tcl
+% Begin Load netlist data ... (date=12/15 14:52:02, mem=707.6M)
+*** Begin netlist parsing (mem=1009.7M) ***
+Created 109 new cells from 2 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilogBinary netlist '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/vbin/top_spi2apb_uart.v.bin'
+Reading binary database version 2 in multi-threaded mode
+
+*** Memory Usage v#1 (Current mem = 1043.785M, initial mem = 487.113M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1043.8M) ***
+% End Load netlist data ... (date=12/15 14:52:02, total cpu=0:00:00.0, real=0:00:00.0, peak res=713.7M, current mem=713.7M)
+Set top cell to top_spi2apb_uart.
+Hooked 218 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell top_spi2apb_uart ...
+*** Netlist is unique.
+** info: there are 249 modules.
+** info: there are 1206 stdCell insts.
+** info: there are 1205 multi-height stdCell insts (56 stdCells)
+
+*** Memory Usage v#1 (Current mem = 1031.699M, initial mem = 487.113M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+Loading preference file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/gui.pref.tcl ...
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+set_db opt_useful_skew already set.
+Effort level <high> specified for reg2cgate path_group
+Slack adjustment of -0 applied on reg2cgate path_group
+Effort level <high> specified for reg2reg path_group
+Slack adjustment of -0 applied on reg2reg path_group
+Slack adjustment of -0 applied on <default> path group
+Effort level <high> specified for tdgp_reg2reg_default path_group
+Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+**WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+add_rings command will avoid shorts while creating rings.
+The ring targets are set to core/block ring wires.
+Change floorplan default-technical-site to 'CoreSite'.
+*Info: initialize multi-corner CTS.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX16 BUFX2 BUFX4 BUFX8 CLKBUFX2 CLKBUFX4 CLKBUFX8
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 INVX1 CLKINVX2 CLKINVX4 CLKINVX8 INVX16 INVX2 INVX4 INVX8
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.fp.gz (mem = 1343.4M).
+% Begin Load floorplan data ... (date=12/15 14:52:03, mem=1043.7M)
+*info: reset 1550 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 154560 149960)
+**WARN: (IMPFP-3961):	The techSite 'CornerSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+**WARN: (IMPFP-3961):	The techSite 'IOSite' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Type 'man IMPFP-3961' for more detail.
+Start create_tracks
+Generated pitch 3.66 in met5 is different from 3.22 defined in technology file in preferred direction.
+Generated pitch 0.615 in met4 is different from 0.69 defined in technology file in preferred direction.
+Generated pitch 0.61 in met3 is different from 0.69 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.fp.spr.gz (Created by Innovus v21.19-s058_1 on Tue Dec 15 14:31:38 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+22 swires and 40 svias were compressed
+22 swires and 40 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1044.9M, current mem=1044.9M)
+There are 74 nets with weight being set
+There are 74 nets with bottomPreferredRoutingLayer being set
+There are 90 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+% End Load floorplan data ... (date=12/15 14:52:04, total cpu=0:00:00.1, real=0:00:01.0, peak res=1045.3M, current mem=1045.3M)
+Reading congestion map file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.route.congmap.gz ...
+% Begin Load SymbolTable ... (date=12/15 14:52:04, mem=1045.6M)
+Suppress "**WARN ..." messages.
+Un-suppress "**WARN ..." messages.
+% End Load SymbolTable ... (date=12/15 14:52:04, total cpu=0:00:00.0, real=0:00:00.0, peak res=1046.0M, current mem=1046.0M)
+Loading place ...
+% Begin Load placement data ... (date=12/15 14:52:04, mem=1045.4M)
+Reading placement file - /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Tue Dec 15 14:31:38 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 1 views from Binary DB for adaptive view pruning
+view_ss_rcworst
+*** Checked 4 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1346.4M) ***
+Total net length = 2.437e+04 (1.243e+04 1.195e+04) (ext = 1.127e+03)
+% End Load placement data ... (date=12/15 14:52:04, total cpu=0:00:00.0, real=0:00:00.0, peak res=1046.4M, current mem=1046.4M)
+Reading PG file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Tue Dec 15 14:31:38 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1343.4M) ***
+% Begin Load routing data ... (date=12/15 14:52:04, mem=1046.5M)
+Reading routing file - /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.route.gz.
+Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Tue Dec 15 14:31:38 2026 Format: 20.1) ...
+*** Total 1465 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:01.0 mem=1352.4M) ***
+% End Load routing data ... (date=12/15 14:52:05, total cpu=0:00:00.1, real=0:00:01.0, peak res=1050.1M, current mem=1050.1M)
+TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+Reading property file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1347.4M) ***
+Reading dirtyarea snapshot file /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.db.da.gz (Create by Innovus v21.19-s058_1 on Tue Dec 15 14:31:38 2026, version: 6).
+add_rings command will avoid shorts while creating rings.
+The ring targets are set to core/block ring wires.
+Change floorplan default-technical-site to 'CoreSite'.
+set_db opt_useful_skew already set.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+Loading preRoute extraction data from directory '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/extraction/' ...
+Extraction setup Started 
+Initializing multi-corner RC extraction with 4 active RC Corners ...
+Captable file(s) not specified in multi-corner setup. PreRoute extraction will use technology file. For post_route extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+Generating auto layer map file.
+Loading preRoute extracted patterns from file '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart.techData.gz' ...
+Importing multi-corner technology file(s) for preRoute extraction...
+/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/rc_typ/qrcTechFile
+Generating auto layer map file.
+Completed (cpu: 0:00:02.4 real: 0:00:03.0)
+Set Shrink Factor to 1.00000
+Summary of Active RC-Corners : 
+ 
+ Analysis View: view_ss_rcworst
+    RC-Corner Name        : rc_rcworst
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 1.15
+    RC-Corner PostRoute Res Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1.15 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.15	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1.15 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1.15 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1.15 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/rc_typ/qrcTechFile'
+ 
+ Analysis View: view_ss_cworst
+    RC-Corner Name        : rc_cworst
+    RC-Corner Index       : 1
+    RC-Corner Temperature : 125 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 1.2
+    RC-Corner PostRoute Res Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1.2 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1.2 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 1.2	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1.2 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {0.85 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1.2 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/rc_typ/qrcTechFile'
+ 
+ Analysis View: view_ff_rcbest
+    RC-Corner Name        : rc_rcbest
+    RC-Corner Index       : 2
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 0.85
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 0.85	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {0.85 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {0.85 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/rc_typ/qrcTechFile'
+ 
+ Analysis View: view_ff_cbest
+    RC-Corner Name        : rc_cbest
+    RC-Corner Index       : 3
+    RC-Corner Temperature : 0 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1.15
+    RC-Corner PreRoute Cap Factor         : 0.85
+    RC-Corner PostRoute Res Factor        : 1 {1.15 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {0.85 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {0.85 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1.15	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PreRoute Clock Cap Factor   : 0.85	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {0.85 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1.15 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {0.85 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+    RC-Corner Technology file: '/home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/libs/mmmc/rc_typ/qrcTechFile'
+Initializing multi-corner resistance tables ...
+RC corner rc_cworst not found in the saved preRoute extraction data.
+RC corner rc_rcworst not found in the saved preRoute extraction data.
+RC corner rc_rcbest not found in the saved preRoute extraction data.
+RC corner rc_cbest not found in the saved preRoute extraction data.
+Default value for post_route extraction mode's extract_rc_effort_level (extract_rc_effort_level option of set_db) changed to 'medium'.
+Start generating vias ..
+#Skip building auto via since it is not turned on.
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Via generation completed.
+% Begin Load power constraints ... (date=12/15 14:52:08, mem=1091.5M)
+source /home/viethung_k67/Desktop/uart2/physical_design/dbs/top_spi2apb_uart_final/top_spi2apb_uart_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+** WARN:  (VOLTUS_POWR-3212): The 'set_power_analysis_mode -leakage_power_view |-dynamic_power_view|-analysis_view' will be obsolete in 18.20 release. Use 'set_analysis_view -leakage <> | -dynamic <>' to set leakage and dynamic power views.
+
+% End Load power constraints ... (date=12/15 14:52:08, total cpu=0:00:00.1, real=0:00:00.0, peak res=1097.9M, current mem=1097.9M)
+% Begin load AAE data ... (date=12/15 14:52:08, mem=1141.9M)
+AAE DB initialization (MEM=1479.11 CPU=0:00:00.0 REAL=0:00:00.0) 
+% End load AAE data ... (date=12/15 14:52:09, total cpu=0:00:00.6, real=0:00:01.0, peak res=1147.3M, current mem=1147.3M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 238 sinks and 23 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/cm_func was created. It contains 238 sinks and 1 sources.
+  The skew group clk/cm_func was created. It contains 238 sinks and 1 sources.
+Restoring CCOpt config done.
+Total number of combinational cells: 87
+Total number of sequential cells: 19
+Total number of tristate cells: 3
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX16 BUFX2 BUFX4 BUFX8 CLKBUFX2 CLKBUFX4 CLKBUFX8
+Total number of usable buffers: 7
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 INVX1 CLKINVX2 CLKINVX4 CLKINVX8 INVX16 INVX2 INVX4 INVX8
+Total number of usable inverters: 9
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X4 DLY4X4
+Total number of identified usable delay cells: 4
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+#% End load design ... (date=12/15 14:52:09, total cpu=0:00:07.3, real=0:00:08.0, peak res=1176.5M, current mem=1151.0M)
+
+*** Summary of all messages that are not suppressed in this session:
+Severity  ID               Count  Summary                                  
+WARNING   IMPLF-201          129  Pin '%s' in macro '%s' has no ANTENNADIF...
+WARNING   IMPLF-108            1  There is no overlap layer defined in any...
+WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+WARNING   IMPDBTCL-321         1  The attribute '%s' still works but will ...
+WARNING   IMPCTE-107           1  The following globals have been obsolete...
+WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+WARNING   IMPUDM-33            4  Global variable "%s" is obsolete and wil...
+*** Message Summary: 141 warning(s), 0 error(s)
+
+@file 4:
+@file 5: proc write_ring_pp {net_name out_file} {
+    set sw [get_db [get_db nets $net_name] .special_wires]
+    set wires [get_db $sw -if {.layer.name == met4 && .shape == ring}]
+    if {[llength $wires] == 0} { set wires [get_db $sw -if {.layer.name == met4}] }
+    set min_x 1e9; set max_x -1e9; set min_y 1e9; set max_y -1e9
+    set x_left 0.0; set x_right 0.0
+    foreach w $wires {
+        set llx [get_db $w .rect.ll.x]; set lly [get_db $w .rect.ll.y]
+        set urx [get_db $w .rect.ur.x]; set ury [get_db $w .rect.ur.y]
+        set cx [expr {0.5 * ($llx + $urx)}]
+        if {$cx < $min_x} { set min_x $cx; set x_left $cx }
+        if {$cx > $max_x} { set max_x $cx; set x_right $cx }
+        if {$lly < $min_y} { set min_y $lly }
+        if {$ury > $max_y} { set max_y $ury }
+    }
+    set y_bot [expr {$min_y + 1.0}]; set y_top [expr {$max_y - 1.0}]
+    set fp [open $out_file "w"]
+    puts $fp "*vsrc_name   x       y       layer_name"
+    puts $fp [format "%s_BL  %.3f  %.3f  met4" $net_name $x_left  $y_bot]
+    puts $fp [format "%s_TL  %.3f  %.3f  met4" $net_name $x_left  $y_top]
+    puts $fp [format "%s_BR  %.3f  %.3f  met4" $net_name $x_right $y_bot]
+    puts $fp [format "%s_TR  %.3f  %.3f  met4" $net_name $x_right $y_top]
+    close $fp
+    puts "INFO: Wrote $out_file (met4 ring x=($x_left,$x_right), y=($y_bot,$y_top))"
+}
+@file 30: write_ring_pp VDD "outputs/VDD.pp"
+INFO: Wrote outputs/VDD.pp (met4 ring x=(3.6,150.96), y=(4.1,145.86))
+@file 31: write_ring_pp VSS "outputs/VSS.pp"
+INFO: Wrote outputs/VSS.pp (met4 ring x=(2.1,152.46), y=(2.6,147.36))
+@file 32:
+@@file 33: write_stream outputs/${DESIGN}.gds     -lib_name DesignLib     -map_file ../pdk/map/streamOut.map     -merge {../pdk/gds/sky130_scl_9T.gds}     -unit 1000     -mode all
+Merge file: ../pdk/gds/sky130_scl_9T.gds has version number: 5
+Parse flat map file...
+Writing GDSII file ...
+	****** db unit per micron = 1000 ******
+	****** output gds2 file unit per micron = 1000 ******
+	****** unit scaling factor = 1 ******
+Output for instance
+Output for bump
+Output for physical terminals
+Output for logical terminals
+Output for regular nets
+Output for special nets and metal fills
+Output for via structure generation total number 15
+Statistics for GDS generated (version 5)
+----------------------------------------
+Stream Out Layer Mapping Information:
+GDS Layer Number          GDS Layer Name
+----------------------------------------
+    235                          DIEAREA
+    72                              met5
+    71                              via4
+    71                              met4
+    70                              via3
+    68                               via
+    68                              met1
+    70                              met3
+    69                              met2
+    69                              via2
+
+
+Stream Out Information Processed for GDS version 5:
+Units: 1000 DBU
+
+Object                             Count
+----------------------------------------
+Instances                           1661
+
+Ports/Pins                            43
+    metal layer met2                  43
+
+Nets                               13195
+    metal layer met1                2219
+    metal layer met2                7272
+    metal layer met3                2866
+    metal layer met4                 736
+    metal layer met5                 102
+
+    Via Instances                   7464
+
+Special Nets                         123
+    metal layer met1                 105
+    metal layer met3                   4
+    metal layer met4                  14
+
+    Via Instances                    763
+
+Metal Fills                            0
+
+    Via Instances                      0
+
+Metal FillOPCs                         0
+
+    Via Instances                      0
+
+Metal FillDRCs                         0
+
+    Via Instances                      0
+
+Text                                  45
+    metal layer met2                  43
+    metal layer met4                   2
+
+
+Blockages                              0
+
+
+Custom Text                            0
+
+
+Custom Box                             0
+
+Trim Metal                             0
+
+Scanning GDS file ../pdk/gds/sky130_scl_9T.gds to register cell name ......
+Merging GDS file ../pdk/gds/sky130_scl_9T.gds ......
+	****** Merge file: ../pdk/gds/sky130_scl_9T.gds has version number: 5.
+	****** Merge file: ../pdk/gds/sky130_scl_9T.gds has units: 1000 per micron.
+	****** unit scaling factor = 1 ******
+######Streamout is finished!
+@file 34: puts "=== PPA-MAX FINAL GDSII STREAM-OUT COMPLETED ==="
+=== PPA-MAX FINAL GDSII STREAM-OUT COMPLETED ===
+@file 35: exit
+
+*** Memory Usage v#1 (Current mem = 1479.109M, initial mem = 487.113M) ***
+*** Message Summary: 141 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:28.0, real=0:00:29.0, mem=1479.1M) ---
+

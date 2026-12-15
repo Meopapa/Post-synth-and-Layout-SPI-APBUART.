@@ -1,0 +1,59 @@
+# =============================================================================
+# .gitignore for Cadence RTL-to-GDSII ASIC Flow (SKY130 — top_spi2apb_uart)
+# =============================================================================
+
+# Third-party PDK (45 MB — copy from server /PDK/ per README.md)
+pdk/
+
+# Large waveform dumps (> 100 MB exceeds GitHub limit)
+*.vcd
+*.fsdb
+*.trn
+*.dsn
+*.shm/
+
+# Simulator & Formal temporary work directories
+xcelium.d/
+INCA_libs/
+jgproject/
+cov_work/
+fv/
+*.logv
+*.history
+*.key
+.simvision/
+
+# Innovus / Quantus / Voltus / Pegasus binary scratch & runtime directories
+physical_design/dbs/
+physical_design/extLogDir/
+physical_design/voltus_static/
+physical_design/voltus_dynamic/
+physical_design/rail_run_*/
+physical_design/work/
+physical_design/.metalfill*
+physical_design/innovus.log*
+physical_design/innovus.cmd*
+physical_design/scheduling_file.*
+signoff_pegasus/drc_run/
+signoff_pegasus/lvs_run/
+signoff_pegasus/integrity_run/
+sta/tempus.log*
+sta/tempus.cmd*
+synthesis/genus.log*
+synthesis/genus.cmd*
+
+# OS / Editor temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+__pycache__/
+
+# Extra tool scratch files
+*.logv*
+physical_design/voltus23_static/
+physical_design/pm.ob
+physical_design/*.cmd*
+physical_design/*.log[0-9]*
+sta/*.log[0-9]*
+synthesis/*.log[0-9]*

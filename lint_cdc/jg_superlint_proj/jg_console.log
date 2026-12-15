@@ -1,0 +1,64 @@
+2026-12-14 23:38:14.007745 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.007792 (30764) main____ INFO    Jasper version info
+2026-12-14 23:38:14.007798 (30764) main____ INFO      tool      : Jasper 2025.03
+2026-12-14 23:38:14.007804 (30764) main____ INFO      version   : 2025.03p001 64 bits
+2026-12-14 23:38:14.007809 (30764) main____ INFO      build date: 2025.04.22 13:40:17 UTC
+2026-12-14 23:38:14.007812 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.007816 (30764) main____ INFO    Runtime info:
+2026-12-14 23:38:14.007820 (30764) main____ INFO      platform  : Linux 3.10.0-1160.119.1.el7.x86_64 x86_64
+2026-12-14 23:38:14.007827 (30764) main____ INFO      hostname  : edabk
+2026-12-14 23:38:14.007833 (30764) main____ INFO      pid       : 30764
+2026-12-14 23:38:14.007837 (30764) main____ INFO      arguments : '-style' 'windows' '-superlint' '-batch' '-tcl' 'superlint.tcl' '-proj' 'jg_superlint_proj'
+2026-12-14 23:38:14.007842 (30764) main____ INFO      locale    : ISO-8859-1
+2026-12-14 23:38:14.007845 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.007849 (30764) main____ INFO    System resource limits info:
+2026-12-14 23:38:14.007854 (30764) main____ INFO      virtual memory: unlimited
+2026-12-14 23:38:14.007859 (30764) main____ INFO      cpu time      : unlimited
+2026-12-14 23:38:14.007867 (30764) main____ INFO      processes     : 4096
+2026-12-14 23:38:14.007877 (30764) main____ INFO      stack size    : 8388608 B
+2026-12-14 23:38:14.007882 (30764) main____ INFO      core file size: 0 B
+2026-12-14 23:38:14.007887 (30764) main____ INFO      open files    : 1024
+2026-12-14 23:38:14.007892 (30764) main____ INFO      file size     : unlimited
+2026-12-14 23:38:14.007895 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.007899 (30764) main____ INFO    Memory statistics:
+2026-12-14 23:38:14.007904 (30764) main____ INFO      total physical memory  : 395944776 kB
+2026-12-14 23:38:14.007909 (30764) main____ INFO      free physical memory   : 108944788 kB
+2026-12-14 23:38:14.007913 (30764) main____ INFO      committed address space: 151810468 kB
+2026-12-14 23:38:14.007917 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.031945 (30764) main____ INFO    Important environment variables:
+2026-12-14 23:38:14.031969 (30764) main____ INFO      CDS_AUTO_64BIT     : 'ALL'
+2026-12-14 23:38:14.031975 (30764) main____ INFO      CDS_LIC_FILE       : '5280@192.168.32.10'
+2026-12-14 23:38:14.031979 (30764) main____ INFO      CDS_LIC_TIMEOUT    : '30000'
+2026-12-14 23:38:14.031984 (30764) main____ INFO      CDS_ROOT           : '/Cadence'
+2026-12-14 23:38:14.031988 (30764) main____ INFO      JASPER_BIN         : '/Cadence/jasper_2025.03p001/bin'
+2026-12-14 23:38:14.031993 (30764) main____ INFO      JASPER_CPU_CHECK   : '1'
+2026-12-14 23:38:14.031997 (30764) main____ INFO      JASPER_INSTALL_DIR : '/Cadence/jasper_2025.03p001'
+2026-12-14 23:38:14.032002 (30764) main____ INFO      JASPER_KERNEL_CHECK: '1'
+2026-12-14 23:38:14.032006 (30764) main____ INFO      JASPER_OS_CHECK    : '1'
+2026-12-14 23:38:14.032010 (30764) main____ INFO      JASPER_PLATFORM    : 'Linux64'
+2026-12-14 23:38:14.032015 (30764) main____ INFO      LANG               : 'en_US'
+2026-12-14 23:38:14.032019 (30764) main____ INFO      LM_LICENSE_FILE    : '5280@192.168.32.10'
+2026-12-14 23:38:14.032023 (30764) main____ INFO    ----------------------------------------
+2026-12-14 23:38:14.058566 (30764) lic_core INFO    Initializing license system ...
+2026-12-14 23:38:14.158044 (30790) lic_core INFO    [23:38:14.037801] Configured Lic search path (24.01-s003): 5280@192.168.32.10
+2026-12-14 23:38:14.299905 (30764) lic_core INFO    ... license system initialized.
+2026-12-14 23:38:14.316706 (30764) lic__man INFO    Claim 'superlint' for <ui>.
+2026-12-14 23:38:14.316773 (30764) lic_core INFO    (1) checking out 'jasper_afl' ...
+2026-12-14 23:38:14.419985 (30764) lic_core INFO    ... (1) checkout failed (error: -5) ("FLEXnet ERROR(-5, 0, 0): No such feature exists.")
+2026-12-14 23:38:14.420039 (30764) lic_core INFO    (2) checking out 'jasper_dao' ...
+2026-12-14 23:38:14.531717 (30764) lic_core INFO    ... (2) checkout succeeded
+2026-12-14 23:38:14.687918 (30764) session_ INFO    Starting analysis session with session id 'session_0' (launcher: <local>) ...
+2026-12-14 23:38:14.691047 (30764) session_ INFO    Analysis session with session id 'session_0' started (pid: 30804)
+2026-12-14 23:38:23.759640 (30764) session_ INFO    Analysis session 'session_0' connected to the console (host: 127.0.0.1:51470)
+2026-12-14 23:38:26.905853 (30764) lic__man INFO    Unclaim everything for 'session_0'.
+2026-12-14 23:38:27.394100 (30764) lic__man INFO    Claim 'superlint' for 'session_0'.
+2026-12-14 23:38:27.730294 (30764) main____ INFO    About to exit: request to exit with status 0 received from analysis session 'session_0'
+2026-12-14 23:38:28.460528 (30764) session_ INFO    Analysis session 'session_0' disconnected.
+2026-12-14 23:38:28.460708 (30764) lic__man INFO    Unclaim everything for 'session_0'.
+2026-12-14 23:38:28.460890 (30764) session_ INFO    Process for analysis session 'session_0' has exited with exit status '0'.
+2026-12-14 23:38:29.938419 (30764) lic_core INFO    (2) checkin jasper_dao
+2026-12-14 23:38:29.944366 (30764) lic_core INFO    Lic Summary:
+2026-12-14 23:38:29.944387 (30764) lic_core INFO      [23:38:29.419976] Cdslmd servers:5280@192.168.32.10
+2026-12-14 23:38:29.944395 (30764) lic_core INFO      [23:38:29.944282] Feature usage summary:
+2026-12-14 23:38:29.944403 (30764) lic_core INFO      [23:38:29.944282] jasper_dao
+2026-12-14 23:38:29.944575 (30764) main____ INFO    Exiting with status 0.

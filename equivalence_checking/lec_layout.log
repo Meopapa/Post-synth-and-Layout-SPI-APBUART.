@@ -1,0 +1,1158 @@
+                          CONFORMAL (R)
+                   Version 24.10-s400 (28-Apr-2025) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2024. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 594 days old. You can download the latest version from http://downloads.cadence.com.
+
+0
+// Command: usage -auto -elapse
+CPU time     : 0.22    seconds
+Elapse time  : 0       seconds
+Memory usage : 48.70   M bytes
+0
+// Command: set_mapping_method -sensitive
+0
+// Command: set_verification_information fv_map_top_spi2apb_uart_layoutv_db
+// Verification information is set to /home/viethung_k67/Desktop/uart2/synthesis/fv_map_top_spi2apb_uart_layoutv_db.
+0
+// Command: read_implementation_information fv/top_spi2apb_uart -golden fv_map -revised top_spi2apb_uart_layoutv
+// Reading implementation information from fv/top_spi2apb_uart ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+// Note: Implementation information 'top_spi2apb_uart_layoutv.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                           428
+       Sequential optimization                             0
+        Sequential duplication                             0
+         Boundary optimization                             0
+            Synthesis equation                             0
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.19-s055_1"
+21.19-s055_1
+// Command: set env(CDN_SYNTH_ROOT) "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set lec_version_required "21.20249"
+21.20249
+// Command: if { ($lec_version < $lec_version_required) &&
+//              [file exists /Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim]} {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//          } else {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//          }
+/Cadence/GENUS211/tools.lnx86/lib/chipware/sim
+// Command: set_multiplier_implementation boothrca -both
+0
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_search_path ../pdk/lib ../pdk/lef -library -both
+0
+// Command: read_library -liberty -both \
+//              /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib \
+//              /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib
+// Parsing file /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib ...
+// Liberty file /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib has been read. Skip it...
+// Note: (FIL1.8) File read in multiple times (occurrence:1)
+// Note: (FIL1.9) Duplicated liberty filenames skipped (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:1)
+// Note: Read Liberty library successfully
+0
+CPU time     : 0.39    seconds
+Elapse time  : 1       seconds
+Memory usage : 70.94   M bytes
+// Command: read_design -verilog95   -golden -lastmod -noelab fv/top_spi2apb_uart/fv_map.v.gz
+// Parsing file fv/top_spi2apb_uart/fv_map.v.gz ...
+0
+// Command: elaborate_design -golden -root {top_spi2apb_uart}
+// Golden root module is set to 'top_spi2apb_uart'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:214)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:12)
+0
+// Command: read_design -verilog95   -revised -lastmod -noelab ../physical_design/outputs/top_spi2apb_uart_layout.v
+// Parsing file ../physical_design/outputs/top_spi2apb_uart_layout.v ...
+0
+// Command: elaborate_design -revised -root {top_spi2apb_uart}
+// Revised root module is set to 'top_spi2apb_uart'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:185)
+// Warning: (RTL14.1) Fanout load of the signal is removed (occurrence:1)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:12)
+// Warning: (HRC3.16) A wire is declared, but not used in the module (occurrence:17)
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         1               1
+Library-cells       1111            1157
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              24                   24
+--------------------------------------------
+AND        *      1242                 1238
+BUF        *         3                   90
+DFF                214                  214
+INV        *      3248                 3178
+OR         *       552                  550
+TIE0       *         0                   18
+TIE1       *         0                    1
+--------------------------------------------
+Total             5259                 5289
+
+0
+// Command: report_black_box
+0
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        0
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      0
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+CPU time     : 0.81    seconds
+Elapse time  : 5       seconds
+Memory usage : 85.10   M bytes
+// Command: set_analyze_option -auto -report_map
+0
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling (auto) mapped 428 out of 428 DFF/DLATs
+CPU time     : 1.06    seconds
+Elapse time  : 5       seconds
+Memory usage : 106.04  M bytes
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Automatic setup finished.
+0
+CPU time     : 1.26    seconds
+Elapse time  : 6       seconds
+Memory usage : 107.05  M bytes
+// Command: report_unmapped_points -summary
+There is no unmapped point
+0
+// Command: report_unmapped_points -notmapped
+There is no unmapped point
+0
+// Command: add_compared_points -all
+// 238 compared points added to compare list
+0
+// Command: compare
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           24     214       238     
+================================================================================
+0
+CPU time     : 2.32    seconds
+Elapse time  : 9       seconds
+Memory usage : 108.02  M bytes
+// Command: report_compare_data -class nonequivalent -class abort -class notcompared
+0 Non-equivalent point(s) reported
+0 Abort point(s) reported
+0 Not-compared point(s) reported
+0 compared point(s) reported
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           24     214       238     
+================================================================================
+0
+// Command: report_verification -verbose
+================================================================================
+                            Verification Report
+--------------------------------------------------------------------------------
+Category                                                                  Count
+--------------------------------------------------------------------------------
+1. Non-standard modeling options used:                                      0
+     Tri-stated output:                                        checked
+     Revised X signals set to E:                               yes
+     Floating signals tied to Z:                               yes
+     Command "add clock" for clock-gating:                     not used
+--------------------------------------------------------------------------------
+2. Incomplete verification:                                                 0
+     All primary outputs are mapped:                           yes
+     Not-mapped DFF/DLAT is detected:                          no
+     All mapped points are added as compare points:            yes
+     All compared points are compared:                         yes
+     User added black box:                                     no
+     Black box mapped with different module name:              no
+     Empty module is not black boxed:                          no
+     Command "add ignore outputs" used:                        no
+     Always false constraints detected:                        no
+--------------------------------------------------------------------------------
+3. User modification to design:                                             0
+     Change gate type:                                         no
+     Change wire:                                              no
+     Primary input added by user:                              no
+--------------------------------------------------------------------------------
+4. Conformal Constraint Designer clock domain crossing checks recommended:  0
+     Multiple clocks in the design:                            no
+--------------------------------------------------------------------------------
+5. Design ambiguity:                                                        0
+     Duplicate module definition:                              no
+     Black box due to undefined cells:                         no
+     Golden design has abnormal ratio of unreachable gates:    no
+     Ratio of golden unreachable gates:                        2%
+     Revised design has abnormal ratio of unreachable gates:   no
+     Ratio of revised unreachable gates:                       2%
+     All primary input bus ordering is consistent:             yes
+     All primary output bus ordering is consistent:            yes
+     DFF/DLAT not compared due to disabled clock port(s):        0
+     Always X compared point is detected:                      not checked
+--------------------------------------------------------------------------------
+6. Compare Results:                                                        PASS
+     Number of EQ compare points:                              238
+     Number of NON-EQ compare points:                          0
+     Number of Aborted compare points:                         0
+     Number of Uncompared compare points :                     0
+================================================================================
+pass
+// Command: report_statistics
+Mapping and compare statistics
+================================================================================
+                     Compare Result       Golden            Revised
+--------------------------------------------------------------------------------
+Root module name                          top_spi2apb_...   top_spi2apb_...   
+
+Primary inputs                                19                 19
+   Mapped                                     19                 19
+
+Primary outputs                               24                 24
+   Mapped                                     24                 24
+      Equivalent                 24
+
+State key points                             214                214
+   Mapped                                    214                214
+      Equivalent                214
+================================================================================
+0
+// Command: write_compared_points noneq.compared_points.top_spi2apb_uart.fv_map.top_spi2apb_uart_layoutv.tcl -class noneq -tclmode -replace
+0
+// Command: set lec_version_required "21.10100"
+21.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              analyze_nonequivalent -source_diagnosis
+//              report_nonequivalent_analysis > noneq.source_diag.top_spi2apb_uart.fv_map.top_spi2apb_uart_layoutv.rpt
+//          }
+// Command: analyze_nonequivalent -source_diagnosis
+// Warning: Non-equivalent points do not exist.
+// Command: report_nonequivalent_analysis > noneq.source_diag.top_spi2apb_uart.fv_map.top_spi2apb_uart_layoutv.rpt
+0
+// Command: report_test_vector -noneq > noneq.test_vector.top_spi2apb_uart.fv_map.top_spi2apb_uart_layoutv.rpt
+0
+// Command: if {![is_pass]} {
+//              error "// ERROR: Compare was not equivalent."
+//          }
+// Command: write_verification_information
+// Verification information is written to fv_map_top_spi2apb_uart_layoutv_db.
+0
+// Command: report_verification_information
+// Generating reports on verification information at /home/viethung_k67/Desktop/uart2/synthesis/fv_map_top_spi2apb_uart_layoutv_db...
+LEC run scores:
+================================================================================
+Step                Score     Range          
+--------------------------------------------------------------------------------
+result_status       10        10             
+runtime             10        10             
+mapping             10        10             
+sequential_constant 5         10             
+sequential_merge    5         10             
+sequential_phase    10        10             
+datapath_analysis   5         10             
+combinational_loop  5         10             
+mismatch_detection  5         10             
+overall             65        90             
+================================================================================
+LEC results versus attributes:
+================================================================================
+Attribute           Total     Inconsistency  Combined Table                
+--------------------------------------------------------------------------------
+sequential_constant 0         0                                            
+sequential_merge    0         0                                            
+sequential_phase    214       0              sequential_phase.json         
+================================================================================
+The tables can be viewed directly using web interface.
+// Done with reporting verification information.
+0
+// Command: set lec_version_required "18.20330"
+18.20330
+// Command: if {$lec_version >= $lec_version_required} {
+//              report_implementation_information
+//          }
+// Command: report_implementation_information
+// Reporting implementation information...
+// Information summary:
+================================================================================
+        Information Category     Total      Used    Unused  Rejected     Abort
+--------------------------------------------------------------------------------
+   Sequential instance phase       428       428         0         0         0
+               Phase mapping         0         0         0         0         0
+         Sequential constant         0         0         0         0         0
+            Sequential merge         0         0         0         0         0
+      Sequential unreachable         0         0         0         0         0
+      Sequential duplication         0         0         0         0         0
+       Boundary optimization         0         0         0         0         0
+          Synthesis equation         0         0         0         0         0
+  Combinational loop breaker         0         0         0         0         0
+================================================================================
+0
+// Command: reset
+// Warning: Reset the system and deleting all design data
+// Warning: Existing golden design has been deleted
+// Warning: Existing golden library has been deleted
+// Warning: Existing revised design has been deleted
+// Warning: Existing revised library has been deleted
+0
+// Command: set_mapping_method -sensitive
+0
+// Command: set_verification_information rtl_fv_map_db
+// Verification information is set to /home/viethung_k67/Desktop/uart2/synthesis/rtl_fv_map_db.
+0
+// Command: read_implementation_information fv/top_spi2apb_uart -revised fv_map
+// Reading implementation information from fv/top_spi2apb_uart ...
+// Note: Implementation information 'fv_map.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                           214
+       Sequential optimization                            46
+        Sequential duplication                             0
+         Boundary optimization                             0
+            Synthesis equation                             0
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.19-s055_1"
+21.19-s055_1
+// Command: set env(CDN_SYNTH_ROOT) "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set lec_version_required "21.20249"
+21.20249
+// Command: if { ($lec_version < $lec_version_required) &&
+//              [file exists /Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim]} {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//          } else {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//          }
+/Cadence/GENUS211/tools.lnx86/lib/chipware/sim
+// Command: set_multiplier_implementation boothrca -both
+0
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_search_path ../pdk/lib ../pdk/lef -library -both
+0
+// Command: read_library -liberty -both \
+//              /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib \
+//              /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib
+// Parsing file /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib ...
+// Liberty file /home/viethung_k67/Desktop/uart2/synthesis/../pdk/lib/sky130_ss_1.62_125_nldm.lib has been read. Skip it...
+// Note: (FIL1.8) File read in multiple times (occurrence:1)
+// Note: (FIL1.9) Duplicated liberty filenames skipped (occurrence:1)
+// Note: (RTL9.26) Liberty pin with internal_node use default input_map (occurrence:1)
+// Note: Read Liberty library successfully
+0
+CPU time     : 2.69    seconds
+Elapse time  : 10      seconds
+Memory usage : 101.77  M bytes
+// Command: set_undriven_signal 0 -golden
+0
+// Command: set lec_version_required "16.20100"
+16.20100
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_style genus -golden
+//          } else {
+//              set_naming_style rc -golden
+//          }
+// Command: set_naming_style genus -golden
+0
+// Command: set_naming_rule "%s\[%d\]" -instance_array -golden
+0
+// Command: set_naming_rule "%s_reg" -register -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -instance -golden
+0
+// Command: set_naming_rule "%L.%s" "%L\[%d\].%s" "%s" -variable -golden
+0
+// Command: set lec_version_required "17.10200"
+17.10200
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_naming_rule -ungroup_separator {_} -golden
+//          }
+// Command: set_naming_rule -ungroup_separator _ -golden
+0
+// Command: set lec_version_required "17.20301"
+17.20301
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_hdl_options -const_port_extend
+//          }
+// Command: set_hdl_options -const_port_extend
+0
+// Command: set_hdl_options -unsigned_conversion_overflow on
+0
+// Command: set_hdl_option -v_to_vd on
+// Command: set_hdl_options -v_to_vd on
+// Note: '-v' to '-vd' option is 'ON'
+0
+// Command: set lec_version_required "20.20226"
+20.20226
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_hdl_options -VERILOG_INCLUDE_DIR "sep:src"
+//          } else {
+//              set_hdl_options -VERILOG_INCLUDE_DIR "sep:src:cwd"
+//          }
+// Command: set_hdl_options -VERILOG_INCLUDE_DIR sep:src
+0
+// Command: delete_search_path -all -design -golden
+0
+// Command: add_search_path ../rtl -design -golden
+0
+// Command: read_design  -define SYNTHESIS  -merge bbox -golden -lastmod -noelab  -verilog2k ../rtl/baud_rate_gen.v ../rtl/uart_tx.v ../rtl/uart_rx.v ../rtl/apb_uart.v ../rtl/spi2apb.v ../rtl/top_spi2apb_uart.v
+// Parsing file ../rtl/../rtl/baud_rate_gen.v ...
+// Parsing file ../rtl/../rtl/uart_tx.v ...
+// Parsing file ../rtl/../rtl/uart_rx.v ...
+// Parsing file ../rtl/../rtl/apb_uart.v ...
+// Parsing file ../rtl/../rtl/spi2apb.v ...
+// Parsing file ../rtl/../rtl/top_spi2apb_uart.v ...
+0
+// Command: elaborate_design -golden -root {top_spi2apb_uart} -rootonly 
+// Warning: (RTL1.5c) Index computation might overflow the resolved expression size
+// Warning:  expression '(bit_idx + 3'd1)' on line 125 at column 62 in file '../rtl/../rtl/uart_tx.v'
+// Golden root module is set to 'top_spi2apb_uart'
+// Warning: (RTL1.2) Variable/signal is assigned by multiple non-blocking assignments (occurrence:16)
+// Warning: (RTL1.5b) Potential loss of RHS msb or carry-out bit (occurrence:15)
+// Warning: (RTL1.5c) Index computation might overflow the resolved expression size (occurrence:1)
+// Note: (RTL1.9h) Parameter declaration with no type or range specification (occurrence:16)
+// Note: (RTL5.5a) Default case item with non-X assignment(s) (occurrence:6)
+// Note: (RTL5.7) Default case item with inconsistent assignment(s). (occurrence:4)
+// Note: (VLG9.2) The `define macro is used (occurrence:1)
+// Warning: (DIR6.1) Ignored compiler directive is detected (occurrence:6)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:30)
+0
+// Command: read_design -verilog95   -revised -lastmod -noelab fv/top_spi2apb_uart/fv_map.v.gz
+// Parsing file fv/top_spi2apb_uart/fv_map.v.gz ...
+0
+// Command: elaborate_design -revised -root {top_spi2apb_uart}
+// Revised root module is set to 'top_spi2apb_uart'
+// Warning: (RTL14) Signal has input but it has no output (occurrence:214)
+// Warning: (HRC3.10a) An input port is declared, but it is not completely used in the module (occurrence:12)
+0
+// Command: uniquify -all -nolib -golden
+Uniquified 0 module(s)
+0
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         6               1
+Library-cells        176            1111
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              24                   24
+--------------------------------------------
+AND        *       865                 1242
+BUF        *         4                    3
+DFF        *       260                  214
+INV        *       398                 3248
+MUX        *       771                    0
+NAND       *         2                    0
+NOR        *        38                    0
+OR         *       290                  552
+WIRE       *        56                    0
+XNOR       *        25                    0
+XOR        *        57                    0
+------ word-level --------------------------
+ADD        *         9                    0
+EQ         *         2                    0
+GE         *         2                    0
+LT         *         3                    0
+NE         *         1                    0
+SUBTRACT   *         2                    0
+WMUX       *       106                    0
+WSEL       *        51                    0
+--------------------------------------------
+Total             2766                 5259
+
+0
+// Command: report_black_box
+0
+// Command: set_flatten_model -seq_constant
+0
+// Command: set_flatten_model -seq_constant_x_to 0
+0
+// Command: set_flatten_model -nodff_to_dlat_zero
+0
+// Command: set_flatten_model -nodff_to_dlat_feedback
+0
+// Command: set_flatten_model -hier_seq_merge
+0
+// Command: set_flatten_model -balanced_modeling
+0
+// Command: set lec_version_required "20.10100"
+20.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              check_verification_information
+//          }
+// Command: check_verification_information
+Checking Sequential constant...
+Checking Sequential merge...
+Checking Synthesis equation...
+================================================================================
+Implementation Information Check Summary: 
+--------------------------------------------------------------------------------
+Total Sequential Constants:     8
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+--------------------------------------------------------------------------------
+Total Sequential Merges:        3
+  Name Collision:               0
+  Name Ambiguous:               0
+  Name not Found:               0
+  Merge Target:
+    Name Ambiguous:             0
+    Name not Found:             0
+--------------------------------------------------------------------------------
+Total Synthesis Equations:      0
+  Module not Found:             0
+  Equation Conflict:            0
+  Equation Syntax Error:        0
+No Equation Modules:            0
+================================================================================
+0
+CPU time     : 3.48    seconds
+Elapse time  : 15      seconds
+Memory usage : 111.53  M bytes
+// Command: set_analyze_option -auto -report_map
+0
+// Command: write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage \
+//          -replace -balanced_extraction -input_output_pin_equivalence \
+//          -prepend_string "report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath $DATAPATH_SOLVER_OPTION -verbose"
+// The following settings are used for hierarchical dofile generation:
+// Modeling Options:
+    Auto setup disabled
+    GATED_Clock modeling enabled
+// Mapping Method:
+    Name Only
+--------------------------------------------------------------------------------
+// Flattening Golden and Revised designs ...
+--------------------------------------------------------------------------------
+// Read in 3 merge group(s) from verification information.
+// Processing Golden ...
+// Modeling Golden ...
+// (F21) Merged 3 DFF/DLAT(s) due to added instance equivalences (flatten)
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 428 out of 474 DFF/DLATs
+// Collected 8 sequential constant(s) via setup info for Golden
+// (F18) Converted 8 DFF/DLAT(s) in (G) to ZERO/ONE
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 303
+// Revised key points = 257
+// Warning: Automatic key point mapping is skipped
+// Command: MAP KEy Points
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 2 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       43        43      
+================================================================================
+CPU time     : 3.78    seconds
+Elapse time  : 15      seconds
+Memory usage : 120.06  M bytes
+--------------------------------------------------------------------------------
+// Starting hierarchical dofile generation ...
+--------------------------------------------------------------------------------
+// Total Matching Module Instance Pairs =  1
+// Module Instantiation Ratio in Golden = 1.00
+// Module Instantiation Ratio in Revised = 1.00
+// Gathering Instance Boundary Information ...
+// Extracting Constraints in Golden ...
+// Extracting Constraints in Revised ...
+// Extracting logic-cone properties of pins ...
+// Balancing Constraints ...
+// boundary_change values use the revised names to match.
+// Resolving Constraints ...
+// Writing hierarchical dofile ...
+# The following Golden modules are not written because of non-matching
+# instance names in Revised:
+# uart_tx (Instance: u_apb_uart/u_tx) (G)
+# apb_uart (Instance: u_apb_uart) (G)
+# baud_rate_gen (Instance: u_apb_uart/u_baud) (G)
+# uart_rx (Instance: u_apb_uart/u_rx) (G)
+# spi2apb (Instance: u_spi2apb) (G)
+1 module pairs are written for hierarchical comparison
+// Command: report mapped point -summary -method
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 2 key point groups
+================================================================================
+Mapping method    PI     PO     DFF    Total 
+--------------------------------------------------------------------------------
+Name              19     24     214    257   
+================================================================================
+// Command: report unmapped point -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       43        43      
+================================================================================
+0
+// Command: run_hier_compare hier_tmp2.lec.do -dynamic_hierarchy
+// Command: vpxmode
+// Command: delete set_seq_merge
+// Command: set_seq_merge /u_spi2apb_apb_state_reg[1]  /u_spi2apb_penable_reg -Golden
+// Command: set_seq_merge /u_spi2apb_pstrb_reg[0]  /u_spi2apb_pstrb_reg[1] -Golden
+// Command: set_seq_merge /u_spi2apb_pstrb_reg[0]  /u_spi2apb_pwrite_reg -Golden
+// Command: tclmode
+// Running Module top_spi2apb_uart and top_spi2apb_uart
+// Command: set_root_module top_spi2apb_uart -Golden
+// Warning: Golden root module is already at 'top_spi2apb_uart'
+0
+// Command: set_root_module top_spi2apb_uart -Revised
+// Warning: Revised root module is already at 'top_spi2apb_uart'
+0
+// Command: set_module_property -instance / -Golden
+0
+// Command: set_module_property -instance / -Revised
+0
+// Command: report_black_box -NOHidden
+0
+// Applying constraints to module boundaries ...
+// 17 Golden and 17 Revised pins constrained to constant value
+// 12 Golden and 12 Revised pins marked as unreachable
+// Command: set_system_mode lec
+// Processing Golden ...
+// Modeling Golden ...
+// (F21) Merged 3 DFF/DLAT(s) due to added instance equivalences (flatten)
+// Processing Revised ...
+// Modeling Revised ...
+// Balanced modeling mapped 428 out of 474 DFF/DLATs
+// Collected 8 sequential constant(s) via setup info for Golden
+// (F18) Converted 8 DFF/DLAT(s) in (G) to ZERO/ONE
+CPU time     : 3.96    seconds
+Elapse time  : 15      seconds
+Memory usage : 129.86  M bytes
+// Warning: Golden and Revised have different numbers of key points:
+// Golden  key points = 303
+// Revised key points = 257
+// Mapping key points ...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 2 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       43        43      
+================================================================================
+// Running automatic setup...
+================================================================================
+Mapped points: SYSTEM class
+--------------------------------------------------------------------------------
+Mapped points     PI     PO     DFF       Total   
+--------------------------------------------------------------------------------
+Golden            19     24     214       257     
+--------------------------------------------------------------------------------
+Revised           19     24     214       257     
+================================================================================
+// Note: A key point group is counted as one key point
+// Golden has 2 key point groups
+Unmapped points:
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       43        43      
+================================================================================
+// Automatic setup finished.
+0
+CPU time     : 4.14    seconds
+Elapse time  : 15      seconds
+Memory usage : 129.96  M bytes
+// Command: report_design_data
+============================================
+Summary           Golden         Revised
+============================================
+Design-modules         6               1
+Library-cells        176            1111
+============================================
+Primitives      Golden              Revised
+============================================
+INPUT               19                   19
+OUTPUT              24                   24
+--------------------------------------------
+AND        *       865                 1242
+BUF        *         4                    3
+DFF        *       260                  214
+INV        *       398                 3248
+MUX        *       771                    0
+NAND       *         2                    0
+NOR        *        38                    0
+OR         *       290                  552
+WIRE       *        56                    0
+XNOR       *        25                    0
+XOR        *        57                    0
+------ word-level --------------------------
+ADD        *         9                    0
+EQ         *         2                    0
+GE         *         2                    0
+LT         *         3                    0
+NE         *         1                    0
+SUBTRACT   *         2                    0
+WMUX       *       106                    0
+WSEL       *        51                    0
+--------------------------------------------
+Total             2766                 5259
+
+// Command: report_unmapped_points -summary
+================================================================================
+Golden:
+--------------------------------------------------------------------------------
+Unmapped points   DFF       Total   
+--------------------------------------------------------------------------------
+Unreachable       43        43      
+================================================================================
+// Command: report_unmapped_points -notmapped
+
+0 unmapped points reported
+// Command: analyze_datapath -module -verbose
+// Note: Multithreaded module datapath analysis (MDP) is enabled
+// Warning: No eligible datapath module in the design. Skip ...
+// Command: analyze_datapath -flowgraph -verbose
+0
+// Command: add_compared_points -all
+// 238 compared points added to compare list
+0
+// Command: compare -noneq_stop 1  -threads 1,4
+// Compare will stop on the 1st non-equivalent point
+================================================================================
+Compared points      PO     DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           24     214       238     
+================================================================================
+Compare results of instance/output/pin equivalences and/or sequential merge      
+================================================================================
+Compared points      DFF       Total   
+--------------------------------------------------------------------------------
+Equivalent           3         3       
+================================================================================
+CPU time     : 5.21    seconds
+Elapse time  : 19      seconds
+Memory usage : 131.89  M bytes
+// Command: analyze abort -compare
+There is no abort/specified point to be analyzed.
+// Command: save_hier_compare_result
+0
+// Command: set_system_mode setup
+0
+// Command: usage
+CPU time     : 5.25    seconds
+Memory usage : 132.01  M bytes
+0
+Processed 1 out of 1 module pairs	EQ: 1	NEQ: 0	ABORT: 0
+
+================================================================================
+Module Comparison Results
+--------------------------------------------------------------------------------
+Equivalent                     1
+--------------------------------------------------------------------------------
+Total                          1/1
+--------------------------------------------------------------------------------
+Hierarchical compare : Equivalent 
+================================================================================
+0
+// Command: report_hier_compare_result -dynamicflattened
+0
+// Command: report_verification -hier -verbose
+================================================================================
+                            Verification Report
+--------------------------------------------------------------------------------
+Category                                                                  Count
+--------------------------------------------------------------------------------
+1. Non-standard modeling options used:                                      1
+     Tri-stated output:                                        checked
+     Revised X signals set to E:                               yes
+     Floating signals tied to Z:                               no *
+     Command "add clock" for clock-gating:                     not used
+--------------------------------------------------------------------------------
+2. Incomplete verification:                                                 0
+     All primary outputs are mapped:                           yes
+     Not-mapped DFF/DLAT is detected:                          no
+     All mapped points are added as compare points:            yes
+     All compared points are compared:                         yes
+     User added black box:                                     no
+     Black box mapped with different module name:              no
+     Empty module is not black boxed:                          no
+     Command "add ignore outputs" used:                        no
+     Always false constraints detected:                        no
+--------------------------------------------------------------------------------
+3. User modification to design:                                             0
+     Change gate type:                                         no
+     Change wire:                                              no
+     Primary input added by user:                              no
+--------------------------------------------------------------------------------
+4. Conformal Constraint Designer clock domain crossing checks recommended:  0
+     Multiple clocks in the design:                            no
+--------------------------------------------------------------------------------
+5. Design ambiguity:                                                        0
+     Duplicate module definition:                              no
+     Black box due to undefined cells:                         no
+     Golden design has abnormal ratio of unreachable gates:    no
+     Ratio of golden unreachable gates:                        6%
+     Revised design has abnormal ratio of unreachable gates:   no
+     Ratio of revised unreachable gates:                       2%
+     All primary input bus ordering is consistent:             yes
+     All primary output bus ordering is consistent:            yes
+     DFF/DLAT not compared due to disabled clock port(s):        0
+     Always X compared point is detected:                      not checked
+--------------------------------------------------------------------------------
+6. Compare Results:                                                        PASS
+     Number of EQ compare points:                              241
+     Number of NON-EQ compare points:                          0
+     Number of Aborted compare points:                         0
+     Number of Uncompared compare points :                     0
+================================================================================
+pass
+// Command: set_system_mode lec
+0
+// Command: write_compared_points noneq.compared_points.top_spi2apb_uart.rtl.fv_map.tcl -class noneq -tclmode -replace
+0
+// Command: set lec_version_required "21.10100"
+21.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              analyze_nonequivalent -source_diagnosis
+//              report_nonequivalent_analysis > noneq.source_diag.top_spi2apb_uart.rtl.fv_map.rpt
+//          }
+// Command: analyze_nonequivalent -source_diagnosis
+// Warning: Non-equivalent points do not exist.
+// Command: report_nonequivalent_analysis > noneq.source_diag.top_spi2apb_uart.rtl.fv_map.rpt
+0
+// Command: report_test_vector -noneq > noneq.test_vector.top_spi2apb_uart.rtl.fv_map.rpt
+0
+// Command: set_system_mode setup
+0
+// Command: write_verification_information
+// Verification information is written to rtl_fv_map_db.
+0
+// Command: report_verification_information
+// Generating reports on verification information at /home/viethung_k67/Desktop/uart2/synthesis/rtl_fv_map_db...
+LEC run scores:
+================================================================================
+Step                Score     Range          
+--------------------------------------------------------------------------------
+result_status       10        10             
+runtime             10        10             
+mapping             10        10             
+sequential_constant 10        10             
+sequential_merge    10        10             
+sequential_phase    10        10             
+datapath_analysis   5         10             
+combinational_loop  5         10             
+mismatch_detection  5         10             
+overall             75        90             
+================================================================================
+LEC results versus attributes:
+================================================================================
+Attribute           Total     Inconsistency  Combined Table                
+--------------------------------------------------------------------------------
+sequential_constant 8         0              sequential_constant.json      
+sequential_merge    3         0              sequential_merge.json         
+sequential_phase    214       0              sequential_phase.json         
+================================================================================
+The tables can be viewed directly using web interface.
+// Done with reporting verification information.
+0
+// Command: set lec_version_required "18.20330"
+18.20330
+// Command: if {$lec_version >= $lec_version_required} {
+//              report_implementation_information
+//          }
+// Command: report_implementation_information
+// Reporting implementation information...
+// Information summary:
+================================================================================
+        Information Category     Total      Used    Unused  Rejected     Abort
+--------------------------------------------------------------------------------
+   Sequential instance phase       214       214         0         0         0
+               Phase mapping         0         0         0         0         0
+         Sequential constant         8         8         0         0         0
+            Sequential merge         3         3         0         0         0
+      Sequential unreachable        35        35         0         0         0
+      Sequential duplication         0         0         0         0         0
+       Boundary optimization         0         0         0         0         0
+          Synthesis equation         0         0         0         0         0
+  Combinational loop breaker         0         0         0         0         0
+================================================================================
+0
+// Command: set_system_mode lec
+0
+// Command: puts "No of compare points = [get_compare_points -count]"
+// Command: get_compare_points -count
+No of compare points = 241
+// Command: puts "No of diff points    = [get_compare_points -NONequivalent -count]"
+// Command: get_compare_points -NONequivalent -count
+No of diff points    = 0
+// Command: puts "No of abort points   = [get_compare_points -abort -count]"
+// Command: get_compare_points -abort -count
+No of abort points   = 0
+// Command: puts "No of unknown points = [get_compare_points -unknown -count]"
+// Command: get_compare_points -unknown -count
+No of unknown points = 0
+// Command: if {[get_compare_points -count] == 0} {
+//              puts "---------------------------------"
+//              puts "ERROR: No compare points detected"
+//              puts "---------------------------------"
+//          }
+// Command: get_compare_points -count
+// Command: if {[get_compare_points -NONequivalent -count] > 0} {
+//              puts "------------------------------------"
+//              puts "ERROR: Different Key Points detected"
+//              puts "------------------------------------"
+//          }
+// Command: get_compare_points -NONequivalent -count
+// Command: if {[get_compare_points -abort -count] > 0} {
+//              puts "-----------------------------"
+//              puts "ERROR: Abort Points detected "
+//              puts "-----------------------------"
+//          }
+// Command: get_compare_points -abort -count
+// Command: if {[get_compare_points -unknown -count] > 0} {
+//              puts "----------------------------------"
+//              puts "ERROR: Unknown Key Points detected"
+//              puts "----------------------------------"
+//          }
+// Command: get_compare_points -unknown -count
+// Command: set lec_version_required "19.10100"
+19.10100
+// Command: if {$lec_version >= $lec_version_required} {
+//              analyze_results -logfiles $logfile
+//          }
+// Command: analyze_results -logfiles ../equivalence_checking/lec_layout.log
+// Analyzing logfile '../equivalence_checking/lec_layout.log'
+// Warning: Analyze results collects information from the log file but does not
+//          qualify the execution or completeness of the run.
+// Logfile Results
+================================================================================
+|                  Conformal Version |24.10-s400 
+|                        Root Module |top_spi2apb_uart 
+|                           CPU Time |5 sec
+|                       Elapsed Time |19 sec
+|                             Memory |132.01 MB
+|              Power Grid Comparison |N/A 
+|               Power Intent Compare |N/A 
+|           Supply Power Consistency |N/A 
+|        Retention Power Consistency |N/A 
+|             Compare Power Crossing |N/A 
+|                     LEC Comparison |PASS 
+|                 Flatten Comparison |PASS 
+|            Hierarchical Comparison |PASS 
+|                      Logfile Lines |1064 
+|                       Logfile Name |lec_layout.log 
+|              Logfile Modified Time |Tue Dec 15 00:14:49 2026 
+|         Implementation Information |fv/top_spi2apb_uart, fv/top_spi2apb_uart 
+|       Set Verification Information |/home/viethung_k67/Desktop/uart2/synthesis/fv_map_top_spi2apb_uart_layoutv_db, /home/viethung_k67/Desktop/uart2/synthesis/rtl_fv_map_db 
+|      Read Verification Information |N/A 
+|                   Analysis Elapsed |0.2 sec
+|                    Runtime / #Gate |0.0 sec
+|                Maximum Use Threads |4 
+|Matched back-to-back isolation cell |N/A 
+|            Time-consuming commands | 1. check verification information: 9s(47.37%) (execute 2 time(s))
+|                                    | 2. compare: 7s(36.84%) (execute 2 time(s))
+|                                    | 3. read library: 2s(10.53%) (execute 2 time(s))
+================================================================================
+           
+// Usage Breakdown Summary
+================================================================================
+|Command                   |  Total Elapse Time|  Total CPU Time|    Peak Memory
+--------------------------------------------------------------------------------
+|read library              |                2 s|             0 s|      101.77 MB
+|read design -golden       |                0 s|             0 s|        0.00 MB
+|read design -revised      |                0 s|             0 s|        0.00 MB
+|write hier_compare dofile |                0 s|             0 s|      120.06 MB
+|run hier_compare          |                4 s|             2 s|      132.01 MB
+================================================================================
+           
+// Critical Warnings
+================================================================================
+|Occurrence|Warning
+--------------------------------------------------------------------------------
+|2         |(RTL1.5c) Index computation might overflow the resolved expression size
+================================================================================
+           
+           
+// Flatten Comparison Summary:
+--------------------------------------------------------------------------------
+// Flatten Compare #1
+               
+// Compare result: Equivalent
+// Compare commands:
+  1. compare (line: 219)
+--------------------------------------------------------------------------------
+               
+           
+// Hierarchical Comparison Information
+--------------------------------------------------------------------------------
+// Hierarchical Run #1
+             
+// Write Dofile Command          : write_hier_compare_dofile hier_tmp2.lec.do -verbose -noexact_pin_match -constraint -usage -replace -balanced_extraction -input_output_pin_equivalence -prepend_string "report_design_data; report_unmapped_points -summary; report_unmapped_points -notmapped; analyze_datapath -module -verbose; eval analyze_datapath $DATAPATH_SOLVER_OPTION -verbose" (line: 625)
+  # module pair(s) are written for hierarchical comparison: 1
+// Run Hier_compare Command      : run_hier_compare hier_tmp2.lec.do -dynamic_hierarchy (line: 722)
+// Hierarchical Compare Result   : Equivalent
+// Smart instance selection      : Disable
+           
+// Hierarchical Comparison Statistics
+================================================================================
+|     Modules|       Total|         Max|         Min|         Avg
+--------------------------------------------------------------------------------
+|           1|           4|           4|           4|           4
+================================================================================
+  Modules: Total number of modules.
+  Total: Sum of all module runtimes(sec).
+  Max: Runtime of module with longest runtime.
+  Min: Runtime of module with shortest runtime.
+  Avg: Average runtime of all modules.
+           
+// Bottleneck Modules: 
+// Note: Report skipped due to brief overall runtime
+ 
+// Smart LEC Parallel Hierarchical Comparison Analysis
+// Note: Analysis is skipped due to brief overall runtime
+--------------------------------------------------------------------------------
+               
+// Resource usages of analysis: Cpu=0.30s Mem=102MB
+0
+// Command: vpxmode
+// Command: exit -force

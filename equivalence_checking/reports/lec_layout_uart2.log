@@ -1,0 +1,123 @@
+                          CONFORMAL (R)
+                   Version 24.10-s400 (28-Apr-2025) (64 bit executable)
+   Copyright (c) Cadence Design Systems, Inc., 1997-2024. All Rights Reserved
+
+
+This program is proprietary and confidential information belonging to
+Cadence Design Systems, Inc., and may be used and disclosed only as authorized
+in a license agreement controlling such use and disclosure.
+
+// Warning: This version is 595 days old. You can download the latest version from http://downloads.cadence.com.
+
+// Check out Conformal_Low_Power 24.1 license
+// Command: tclmode
+CPU time     : 0.19    seconds
+Elapse time  : 1       seconds
+Memory usage : 48.57   M bytes
+// Command: set_screen_display -noprogress
+0
+// Command: set_dofile_abort exit
+0
+// Command: set lec_version [regsub {(-)[A-Za-z]} $env(LEC_VERSION) ""]
+24.10400
+// Command: set wlec_analyze_dp_flowgraph true
+true
+// Command: set share_dp_analysis         false
+false
+// Command: set lec_version_required "19.10100"
+19.10100
+// Command: if {$lec_version >= $lec_version_required &&
+//              $wlec_analyze_dp_flowgraph} {
+//              set DATAPATH_SOLVER_OPTION "-flowgraph"
+//          } elseif {$share_dp_analysis} {
+//              set DATAPATH_SOLVER_OPTION "-share"
+//          } else {
+//              set DATAPATH_SOLVER_OPTION ""
+//          }
+-flowgraph
+// Command: tcl_set_command_name_echo on
+// Command: set logfile ../../equivalence_checking/reports/lec_layout_ppa.log ;# user can modify this name for succeeding runs
+../../equivalence_checking/reports/lec_layout_ppa.log
+// Command: set_log_file $logfile -replace
+// Warning: Cannot open log file '../../equivalence_checking/reports/lec_layout_ppa.log' to write.
+// Warning: Use temporary file '/tmp/verplex.log47536' for log.
+0
+// Command: usage -auto -elapse
+CPU time     : 0.20    seconds
+Elapse time  : 1       seconds
+Memory usage : 48.71   M bytes
+0
+// Command: set_mapping_method -sensitive
+0
+// Command: set_verification_information rtl_top_spi2apb_uart_layoutv_db
+// Note: Verification information rtl_top_spi2apb_uart_layoutv_db does not exist. New directory created.
+// Verification information is set to /home/viethung_k67/Desktop/uart2/synthesis/rtl_top_spi2apb_uart_layoutv_db.
+0
+// Command: set lec_version_required "18.10204"
+18.10204
+// Command: if {$lec_version >= $lec_version_required} {
+//              set_flatten_model -verification_info_strip_cdn_name_extension
+//          }
+// Command: set_flatten_model -verification_info_strip_cdn_name_extension
+0
+// Command: read_implementation_information fv/top_spi2apb_uart -revised top_spi2apb_uart_layoutv
+// Reading implementation information from fv/top_spi2apb_uart ...
+// Note: Implementation information 'top_spi2apb_uart_layoutv.fv.json' will be used
+================================================================================
+          Information Category                         Count
+--------------------------------------------------------------------------------
+     Sequential instance phase                           214
+       Sequential optimization                            46
+        Sequential duplication                             0
+         Boundary optimization                             0
+            Synthesis equation                             0
+    Combinational loop breaker                             0
+                       Mapping                             0
+================================================================================
+// Note: Read implementation information successfully.
+0
+// Command: set_parallel_option -threads 1,4 -norelease_license
+// Number of threads is set to 1,4.
+0
+// Command: set_compare_options -threads 1,4
+Set computing threads of compare to 1,4.
+0
+// Command: set env(RC_VERSION)     "21.19-s055_1"
+21.19-s055_1
+// Command: set env(CDN_SYNTH_ROOT) "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set CDN_SYNTH_ROOT      "/Cadence/GENUS211/tools.lnx86"
+/Cadence/GENUS211/tools.lnx86
+// Command: set env(CW_DIR) "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set CW_DIR      "/Cadence/GENUS211/tools.lnx86/lib/chipware"
+/Cadence/GENUS211/tools.lnx86/lib/chipware
+// Command: set lec_version_required "21.20249"
+21.20249
+// Command: if { ($lec_version < $lec_version_required) &&
+//              [file exists /Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim]} {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/old_encrypt_sim"
+//          } else {
+//              set env(CW_DIR_SIM) "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//              set CW_DIR_SIM      "/Cadence/GENUS211/tools.lnx86/lib/chipware/sim"
+//          }
+/Cadence/GENUS211/tools.lnx86/lib/chipware/sim
+// Command: set_multiplier_implementation boothrca -both
+0
+// Command: set_undefined_cell black_box -noascend -both
+0
+// Command: add_search_path ../../pdk/lib -library -both
+// Warning: Directory '../../pdk/lib' doesn't exist and is ignored
+0
+// Command: read_library -liberty -both \
+//              /home/viethung_k67/Desktop/uart2/ppa_dse/t_3.8/../../pdk/lib/sky130_ss_1.62_125_nldm.lib
+// Error: Directory /home/viethung_k67/Desktop/uart2/ppa_dse/t_3.8/../../pdk/lib of file '/home/viethung_k67/Desktop/uart2/ppa_dse/t_3.8/../../pdk/lib/sky130_ss_1.62_125_nldm.lib' does not exist.
+// Error: FIL1.2: Failed to open file
+//  Library file not found
+// Error: Read library failed
+1
+    while executing
+"read_library -liberty -both     /home/viethung_k67/Desktop/uart2/ppa_dse/t_3.8/../../pdk/lib/sky130_ss_1.62_125_nldm.lib"
+// 'dofile /home/viethung_k67/Desktop/uart2/synthesis/../equivalence_checking/lec_layout_ppa.do' is aborted at line 79
+// Warning: Error exit from dofile '../equivalence_checking/lec_layout_ppa.do' due to 'set dofile abort exit' command

@@ -1,0 +1,10 @@
+top_spi2apb_uart 1000
+data_integrity
+1 1 2 Dec 15 17:16:16 2026
+Rule File Pathname: sky130_data_integrity.v002.pvl
+"Data integrity has been run, check log file for errors / warnings"
+p 1 4
+0 149930
+0 390
+154560 390
+154560 149930

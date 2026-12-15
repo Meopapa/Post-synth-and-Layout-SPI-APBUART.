@@ -1,0 +1,817 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Dec 15, 2026 at 17:10:34 +07
+xrun
+	-64bit
+	-clean
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_gls
+	-define VCD_FILE="gls_layout_sdf_min.vcd"
+	-l xrun_gls_layout_sdf_min.log
+	-define USE_SDF
+	-define SDF_FILE="../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf"
+	-define SDF_MTM="MINIMUM"
+	-mindelays
+	-sdf_verbose
+	-negdelay
+	-define NO_VCD
+	../pdk/verilog/sky130_scl_9T.v
+	../physical_design/outputs/top_spi2apb_uart_layout.v
+	./tb_gls.v
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: ../pdk/verilog/sky130_scl_9T.v
+	module worklib.ADDFX1:v
+		errors: 0, warnings: 0
+	module worklib.ADDHX1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X1:v
+		errors: 0, warnings: 0
+	module worklib.AND2X2:v
+		errors: 0, warnings: 0
+	module worklib.AND3X1:v
+		errors: 0, warnings: 0
+	module worklib.AND3X2:v
+		errors: 0, warnings: 0
+	module worklib.AND4X1:v
+		errors: 0, warnings: 0
+	module worklib.AND4X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI211X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI21X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI221X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI222X2:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X1:v
+		errors: 0, warnings: 0
+	module worklib.AOI22X2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX16:v
+		errors: 0, warnings: 0
+	module worklib.BUFX2:v
+		errors: 0, warnings: 0
+	module worklib.BUFX4:v
+		errors: 0, warnings: 0
+	module worklib.BUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX1:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX2:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX4:v
+		errors: 0, warnings: 0
+	module worklib.CLKINVX8:v
+		errors: 0, warnings: 0
+	module worklib.CLKMX2X2:v
+		errors: 0, warnings: 0
+	module worklib.CLKXOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.DFFX1:v
+		errors: 0, warnings: 0
+	module worklib.DFFX4:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X1:v
+		errors: 0, warnings: 0
+	module worklib.DLY1X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY2X4:v
+		errors: 0, warnings: 0
+	module worklib.DLY4X4:v
+		errors: 0, warnings: 0
+	module worklib.ICGX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX1:v
+		errors: 0, warnings: 0
+	module worklib.INVX16:v
+		errors: 0, warnings: 0
+	module worklib.INVX2:v
+		errors: 0, warnings: 0
+	module worklib.INVX4:v
+		errors: 0, warnings: 0
+	module worklib.INVX8:v
+		errors: 0, warnings: 0
+	module worklib.MX2X1:v
+		errors: 0, warnings: 0
+	module worklib.MX2X4:v
+		errors: 0, warnings: 0
+	module worklib.MX4X1:v
+		errors: 0, warnings: 0
+	module worklib.MX4X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND2X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND3X4:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X1:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X2:v
+		errors: 0, warnings: 0
+	module worklib.NAND4X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR3X4:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X1:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X2:v
+		errors: 0, warnings: 0
+	module worklib.NOR4X4:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI211X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI21X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI221X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI222X2:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X1:v
+		errors: 0, warnings: 0
+	module worklib.OAI22X2:v
+		errors: 0, warnings: 0
+	module worklib.OR2X1:v
+		errors: 0, warnings: 0
+	module worklib.OR2X2:v
+		errors: 0, warnings: 0
+	module worklib.OR3X1:v
+		errors: 0, warnings: 0
+	module worklib.OR3X2:v
+		errors: 0, warnings: 0
+	module worklib.OR4X1:v
+		errors: 0, warnings: 0
+	module worklib.OR4X2:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSRX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFSX4:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX1:v
+		errors: 0, warnings: 0
+	module worklib.SDFFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX1:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX4:v
+		errors: 0, warnings: 0
+	module worklib.TBUFX8:v
+		errors: 0, warnings: 0
+	module worklib.TIEHI:v
+		errors: 0, warnings: 0
+	module worklib.TIELO:v
+		errors: 0, warnings: 0
+	module worklib.TLATSRX1:v
+		errors: 0, warnings: 0
+	module worklib.TLATX1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XNOR2X4:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X1:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X2:v
+		errors: 0, warnings: 0
+	module worklib.XOR2X4:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_err:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_dff_sr_1:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_r:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_s:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_0:v
+		errors: 0, warnings: 0
+	primitive worklib.altos_latch_sr_1:v
+		errors: 0, warnings: 0
+file: ../physical_design/outputs/top_spi2apb_uart_layout.v
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_1:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_2:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_4:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_5:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_7:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_8:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_9:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_10:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_11:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_12:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_13:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_14:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_15:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_16:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_17:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_18:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_19:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_20:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_21:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_22:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_23:v
+		errors: 0, warnings: 0
+	module worklib.RC_CG_MOD_AUTO_top_spi2apb_uart_3:v
+		errors: 0, warnings: 0
+	module worklib.top_spi2apb_uart:v
+		errors: 0, warnings: 0
+file: ./tb_gls.v
+	module worklib.tb_gls:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+   RC_CG_MOD_AUTO_top_spi2apb_uart RC_CG_HIER_INST1 (.ck_in_clone1(CTS_63),
+                                                  |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2267|50): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,13): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_1 RC_CG_HIER_INST2 (.ck_in(CTS_63),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2271|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,44): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_2 RC_CG_HIER_INST3 (.enable(n_865),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2275|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,71): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_4 RC_CG_HIER_INST5 (.enable(n_863),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2278|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,106): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_5 RC_CG_HIER_INST6 (.enable(n_862),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2281|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,132): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_7 RC_CG_HIER_INST8 (.enable(n_861),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2284|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,158): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_8 RC_CG_HIER_INST9 (.enable(n_860),
+                                                    |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2287|52): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,184): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_9 RC_CG_HIER_INST10 (.enable(n_859),
+                                                     |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2290|53): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,210): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_10 RC_CG_HIER_INST11 (.enable(n_858),
+                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2293|54): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,236): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_11 u_apb_uart_u_baud_RC_CG_HIER_INST12 (.enable(u_apb_uart_u_baud_n_160),
+                                                                        |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2296|72): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,262): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_12 u_apb_uart_u_baud_RC_CG_HIER_INST13 (.ck_in(CTS_8),
+                                                                        |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2299|72): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,289): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_13 u_apb_uart_u_rx_RC_CG_HIER_INST14 (.enable(u_apb_uart_u_rx_n_2183),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2302|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,317): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_14 u_apb_uart_u_rx_RC_CG_HIER_INST15 (.enable(u_apb_uart_u_rx_n_2185),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2305|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,343): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_15 u_apb_uart_u_rx_RC_CG_HIER_INST16 (.enable(u_apb_uart_u_rx_n_2188),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2308|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,369): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_16 u_apb_uart_u_rx_RC_CG_HIER_INST17 (.enable(u_apb_uart_u_rx_n_2191),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2311|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,395): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_17 u_apb_uart_u_rx_RC_CG_HIER_INST18 (.enable(u_apb_uart_u_rx_n_2194),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2314|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,421): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_18 u_apb_uart_u_rx_RC_CG_HIER_INST19 (.enable(u_apb_uart_u_rx_n_2197),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2317|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,447): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_19 u_apb_uart_u_rx_RC_CG_HIER_INST20 (.enable(u_apb_uart_u_rx_n_2200),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2320|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,473): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_20 u_apb_uart_u_tx_RC_CG_HIER_INST21 (.enable(u_apb_uart_u_tx_n_1166),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2323|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,499): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_21 u_apb_uart_u_tx_RC_CG_HIER_INST22 (.enable(u_apb_uart_u_tx_n_1168),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2326|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,534): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_22 u_apb_uart_u_tx_RC_CG_HIER_INST23 (.enable(u_apb_uart_u_tx_n_1171),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2329|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,560): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_23 u_apb_uart_u_tx_RC_CG_HIER_INST24 (.enable(u_apb_uart_u_tx_n_1174),
+                                                                      |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2332|70): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,586): test
+
+   RC_CG_MOD_AUTO_top_spi2apb_uart_3 RC_CG_DECLONE_HIER_INST (.CTS_53(CTS_53),
+                                                           |
+xmelab: *W,CUVWSI (../physical_design/outputs/top_spi2apb_uart_layout.v,2335|59): 1 input port was not connected:
+xmelab: (../physical_design/outputs/top_spi2apb_uart_layout.v,613): test
+
+	Top level design units:
+		tb_gls
+	Reading SDF file from location "../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf"
+	Compiled SDF file "top_spi2apb_uart_layout_ff.sdf.X" older than source SDF file "../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf".
+	Recompiling.
+	Writing compiled SDF file to "top_spi2apb_uart_layout_ff.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     top_spi2apb_uart_layout_ff.sdf.X
+		Log file:              sdf_annotate.log
+		Backannotation scope:  tb_gls.dut
+		Configuration file:    
+		MTM control:           MINIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\rst_sync_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5583>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\rst_sync_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5613>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.028)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[0]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5657>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[0]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5659>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5694>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5724>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.028)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[3]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5768>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[3]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5770>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.022)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[0]  of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5805>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5835>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.022)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[2]  of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5865>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.024)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[3]  of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5895>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5925>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5955>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 5985>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6015>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[8]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6045>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[9]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6075>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[10]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6105>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_baud_div_int_reg[11]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6135>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.131)) of instance tb_gls.dut.\u_apb_uart_cfg_data_bits_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6165>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.131)) of instance tb_gls.dut.\u_apb_uart_cfg_data_bits_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6195>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.u_apb_uart_cfg_parity_en_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6225>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.u_apb_uart_cfg_parity_type_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6255>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.u_apb_uart_cfg_rx_dis_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6285>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.u_apb_uart_cfg_stop_bits_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6315>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.u_apb_uart_cfg_tx_dis_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6345>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_ier_err_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6375>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.u_apb_uart_ier_rx_done_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6405>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_ier_tx_done_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6435>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_irq_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6465>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6495>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6525>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6555>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6585>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6615>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6645>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6675>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_apb_uart_tx_data_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6705>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6735>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.u_apb_uart_u_baud_tick_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6765>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_frame_err_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6795>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_parity_err_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6825>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.044)) of instance tb_gls.dut.u_apb_uart_u_rx_rst_hold_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6869>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.u_apb_uart_u_rx_rst_hold_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6871>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6906>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6936>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6966>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 6996>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7026>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7056>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7086>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_rx_rx_data_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7116>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.044)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_meta_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7160>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_meta_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7162>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.03)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_sync_reg of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7197>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.024)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_meta_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7241>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_meta_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7243>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.024)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_sync_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7292>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.u_apb_uart_u_tx_cts_sync_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7294>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_tx_par_bit_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7329>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7359>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7389>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7419>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7449>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7479>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7509>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7539>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_tx_shift_reg_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7569>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7599>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7629>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7659>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7689>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7719>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7749>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7779>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_cmd_reg_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7809>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.024)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[0]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7853>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[0]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7855>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.024)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[1]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7904>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[1]  of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7906>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.147)) of instance tb_gls.dut.\u_spi2apb_mosi_sync_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7941>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.147)) of instance tb_gls.dut.\u_spi2apb_mosi_sync_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 7971>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8001>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8031>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8061>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_paddr_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8091>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.u_spi2apb_psel_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8121>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_pstrb_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8151>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8181>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8211>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8241>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8271>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8301>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8331>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8361>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8391>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[8]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8421>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[9]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8451>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[10]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8481>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[11]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8511>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.143)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[12]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8541>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[13]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8571>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[14]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8601>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_spi2apb_pwdata_reg[15]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8631>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8661>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8691>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8721>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8751>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8781>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8811>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8841>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8871>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[8]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8901>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[9]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8931>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[10]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8961>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[11]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 8991>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[12]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9021>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[13]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9051>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[14]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9081>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[15]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9111>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[16]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9141>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[17]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9171>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[18]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9201>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[19]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9231>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[20]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9261>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[21]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9291>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[22]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9321>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[23]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9351>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[24]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9381>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[25]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9411>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[26]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9441>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.146)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[27]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9471>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[28]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9501>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[29]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9531>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[30]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9561>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.146)) of instance tb_gls.dut.\u_spi2apb_rdata_shift_reg[31]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9591>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.147)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9621>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.147)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9651>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.147)) of instance tb_gls.dut.\u_spi2apb_sclk_sync_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9681>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9711>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9741>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.142)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9771>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9801>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9831>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9861>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9891>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9921>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[8]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9951>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[9]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 9981>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[10]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 10011>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[11]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 10041>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[12]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 10071>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[13]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 10101>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.138)) of instance tb_gls.dut.\u_spi2apb_wdata_shift_reg[14]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 10131>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_soft_rst_cnt_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16441>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.\u_apb_uart_soft_rst_cnt_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16471>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16501>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.128)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16531>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.128)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16561>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.128)) of instance tb_gls.dut.\u_apb_uart_u_baud_acc_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16591>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.132)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16621>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16651>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16681>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16711>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16741>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16771>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16801>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16831>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[8]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16861>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[9]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16891>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[10]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16921>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[11]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16951>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.135)) of instance tb_gls.dut.\u_apb_uart_u_baud_cnt_reg[12]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 16981>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17011>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17041>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.\u_apb_uart_u_rx_bit_idx_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17071>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_frame_err_detected_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17101>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.139)) of instance tb_gls.dut.u_apb_uart_u_rx_overrun_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17131>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_par_calc_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17161>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_par_err_detected_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17191>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_busy_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17221>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_done_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17251>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.022)) of instance tb_gls.dut.u_apb_uart_u_rx_rx_idle_seen_reg of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17281>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17311>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17341>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17371>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17401>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17431>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17461>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[6]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17491>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.134)) of instance tb_gls.dut.\u_apb_uart_u_rx_shreg_reg[7]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17521>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.121)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[0]  of module DFFRX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17551>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.121)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[1]  of module DFFRX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17581>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_rx_state_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17611>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17641>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.12)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[1]  of module DFFRX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17671>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17701>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_rx_tick_cnt_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17731>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17761>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17791>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.\u_apb_uart_u_tx_bit_idx_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17821>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.131)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17851>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.131)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17881>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.131)) of instance tb_gls.dut.\u_apb_uart_u_tx_state_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17911>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17941>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 17971>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18001>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.133)) of instance tb_gls.dut.\u_apb_uart_u_tx_tick_cnt_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18031>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D (posedge CK)) (0.025)) of instance tb_gls.dut.u_apb_uart_u_tx_tx_done_reg of module DFFSX4 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18061>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (COND adacond_NOT_D_AND_RN (posedge CK)) (0.026)) of instance tb_gls.dut.u_apb_uart_u_tx_tx_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18105>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D_AND_SN (posedge CK)) (0)) of instance tb_gls.dut.u_apb_uart_u_tx_tx_reg of module DFFSRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18107>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.13)) of instance tb_gls.dut.u_spi2apb_apb_err_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18142>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_apb_state_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18172>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.137)) of instance tb_gls.dut.\u_spi2apb_apb_state_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18202>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.14)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[0]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18232>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.107)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[1]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18262>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.14)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[2]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18292>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.107)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[3]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18322>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.14)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[4]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18352>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.14)) of instance tb_gls.dut.\u_spi2apb_bit_cnt_reg[5]  of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18382>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.113)) of instance tb_gls.dut.u_spi2apb_cmd_err_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18412>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.136)) of instance tb_gls.dut.u_spi2apb_miso_reg_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18442>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (COND adacond_D (posedge CK)) (0.129)) of instance tb_gls.dut.u_spi2apb_penable_reg of module DFFRX1 <../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf, line 18472>.
+	Annotation completed with 0 Errors and 224 Warnings
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[0] .
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.\u_apb_uart_baud_div_frac_reg[3] .
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.u_apb_uart_u_tx_cts_meta_reg.
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.u_apb_uart_u_tx_cts_sync_reg.
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[0] .
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.\u_spi2apb_cs_n_sync_reg[1] .
+xmelab: *W,NTCNNC: Non-convergence of negative timing check values in instance tb_gls.dut.u_apb_uart_u_tx_tx_reg.
+	SDF statistics: 
+		 No. of Pathdelays = 6247    	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (6247/6247) 
+		 No. of Tchecks    = 1619    	 No. of Disabled Tchecks    = 0        Annotated = 86.16% (1395.00/1619) 
+
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+
+		Path Delays 	          6247	             0	              6247	                100.00
+
+		$hold       	           224	             0	                 0	                  0.00
+
+		$width      	           677	             0	               677	                100.00
+
+		$recovery   	           224	             0	               224	                100.00
+
+		$setuphold  	           494	             0	            494.00	                100.00
+		      $setup	           494	             0	               494	                100.00
+		       $hold	           494	             0	               494	                100.00
+
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.OAI221X1:v <0x68d76984>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x1078e47a>
+			streams:   0, words:     0
+		worklib.OAI211X1:v <0x059be7e2>
+			streams:   0, words:     0
+		worklib.AOI221X1:v <0x72ac8552>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x42f62020>
+			streams:   0, words:     0
+		worklib.DFFSX4:v <0x71471ed8>
+			streams:   0, words:     0
+		worklib.DFFRX4:v <0x59a927d3>
+			streams:   0, words:     0
+		worklib.OAI22X1:v <0x38d3e447>
+			streams:   0, words:     0
+		worklib.AOI211X2:v <0x13915cd5>
+			streams:   0, words:     0
+		worklib.OAI22X1:v <0x5ca9032d>
+			streams:   0, words:     0
+		worklib.AOI222X1:v <0x5db8f055>
+			streams:   0, words:     0
+		worklib.OAI221X2:v <0x0c8f2f61>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x0ccc043a>
+			streams:   0, words:     0
+		worklib.OAI211X1:v <0x38bb10a8>
+			streams:   0, words:     0
+		worklib.OAI21X1:v <0x4e760d2a>
+			streams:   0, words:     0
+		worklib.AOI222X2:v <0x51b3ab38>
+			streams:   0, words:     0
+		worklib.OAI222X1:v <0x2e54aa8b>
+			streams:   0, words:     0
+		worklib.AOI211X1:v <0x56aca684>
+			streams:   0, words:     0
+		worklib.AOI221X1:v <0x7b57fdd0>
+			streams:   0, words:     0
+		worklib.AOI222X1:v <0x174015d4>
+			streams:   0, words:     0
+		worklib.AOI21X1:v <0x1037f96e>
+			streams:   0, words:     0
+		worklib.AOI22X1:v <0x202ab022>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x15927cff>
+			streams:   0, words:     0
+		worklib.DFFSX4:v <0x1a7a3fcd>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x46c7cb16>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x7846275d>
+			streams:   0, words:     0
+		worklib.DFFSX4:v <0x1381474f>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x63406ff6>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x71bd5fdf>
+			streams:   0, words:     0
+		worklib.TLATX1:v <0x67b2af39>
+			streams:   0, words:     0
+		worklib.OAI21X1:v <0x43fab92f>
+			streams:   0, words:     0
+		worklib.OAI21X2:v <0x03f7a845>
+			streams:   0, words:     0
+		worklib.tb_gls:v <0x04f41a12>
+			streams:  20, words: 88564
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                 1,231      82
+		UDPs:                      453       7
+		Primitives:              4,680       4
+		Timing outputs:          1,421      31
+		Registers:                 285      59
+		Scalar wires:            1,977       -
+		Expanded wires:              8       1
+		Vectored wires:              1       -
+		Always blocks:               1       1
+		Initial blocks:              6       6
+		Parallel blocks:             1       1
+		Cont. assignments:           1       8
+		Pseudo assignments:          4       -
+		Timing checks:           2,113     547
+		Interconnect:            2,827      15
+		Delayed tcheck signals:    494     280
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.tb_gls:v
+Loading snapshot worklib.tb_gls:v .................... Done
+xcelium> source /Cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+[GLS] Annotating SDF file: ../physical_design/outputs/top_spi2apb_uart_layout_ff.sdf (MTM=MINIMUM)
+=== [PASS] SPI-001 ===
+=== [PASS] SPI-002 ===
+=== [PASS] SPI-003 ===
+=== [PASS] SPI-004 ===
+=== [PASS] SPI-005 ===
+=== [PASS] SPI-006 ===
+=== [PASS] SPI-007 ===
+=== [PASS] SPI-008 ===
+=== [PASS] SPI-009 ===
+=== [PASS] SPI-010 ===
+=== [PASS] SPI-011 ===
+=== [PASS] SPI-012 ===
+=== [PASS] SPI-013 ===
+=== [PASS] SPI-014 ===
+============================================================
+GLS SUMMARY (top_spi2apb_uart): PASSED=14 / 14 | ERRORS=0
+============================================================
+Simulation complete via $finish(1) at time 3212004 NS + 0
+./tb_gls.v:551         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s013: Exiting on Dec 15, 2026 at 17:10:36 +07  (total: 00:00:02)

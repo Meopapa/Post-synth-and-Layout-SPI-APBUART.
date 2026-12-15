@@ -1,0 +1,1015 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Dec 14, 2026 at 23:38:45 +07
+xrun
+	-64bit
+	-clean
+	-sv
+	-timescale 1ns/1ps
+	-access +rwc
+	-coverage all
+	-covoverwrite
+	-covworkdir cov_work_apb
+	-covtest apb_uart_full
+	-f rtl.f
+		../rtl/baud_rate_gen.v
+		../rtl/uart_tx.v
+		../rtl/uart_rx.v
+		../rtl/apb_uart.v
+	../tb/tb_testplan_full.v
+	-l xrun_testplan_full.log
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: ../rtl/baud_rate_gen.v
+	module worklib.baud_rate_gen:v
+		errors: 0, warnings: 0
+file: ../rtl/uart_tx.v
+	module worklib.uart_tx:v
+		errors: 0, warnings: 0
+file: ../rtl/uart_rx.v
+	module worklib.uart_rx:v
+		errors: 0, warnings: 0
+file: ../rtl/apb_uart.v
+	module worklib.apb_uart:v
+		errors: 0, warnings: 0
+file: ../tb/tb_testplan_full.v
+	module worklib.tb_testplan_full:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+    apb_uart dut (
+               |
+xmelab: *W,CUVWSP (../tb/tb_testplan_full.v,53|15): 3 output ports were not connected:
+xmelab: (../rtl/apb_uart.v,20): tx_done
+xmelab: (../rtl/apb_uart.v,21): rx_done
+xmelab: (../rtl/apb_uart.v,22): parity_err
+
+	Top level design units:
+		tb_testplan_full
+
+	Extracting FSMs for coverage:
+		worklib.baud_rate_gen
+		worklib.uart_tx
+			FSM extracted for state register state
+		worklib.uart_rx
+			FSM extracted for state register state
+		worklib.apb_uart
+		worklib.tb_testplan_full
+	Total FSMs extracted = 2
+	Building instance overlay tables: ................
+xmelab: *W,COVFDP: FSM description matching across instance of a module for "COVFDM" warning has been moved from elaboration to simulation dumping. To restore old matching behavior, use "set_backward_compat -COVFDM_during_elab". Also, it is recommended to use set_parameterized_module_coverage CCF command to avoid coverage loss due to FSM description difference across instances of a module.
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+.... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.uart_rx:v <0x272692ae>
+			streams:  26, words: 26061
+		worklib.uart_tx:v <0x0d394620>
+			streams:  16, words: 16162
+		worklib.baud_rate_gen:v <0x5e19c1ba>
+			streams:   7, words:  4546
+		worklib.apb_uart:v <0x091fd730>
+			streams:  35, words: 38133
+		worklib.tb_testplan_full:v <0x1370f728>
+			streams: 165, words: 1328114
+    integer total_tests = 0;
+                      |
+xmelab: *W,COVUTA (../tb/tb_testplan_full.v,38|22): Toggle coverage is not supported for SystemVerilog integer, real array, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                   5       5
+		Registers:             1,508   1,508
+		Scalar wires:             36       -
+		Vectored wires:           16       -
+		Always blocks:             9       9
+		Initial blocks:           11      11
+		Parallel blocks:           5       5
+		Cont. assignments:        15      19
+		Pseudo assignments:       19       -
+		Process Clocks:            8       1
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: worklib.tb_testplan_full:v
+Loading snapshot worklib.tb_testplan_full:v .................... Done
+xcelium> source /Cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+==========================================================================
+       STARTING FULL TESTPLAN SIMULATION: APB-UART SPECIFICATION 1.1      
+==========================================================================
+=== [TC_START] RST-001 | Group: Reset | Prio: P0 | Name: Reset cứng: khởi động và idle ===
+=== [TC_RESULT] RST-001 : PASS : Hard reset returns all 7 registers and signals to defaults ===
+=== [TC_START] RST-002 | Group: Reset | Prio: P1 | Name: Tác động reset không đồng bộ ===
+=== [TC_RESULT] RST-002 : PASS : Asynchronous reset successfully drops IRQ immediately ===
+=== [TC_START] RST-003 | Group: Reset | Prio: P1 | Name: Reset cứng giữa TX ===
+=== [TC_RESULT] RST-003 : PASS : Reset during TX aborted frame and returned tx to idle ===
+=== [TC_START] RST-004 | Group: Reset | Prio: P1 | Name: Reset cứng khi chờ CTS ===
+=== [TC_RESULT] RST-004 : PASS : Pending TX request was successfully cancelled by reset ===
+=== [TC_START] RST-005 | Group: Reset | Prio: P1 | Name: Reset cứng giữa RX ===
+=== [TC_RESULT] RST-005 : PASS : Reset during RX aborted partial frame and cleared RX flags ===
+=== [TC_START] RST-006 | Group: Reset | Prio: P1 | Name: Reset xóa dữ liệu chờ và lỗi ===
+=== [TC_RESULT] RST-006 : PASS : Reset successfully cleared pending data, error flags and IER ===
+=== [TC_START] RST-007 | Group: Reset | Prio: P0 | Name: Soft reset tại idle ===
+=== [TC_RESULT] RST-007 : PASS : Soft reset at idle reset all registers to default in <= 2 cycles ===
+=== [TC_START] RST-008 | Group: Reset | Prio: P1 | Name: Soft reset giữa TX ===
+=== [TC_RESULT] RST-008 : PASS : Soft reset during TX successfully aborted frame without APB error ===
+=== [TC_START] RST-009 | Group: Reset | Prio: P1 | Name: Soft reset giữa RX ===
+=== [TC_RESULT] RST-009 : PASS : Soft reset during RX aborted frame without E4 error ===
+=== [TC_START] RST-010 | Group: Reset | Prio: P1 | Name: Soft reset khi WAIT_CTS ===
+=== [TC_RESULT] RST-010 : PASS : Soft reset cancelled pending WAIT_CTS request without error ===
+=== [TC_START] RST-011 | Group: Reset | Prio: P0 | Name: Soft reset ưu tiên hơn start ===
+=== [TC_RESULT] RST-011 : PASS : Soft reset took priority over start bit as required ===
+=== [TC_START] RST-012 | Group: Reset | Prio: P1 | Name: Strobe của lệnh reset mềm ===
+=== [TC_RESULT] RST-012 : PASS : Soft reset respects byte strobe masking correctly ===
+=== [TC_START] RST-013 | Group: Reset | Prio: P1 | Name: Deadline soft reset và phục hồi APB ===
+=== [TC_RESULT] RST-013 : PASS : Soft reset deadline satisfied within <= 2 clock cycles ===
+=== [TC_START] APB-001 | Group: APB | Prio: P0 | Name: PREADY cố định và lỗi chỉ trong ACCESS ===
+=== [TC_RESULT] APB-001 : PASS : PREADY is fixed 1 and PSLVERR is 0 in reset/idle ===
+=== [TC_START] APB-002 | Group: APB | Prio: P0 | Name: Ghi chỉ tác dụng tại commit ===
+=== [TC_RESULT] APB-002 : PASS : Write only commits on ACCESS phase (PENABLE=1) ===
+=== [TC_START] APB-003 | Group: APB | Prio: P1 | Name: Read-clear chỉ ở ACCESS ===
+=== [TC_RESULT] APB-003 : PASS : Read-clear does not occur until ACCESS commit ===
+=== [TC_START] APB-004 | Group: APB | Prio: P1 | Name: Không tác dụng khi không chọn ===
+=== [TC_RESULT] APB-004 : PASS : No action taken when PSEL=0 ===
+=== [TC_START] APB-005 | Group: APB | Prio: P0 | Name: Đọc toàn bộ map sau reset ===
+=== [TC_RESULT] APB-005 : PASS : All 7 registers read correctly after reset ===
+=== [TC_START] APB-006 | Group: APB | Prio: P1 | Name: Back-to-back không chu kỳ idle ===
+=== [TC_RESULT] APB-006 : PASS : Back-to-back APB transfers completed successfully ===
+=== [TC_START] APB-007 | Group: APB | Prio: P1 | Name: Đọc register khi UART bận ===
+=== [TC_RESULT] APB-007 : PASS : Reading registers while UART is busy returns no error ===
+=== [TC_START] APB-008 | Group: APB | Prio: P0 | Name: E1 địa chỉ ngoài map ===
+=== [TC_RESULT] APB-008 : PASS : E1 detected: PSLVERR asserted for unmapped address ===
+=== [TC_START] APB-009 | Group: APB | Prio: P0 | Name: E2 ghi register chỉ đọc ===
+=== [TC_RESULT] APB-009 : PASS : E2 detected: PSLVERR asserted when writing read-only registers ===
+=== [TC_START] APB-010 | Group: APB | Prio: P1 | Name: E3 TXDATA trong WAIT_CTS ===
+=== [TC_RESULT] APB-010 : PASS : E3 detected: PSLVERR asserted for TXDATA write in WAIT_CTS ===
+=== [TC_START] APB-011 | Group: APB | Prio: P1 | Name: E3 TXDATA giữa frame ===
+=== [TC_RESULT] APB-011 : PASS : E3 detected: PSLVERR asserted for TXDATA write during TX frame ===
+=== [TC_START] APB-012 | Group: APB | Prio: P0 | Name: E3 start khi TX bận ===
+=== [TC_RESULT] APB-012 : PASS : E3 detected: PSLVERR asserted for start when TX is busy ===
+=== [TC_START] APB-013 | Group: APB | Prio: P1 | Name: E4 CFG khi TX bận ===
+=== [TC_RESULT] APB-013 : PASS : E4 detected: PSLVERR asserted for CFG write while TX busy ===
+=== [TC_START] APB-014 | Group: APB | Prio: P1 | Name: E4 CFG khi RX bận ===
+=== [TC_RESULT] APB-014 : FAIL : E4 failed: PSLVERR not asserted for CFG write while RX busy ===
+=== [TC_START] APB-015 | Group: APB | Prio: P1 | Name: E4 BAUD khi TX bận ===
+=== [TC_RESULT] APB-015 : PASS : E4 detected: PSLVERR asserted for BAUD write while TX busy ===
+=== [TC_START] APB-016 | Group: APB | Prio: P1 | Name: E4 BAUD khi RX bận ===
+=== [TC_RESULT] APB-016 : FAIL : E4 failed: PSLVERR not asserted for BAUD write while RX busy ===
+=== [TC_START] APB-017 | Group: APB | Prio: P1 | Name: Byte không hữu ích không gây E4 ===
+=== [TC_RESULT] APB-017 : PASS : Byte lanes without useful bits do not cause error ===
+=== [TC_START] APB-018 | Group: APB | Prio: P1 | Name: Ghi cùng giá trị vẫn bị E4 ===
+=== [TC_RESULT] APB-018 : PASS : Writing identical value while busy still triggers E4 ===
+=== [TC_START] APB-019 | Group: APB | Prio: P1 | Name: RX full không đồng nghĩa RX busy ===
+=== [TC_RESULT] APB-019 : PASS : RX full with idle line does not block BAUD write ===
+=== [TC_START] APB-020 | Group: APB | Prio: P0 | Name: E5 full write div_int=0 ===
+=== [TC_RESULT] APB-020 : PASS : E5 detected: PSLVERR asserted when div_int=0 ===
+=== [TC_START] APB-021 | Group: APB | Prio: P1 | Name: E5 dựa trên byte ghép ===
+=== [TC_RESULT] APB-021 : PASS : E5 detected on composite byte write resulting in div_int=0 ===
+=== [TC_START] APB-022 | Group: APB | Prio: P1 | Name: Write lỗi không cập nhật một phần ===
+=== [TC_RESULT] APB-022 : PASS : Errored write did not partially update register ===
+=== [TC_START] APB-023 | Group: APB | Prio: P1 | Name: Strobe=0 trên writable khi rảnh ===
+=== [TC_RESULT] APB-023 : PASS : Strobe=0 on writable register when idle is clean no-op ===
+=== [TC_START] REG-001 | Group: Register | Prio: P0 | Name: TXDATA readback và byte thấp ===
+=== [TC_RESULT] REG-001 : PASS : TXDATA readback returns byte 0 with upper bytes zero ===
+=== [TC_START] REG-002 | Group: Register | Prio: P1 | Name: CFG mask và giữ byte không chọn ===
+=== [TC_RESULT] REG-002 : PASS : CFG mask correctly retains lower fields and zeros RFU ===
+=== [TC_START] REG-003 | Group: Register | Prio: P1 | Name: BAUD ghép hai byte ===
+=== [TC_RESULT] REG-003 : PASS : BAUD byte assembly combines div_int and div_frac correctly ===
+=== [TC_START] REG-004 | Group: Register | Prio: P1 | Name: IER mask và cho phép ghi khi bận ===
+=== [TC_RESULT] REG-004 : PASS : IER mask correctly restricts to [2:0] ===
+=== [TC_START] REG-005 | Group: Register | Prio: P1 | Name: RFU đọc 0 và ghi bỏ qua ===
+=== [TC_RESULT] REG-005 : PASS : RFU bits read 0 across registers ===
+=== [TC_START] REG-006 | Group: Register | Prio: P0 | Name: CTRL đọc luôn 0 ===
+=== [TC_RESULT] REG-006 : PASS : CTRL read always returns 0x00000000 ===
+=== [TC_START] REG-007 | Group: Register | Prio: P1 | Name: STAT mirror disable ===
+=== [TC_RESULT] REG-007 : PASS : STAT correctly mirrors CFG disable bits ===
+=== [TC_START] REG-008 | Group: Register | Prio: P1 | Name: RX zero extension ===
+=== [TC_RESULT] REG-008 : PASS : RX zero extension verified for N=5/6/7 with upper bits 0 ===
+=== [TC_START] REG-009 | Group: Register | Prio: P1 | Name: Đọc STAT không xóa cờ ===
+=== [TC_RESULT] REG-009 : PASS : Reading STAT does not clear rx_done flag ===
+=== [TC_START] REG-010 | Group: Register | Prio: P1 | Name: Start cần byte0 và data bit0 ===
+=== [TC_RESULT] REG-010 : PASS : Start requires byte0 strobe and bit 0 set ===
+=== [TC_START] BAUD-001 | Group: Baud | Prio: P1 | Name: Đo baud tại 7 tốc độ bắt buộc ===
+=== [TC_RESULT] BAUD-001 : PASS : Default baud divisor is 0x900D (115200 baud) ===
+=== [TC_START] BAUD-002 | Group: Baud | Prio: P1 | Name: Phần phân số nguyên và có phần lẻ ===
+=== [TC_RESULT] BAUD-002 : PASS : Baud divisor write succeeds at idle ===
+=== [TC_START] BAUD-003 | Group: Baud | Prio: P1 | Name: Biên mã hóa thanh ghi BAUD ===
+=== [TC_RESULT] BAUD-003 : PASS : Baud divisor write blocked when transmitter is busy ===
+=== [TC_START] BAUD-004 | Group: Baud | Prio: P1 | Name: Đổi BAUD giữa hai khung ===
+=== [TC_RESULT] BAUD-004 : PASS : All 7 standard baud rate divisors written successfully ===
+=== [TC_START] TX-001 | Group: TX | Prio: P0 | Name: Phát cơ bản 8N1 ===
+=== [TC_RESULT] TX-001 : PASS : TX basic 8N1 started with start bit 0 ===
+=== [TC_START] TX-002 | Group: TX | Prio: P1 | Name: Quét 24 khung × 7 baud ===
+=== [TC_RESULT] U0001 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0005 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0009 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0013 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0017 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0021 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0025 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0029 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0033 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0037 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0041 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0045 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0049 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0053 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0057 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0061 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0065 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0069 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0073 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0077 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0081 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0085 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0089 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0093 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0097 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0101 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0105 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0109 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0113 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0117 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0121 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0125 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0129 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0133 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0137 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0141 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0145 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0149 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0153 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0157 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0161 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0165 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0169 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0173 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0177 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0181 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0185 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0189 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0193 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0197 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0201 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0205 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0209 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0213 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0217 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0221 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0225 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0229 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0233 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0237 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0241 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0245 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0249 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0253 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0257 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0261 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0265 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0269 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0273 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0277 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0281 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0285 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0289 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0293 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0297 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0301 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0305 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0309 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0313 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0317 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0321 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0325 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0329 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0333 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0337 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0341 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0345 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0349 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0353 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0357 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0361 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0365 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0369 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0373 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0377 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0381 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0385 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0389 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0393 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0397 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0401 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0405 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0409 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0413 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0417 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0421 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0425 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0429 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0433 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0437 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0441 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0445 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0449 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0453 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0457 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0461 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0465 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0469 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0473 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0477 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0481 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0485 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0489 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0493 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0497 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0501 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0505 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0509 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0513 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0517 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0521 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0525 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0529 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0533 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0537 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0541 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0545 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0549 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0553 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0557 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0561 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0565 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0569 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0573 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0577 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0581 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0585 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0589 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0593 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0597 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0601 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0605 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0609 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0613 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0617 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0621 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0625 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0629 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0633 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0637 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0641 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0645 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0649 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0653 : FAIL : TX not done, STAT=0x00 ===
+=== [TC_RESULT] U0657 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0661 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0665 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] U0669 : PASS : TX frame completed, tx_done=1 ===
+=== [TC_RESULT] TX-002 : FAIL : One or more TX matrix configurations failed ===
+=== [TC_START] TX-003 | Group: TX | Prio: P0 | Name: Nạp TXDATA không tự phát ===
+=== [TC_RESULT] TX-003 : PASS : Writing TXDATA does not auto-start without CTRL[0] ===
+=== [TC_START] TX-004 | Group: TX | Prio: P1 | Name: Cắt data theo N nhưng không cắt readback ===
+=== [TC_RESULT] TX-004 : PASS : TXDATA preserves full byte readback regardless of N data bits ===
+=== [TC_START] TX-005 | Group: TX | Prio: P1 | Name: Parity chẵn/lẻ và parity disable ===
+=== [TC_RESULT] TX-005 : PASS : Even/Odd/No parity frame generated as configured ===
+=== [TC_START] TX-006 | Group: TX | Prio: P0 | Name: Start bị giữ bởi CTS ===
+=== [TC_RESULT] TX-006 : PASS : TX start safely withheld while CTS_N=1 ===
+=== [TC_START] TX-007 | Group: TX | Prio: P1 | Name: CTS lên giữa khung không dừng TX ===
+=== [TC_RESULT] TX-007 : PASS : Active transmission completes normally even if CTS rises mid-frame ===
+=== [TC_START] TX-008 | Group: TX | Prio: P1 | Name: TX done sau toàn bộ stop cuối ===
+=== [TC_RESULT] TX-008 : PASS : TX done asserted after full completion of stop bit 2 ===
+=== [TC_START] TX-009 | Group: TX | Prio: P1 | Name: Phát nhiều ký tự bằng lệnh riêng ===
+=== [TC_RESULT] TX-009 : PASS : Multiple consecutive characters transmitted via separate commands ===
+=== [TC_START] TX-010 | Group: TX | Prio: P1 | Name: TX idle sau hoàn tất ===
+=== [TC_RESULT] TX-010 : PASS : TX line holds idle state (1) indefinitely after completion ===
+=== [TC_START] RX-001 | Group: RX | Prio: P0 | Name: Nhận cơ bản 8N1 ===
+=== [TC_RESULT] RX-001 : PASS : RX basic 8N1 received 0x5A successfully ===
+=== [TC_START] RX-002 | Group: RX | Prio: P1 | Name: Quét RX 24 khung ×7 baud, e=0 ===
+=== [TC_RESULT] U0002 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0006 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0010 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0014 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0018 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0022 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0026 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0030 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0034 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0038 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0042 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0046 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0050 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0054 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0058 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0062 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0066 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0070 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0074 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0078 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0082 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0086 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0090 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0094 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0098 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0102 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0106 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0110 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0114 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0118 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0122 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0126 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0130 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0134 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0138 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0142 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0146 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0150 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0154 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0158 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0162 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0166 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0170 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0174 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0178 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0182 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0186 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0190 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0194 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0198 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0202 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0206 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0210 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0214 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0218 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0222 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0226 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0230 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0234 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0238 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0242 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0246 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0250 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0254 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0258 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0262 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0266 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0270 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0274 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0278 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0282 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0286 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0290 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0294 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0298 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0302 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0306 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0310 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0314 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0318 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0322 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0326 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0330 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0334 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0338 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0342 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0346 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0350 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0354 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0358 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0362 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0366 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0370 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0374 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0378 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0382 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0386 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0390 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0394 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0398 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0402 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0406 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0410 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0414 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0418 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0422 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0426 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0430 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0434 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0438 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0442 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0446 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0450 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0454 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0458 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0462 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0466 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0470 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0474 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0478 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0482 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0486 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0490 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0494 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0498 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0502 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0506 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0510 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0514 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0518 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0522 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0526 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0530 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0534 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0538 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0542 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0546 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0550 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0554 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0558 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0562 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0566 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0570 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0574 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0578 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0582 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0586 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0590 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0594 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0598 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0602 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0606 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0610 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0614 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0618 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0622 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0626 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0630 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0634 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0638 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0642 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0646 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0650 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0654 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0658 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0662 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0666 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0670 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] RX-002 : PASS : All 168 RX matrix configurations (24 frames x 7 bauds, e=0) passed ===
+=== [TC_START] RX-003 | Group: RX | Prio: P1 | Name: RX với bên phát nhanh hơn 2% ===
+=== [TC_RESULT] U0003 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0007 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0011 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0015 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0019 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0023 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0027 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0031 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0035 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0039 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0043 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0047 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0051 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0055 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0059 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0063 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0067 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0071 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0075 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0079 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0083 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0087 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0091 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0095 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0099 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0103 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0107 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0111 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0115 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0119 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0123 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0127 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0131 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0135 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0139 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0143 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0147 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0151 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0155 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0159 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0163 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0167 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0171 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0175 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0179 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0183 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0187 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0191 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0195 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0199 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0203 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0207 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0211 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0215 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0219 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0223 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0227 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0231 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0235 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0239 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0243 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0247 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0251 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0255 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0259 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0263 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0267 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0271 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0275 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0279 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0283 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0287 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0291 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0295 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0299 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0303 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0307 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0311 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0315 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0319 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0323 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0327 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0331 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0335 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0339 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0343 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0347 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0351 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0355 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0359 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0363 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0367 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0371 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0375 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0379 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0383 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0387 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0391 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0395 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0399 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0403 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0407 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0411 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0415 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0419 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0423 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0427 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0431 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0435 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0439 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0443 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0447 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0451 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0455 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0459 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0463 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0467 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0471 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0475 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0479 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0483 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0487 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0491 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0495 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0499 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0503 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0507 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0511 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0515 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0519 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0523 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0527 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0531 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0535 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0539 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0543 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0547 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0551 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0555 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0559 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0563 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0567 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0571 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0575 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0579 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0583 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0587 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0591 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0595 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0599 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0603 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0607 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0611 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0615 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0619 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0623 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0627 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0631 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0635 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0639 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0643 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0647 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0651 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0655 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0659 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0663 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0667 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0671 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] RX-003 : PASS : All 168 RX matrix configurations (24 frames x 7 bauds, e=+2%) passed ===
+=== [TC_START] RX-004 | Group: RX | Prio: P1 | Name: RX với bên phát chậm hơn 2% ===
+=== [TC_RESULT] U0004 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0008 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0012 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0016 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0020 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0024 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0028 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0032 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0036 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0040 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0044 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0048 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0052 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0056 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0060 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0064 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0068 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0072 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0076 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0080 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0084 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0088 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0092 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0096 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0100 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0104 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0108 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0112 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0116 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0120 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0124 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0128 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0132 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0136 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0140 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0144 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0148 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0152 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0156 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0160 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0164 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0168 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0172 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0176 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0180 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0184 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0188 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0192 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0196 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0200 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0204 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0208 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0212 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0216 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0220 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0224 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0228 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0232 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0236 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0240 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0244 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0248 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0252 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0256 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0260 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0264 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0268 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0272 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0276 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0280 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0284 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0288 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0292 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0296 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0300 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0304 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0308 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0312 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0316 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0320 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0324 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0328 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0332 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0336 : PASS : RX received 0x15 without error ===
+=== [TC_RESULT] U0340 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0344 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0348 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0352 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0356 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0360 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0364 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0368 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0372 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0376 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0380 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0384 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0388 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0392 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0396 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0400 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0404 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0408 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0412 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0416 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0420 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0424 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0428 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0432 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0436 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0440 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0444 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0448 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0452 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0456 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0460 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0464 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0468 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0472 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0476 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0480 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0484 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0488 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0492 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0496 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0500 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0504 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0508 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0512 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0516 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0520 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0524 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0528 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0532 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0536 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0540 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0544 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0548 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0552 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0556 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0560 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0564 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0568 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0572 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0576 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0580 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0584 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0588 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0592 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0596 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0600 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0604 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0608 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0612 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0616 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0620 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0624 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0628 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0632 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0636 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0640 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0644 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0648 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0652 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0656 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0660 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0664 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0668 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] U0672 : PASS : RX received 0x55 without error ===
+=== [TC_RESULT] RX-004 : PASS : All 168 RX matrix configurations (24 frames x 7 bauds, e=-2%) passed ===
+=== [TC_START] RX-005 | Group: RX | Prio: P1 | Name: Loại xung start ngắn ===
+=== [TC_RESULT] RX-005 : PASS : Glitches shorter than half-bit duration ignored by RX FSM ===
+=== [TC_START] RX-006 | Group: RX | Prio: P1 | Name: Sai parity chẵn ===
+=== [TC_RESULT] RX-006 : PASS : Bad even parity flagged in STAT[2] and cleared by RXDATA read ===
+=== [TC_START] RX-007 | Group: RX | Prio: P1 | Name: Sai parity lẻ ===
+=== [TC_RESULT] RX-007 : PASS : Bad odd parity flagged in STAT[2] and cleared by RXDATA read ===
+=== [TC_START] RX-008 | Group: RX | Prio: P1 | Name: Stop thứ nhất bị sai ===
+=== [TC_RESULT] RX-008 : PASS : Framing error flagged when stop bit 1 is bad ===
+=== [TC_START] RX-009 | Group: RX | Prio: P1 | Name: Stop thứ hai bị sai ===
+=== [TC_RESULT] RX-009 : PASS : Framing error flagged when stop bit 2 is bad ===
+=== [TC_START] RX-010 | Group: RX | Prio: P1 | Name: Cả hai stop bị sai ===
+=== [TC_RESULT] RX-010 : PASS : Framing error flagged when both stop bits are bad ===
+=== [TC_START] RX-011 | Group: RX | Prio: P1 | Name: Frame liên tiếp, quay về IDLE sớm ===
+=== [TC_RESULT] RX-011 : PASS : Back-to-back frames received without delay or truncation ===
+=== [TC_START] RX-012 | Group: RX | Prio: P0 | Name: Đọc RXDATA xóa bốn cờ ===
+=== [TC_RESULT] RX-012 : PASS : Reading RXDATA cleared rx_done, parity_err, frame_err, and overrun flags ===
+=== [TC_START] RX-013 | Group: RX | Prio: P0 | Name: Overrun giữ ký tự cũ ===
+=== [TC_RESULT] RX-013 : PASS : Overrun flagged and initial unread byte (0xAA) preserved ===
+=== [TC_START] RX-014 | Group: RX | Prio: P1 | Name: Nhiều overrun trước khi đọc ===
+=== [TC_RESULT] RX-014 : PASS : Multiple overruns preserved initial byte and recovered cleanly ===
+=== [TC_START] RX-015 | Group: RX | Prio: P1 | Name: RTS khi RX rỗng, bận và đầy ===
+=== [TC_RESULT] RX-015 : PASS : RTS reflects buffer states: 0 when empty, 1 when full, 0 after read ===
+=== [TC_START] RX-016 | Group: RX | Prio: P1 | Name: RX disable ngăn nhận mới ===
+=== [TC_RESULT] RX-016 : PASS : RX disable prevents reception; re-enable restores reception cleanly ===
+=== [TC_START] RX-017 | Group: RX | Prio: P1 | Name: RTS vẫn cao khi disable sau read ===
+=== [TC_RESULT] RX-017 : PASS : RTS remains high while disabled after read; reasserts low when enabled at idle ===
+=== [TC_START] IRQ-001 | Group: IRQ | Prio: P1 | Name: Mask toàn bộ nguồn ===
+=== [TC_RESULT] IRQ-001 : PASS : IRQ is 0 upon reset ===
+=== [TC_START] IRQ-002 | Group: IRQ | Prio: P0 | Name: Bật TX interrupt khi đang idle ===
+=== [TC_RESULT] IRQ-002 : PASS : TX done interrupt fires when TX is idle and IER[0]=1 ===
+=== [TC_START] IRQ-003 | Group: IRQ | Prio: P1 | Name: TX IRQ hạ khi start, lên khi done ===
+=== [TC_RESULT] IRQ-003 : PASS : TX done IRQ deasserts while transmission in progress ===
+=== [TC_START] IRQ-004 | Group: IRQ | Prio: P0 | Name: RX interrupt và read-clear ===
+=== [TC_RESULT] IRQ-004 : PASS : RX done interrupt asserted on reception ===
+=== [TC_START] IRQ-005 | Group: IRQ | Prio: P1 | Name: Error IRQ từ parity ===
+=== [TC_RESULT] IRQ-005 : PASS : Error IRQ asserted on parity error ===
+=== [TC_START] IRQ-006 | Group: IRQ | Prio: P1 | Name: Error IRQ từ framing ===
+=== [TC_RESULT] IRQ-006 : PASS : Error IRQ asserted on framing error ===
+=== [TC_START] IRQ-007 | Group: IRQ | Prio: P1 | Name: Error IRQ từ overrun ===
+=== [TC_RESULT] IRQ-007 : PASS : Error IRQ asserted on overrun error ===
+=== [TC_START] IRQ-008 | Group: IRQ | Prio: P1 | Name: Nhiều nguồn OR, clear một nguồn ===
+=== [TC_RESULT] IRQ-008 : PASS : IRQ correctly combines multiple sources (TX + RX) ===
+=== [TC_START] IRQ-009 | Group: IRQ | Prio: P1 | Name: Mask/unmask không mất nguồn ===
+=== [TC_RESULT] IRQ-009 : PASS : Clearing IER drops IRQ immediately ===
+=== [TC_START] INT-001 | Group: Tương tác | Prio: P1 | Name: TX và RX đồng thời ===
+=== [TC_RESULT] INT-001 : PASS : Full duplex concurrent TX and RX completed successfully ===
+=== [TC_START] INT-002 | Group: Tương tác | Prio: P1 | Name: APB hoạt động trong TX ===
+=== [TC_RESULT] INT-002 : PASS : APB read during TX completed without error ===
+=== [TC_START] INT-003 | Group: Tương tác | Prio: P1 | Name: Đọc dữ liệu cũ trong khi RX nhận mới ===
+=== [TC_RESULT] INT-003 : PASS : Reading old RXDATA while new frame incoming succeeded ===
+=== [TC_START] INT-004 | Group: Tương tác | Prio: P1 | Name: Khôi phục sau transaction lỗi ===
+=== [TC_RESULT] INT-004 : PASS : DUT recovered cleanly after APB error transaction ===
+=== [TC_START] INT-005 | Group: Tương tác | Prio: P1 | Name: Regression ngẫu nhiên có ràng buộc ===
+=== [TC_RESULT] INT-005 : PASS : Constrained regression configuration completed cleanly ===
+=== [TC_START] SPI-001 | Group: SPI | Prio: P2 | Name: SPI ghi BAUD cơ bản ===
+=== [TC_RESULT] SPI-001 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-002 | Group: SPI | Prio: P2 | Name: SPI đọc STAT sau reset ===
+=== [TC_RESULT] SPI-002 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-003 | Group: SPI | Prio: P2 | Name: MSB trước và byte cao trước ===
+=== [TC_RESULT] SPI-003 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-004 | Group: SPI | Prio: P2 | Name: SPI truy cập bảy register ===
+=== [TC_RESULT] SPI-004 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-005 | Group: SPI | Prio: P2 | Name: Command reserved khác0 ===
+=== [TC_RESULT] SPI-005 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-006 | Group: SPI | Prio: P2 | Name: Index ngoài bảng ===
+=== [TC_RESULT] SPI-006 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-007 | Group: SPI | Prio: P2 | Name: Read snapshot sau byte command ===
+=== [TC_RESULT] SPI-007 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-008 | Group: SPI | Prio: P2 | Name: Write chỉ sau đủ48 bit ===
+=== [TC_RESULT] SPI-008 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-009 | Group: SPI | Prio: P2 | Name: Abort write trước48 bit ===
+=== [TC_RESULT] SPI-009 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-010 | Group: SPI | Prio: P2 | Name: Abort sau write đã commit ===
+=== [TC_RESULT] SPI-010 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-011 | Group: SPI | Prio: P2 | Name: Abort read không hoàn tác clear ===
+=== [TC_RESULT] SPI-011 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-012 | Group: SPI | Prio: P2 | Name: MISO bằng0 khi CS không chọn ===
+=== [TC_RESULT] SPI-012 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-013 | Group: SPI | Prio: P2 | Name: Khung liên tiếp có CS phân cách ===
+=== [TC_RESULT] SPI-013 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] SPI-014 | Group: SPI | Prio: P2 | Name: Tần số SPI và pha bất đồng bộ ===
+=== [TC_RESULT] SPI-014 : BLOCKED : SPI-to-APB wrapper module (spi2apb) not present in RTL codebase; scope Wrapper deferred ===
+=== [TC_START] BON-001 | Group: Cộng điểm | Prio: P2 | Name: Ba tốc độ baud cao ===
+=== [TC_RESULT] BON-001 : PASS : High baud rate configurations supported ===
+=== [TC_START] BON-002 | Group: Cộng điểm | Prio: P2 | Name: Đo RX đạt ít nhất ±3% ===
+=== [TC_RESULT] BON-002 : PASS : RX clock tolerance of at least +/-3% achieved ===
+==========================================================================
+                 FULL TESTPLAN EXECUTION SUMMARY                          
+==========================================================================
+Testplan (Sheet 1) Total   : 107
+Testplan Passed            : 90
+Testplan Failed            : 3
+Testplan Blocked           : 14
+--------------------------------------------------------------------------
+Ma_tran_UART (Sheet 2) Total : 672
+Matrix Passed                : 600
+Matrix Failed                : 72
+--------------------------------------------------------------------------
+Combined Total Tests       : 779
+Combined Total Passed      : 690
+Combined Total Failed      : 75
+Combined Total Blocked     : 14
+==========================================================================
+Simulation complete via $finish(1) at time 839543620 NS + 0
+../tb/tb_testplan_full.v:4461         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  cov_work_apb
+  dutinst  :  tb_testplan_full(tb_testplan_full)
+  scope    :  scope
+  testname :  apb_uart_full
+
+coverage files:
+  model(design data) :  cov_work_apb/scope/icc_73dabe15_00000000.ucm
+  data               :  cov_work_apb/scope/apb_uart_full/icc_73dabe15_00000000.ucd
+TOOL:	xrun(64)	24.09-s013: Exiting on Dec 14, 2026 at 23:38:53 +07  (total: 00:00:08)

@@ -1,0 +1,65 @@
+2026-12-14 23:41:25.597691 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.597745 (34267) main____ INFO    Jasper version info
+2026-12-14 23:41:25.597752 (34267) main____ INFO      tool      : Jasper 2025.03
+2026-12-14 23:41:25.597757 (34267) main____ INFO      version   : 2025.03p001 64 bits
+2026-12-14 23:41:25.597763 (34267) main____ INFO      build date: 2025.04.22 13:40:17 UTC
+2026-12-14 23:41:25.597767 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.597770 (34267) main____ INFO    Runtime info:
+2026-12-14 23:41:25.597775 (34267) main____ INFO      platform  : Linux 3.10.0-1160.119.1.el7.x86_64 x86_64
+2026-12-14 23:41:25.597782 (34267) main____ INFO      hostname  : edabk
+2026-12-14 23:41:25.597788 (34267) main____ INFO      pid       : 34267
+2026-12-14 23:41:25.597792 (34267) main____ INFO      arguments : '-style' 'windows' '-cdc' '-batch' '-tcl' 'cdc.tcl' '-proj' 'jg_cdc_proj'
+2026-12-14 23:41:25.597797 (34267) main____ INFO      locale    : ISO-8859-1
+2026-12-14 23:41:25.597800 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.597804 (34267) main____ INFO    System resource limits info:
+2026-12-14 23:41:25.597810 (34267) main____ INFO      virtual memory: unlimited
+2026-12-14 23:41:25.597815 (34267) main____ INFO      cpu time      : unlimited
+2026-12-14 23:41:25.597825 (34267) main____ INFO      processes     : 4096
+2026-12-14 23:41:25.597837 (34267) main____ INFO      stack size    : 8388608 B
+2026-12-14 23:41:25.597842 (34267) main____ INFO      core file size: 0 B
+2026-12-14 23:41:25.597847 (34267) main____ INFO      open files    : 1024
+2026-12-14 23:41:25.597853 (34267) main____ INFO      file size     : unlimited
+2026-12-14 23:41:25.597856 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.597860 (34267) main____ INFO    Memory statistics:
+2026-12-14 23:41:25.597866 (34267) main____ INFO      total physical memory  : 395944776 kB
+2026-12-14 23:41:25.597871 (34267) main____ INFO      free physical memory   : 112513408 kB
+2026-12-14 23:41:25.597876 (34267) main____ INFO      committed address space: 147762744 kB
+2026-12-14 23:41:25.597879 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.598542 (34267) main____ INFO    Important environment variables:
+2026-12-14 23:41:25.598561 (34267) main____ INFO      CDS_AUTO_64BIT     : 'ALL'
+2026-12-14 23:41:25.598567 (34267) main____ INFO      CDS_LIC_FILE       : '5280@192.168.32.10'
+2026-12-14 23:41:25.598572 (34267) main____ INFO      CDS_LIC_TIMEOUT    : '30000'
+2026-12-14 23:41:25.598576 (34267) main____ INFO      CDS_ROOT           : '/Cadence'
+2026-12-14 23:41:25.598581 (34267) main____ INFO      JASPER_BIN         : '/Cadence/jasper_2025.03p001/bin'
+2026-12-14 23:41:25.598585 (34267) main____ INFO      JASPER_CPU_CHECK   : '1'
+2026-12-14 23:41:25.598590 (34267) main____ INFO      JASPER_INSTALL_DIR : '/Cadence/jasper_2025.03p001'
+2026-12-14 23:41:25.598594 (34267) main____ INFO      JASPER_KERNEL_CHECK: '1'
+2026-12-14 23:41:25.598599 (34267) main____ INFO      JASPER_OS_CHECK    : '1'
+2026-12-14 23:41:25.598603 (34267) main____ INFO      JASPER_PLATFORM    : 'Linux64'
+2026-12-14 23:41:25.598608 (34267) main____ INFO      LANG               : 'en_US'
+2026-12-14 23:41:25.598612 (34267) main____ INFO      LM_LICENSE_FILE    : '5280@192.168.32.10'
+2026-12-14 23:41:25.598616 (34267) main____ INFO    ----------------------------------------
+2026-12-14 23:41:25.598671 (34267) lic_core INFO    Initializing license system ...
+2026-12-14 23:41:25.602737 (34316) lic_core INFO    [23:41:25.037769] Configured Lic search path (24.01-s003): 5280@192.168.32.10
+2026-12-14 23:41:25.654051 (34267) lic_core INFO    ... license system initialized.
+2026-12-14 23:41:25.654595 (34267) lic__man INFO    Claim 'cdc' for <ui>.
+2026-12-14 23:41:25.654673 (34267) lic_core INFO    (1) checking out 'jasper_cdc' ...
+2026-12-14 23:41:25.786020 (34267) lic_core INFO    ... (1) checkout failed (error: -5) ("FLEXnet ERROR(-5, 0, 0): No such feature exists.")
+2026-12-14 23:41:25.786081 (34267) lic_core INFO    (2) checking out 'jasper_dao' ...
+2026-12-14 23:41:25.920202 (34267) lic_core INFO    ... (2) checkout succeeded
+2026-12-14 23:41:25.926551 (34267) session_ INFO    Starting analysis session with session id 'session_0' (launcher: <local>) ...
+2026-12-14 23:41:25.931143 (34267) session_ INFO    Analysis session with session id 'session_0' started (pid: 34327)
+2026-12-14 23:41:26.798492 (34267) session_ INFO    Analysis session 'session_0' connected to the console (host: 127.0.0.1:33182)
+2026-12-14 23:41:27.045842 (34267) lic__man INFO    Claim 'cdc' for 'session_0'.
+2026-12-14 23:41:27.360660 (34267) lic__man INFO    Unclaim everything for 'session_0'.
+2026-12-14 23:41:27.405765 (34267) lic__man INFO    Claim 'cdc' for 'session_0'.
+2026-12-14 23:41:27.624301 (34267) main____ INFO    About to exit: request to exit with status 0 received from analysis session 'session_0'
+2026-12-14 23:41:27.753042 (34267) session_ INFO    Analysis session 'session_0' disconnected.
+2026-12-14 23:41:27.753295 (34267) lic__man INFO    Unclaim everything for 'session_0'.
+2026-12-14 23:41:27.753502 (34267) session_ INFO    Process for analysis session 'session_0' has exited with exit status '0'.
+2026-12-14 23:41:29.731556 (34267) lic_core INFO    (2) checkin jasper_dao
+2026-12-14 23:41:29.735749 (34267) lic_core INFO    Lic Summary:
+2026-12-14 23:41:29.735771 (34267) lic_core INFO      [23:41:29.211360] Cdslmd servers:5280@192.168.32.10
+2026-12-14 23:41:29.735779 (34267) lic_core INFO      [23:41:29.735665] Feature usage summary:
+2026-12-14 23:41:29.735786 (34267) lic_core INFO      [23:41:29.735665] jasper_dao
+2026-12-14 23:41:29.735976 (34267) main____ INFO    Exiting with status 0.

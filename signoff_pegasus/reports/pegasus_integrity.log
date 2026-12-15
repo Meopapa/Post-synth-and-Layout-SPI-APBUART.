@@ -1,0 +1,60 @@
+Pegasus 24.11-s021 XAiQ65t/w7Fk1C994e92Sg 2026-12-15 17:15:57 17738 edabk
+Copyright 2025 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+WARNING: -dp option is obsolete and will be deprecated. Use mp/mt or resource option instead.
+INFO:    Command Line Options: -drc -dp 8 -run_dir integrity_run -log reports/pegasus_integrity.log -control integrity_run/integrity.ctrl /home/viethung_k67/Desktop/uart2/pdk/pegasus/Sky130_DRC/sky130_data_integrity.v002.pvl
+INFO:    Launch host CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 1500 MHz
+         Launch host Memory: MemTotal: 386664 MB,  MemFree: 90267 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Current path: /home/viethung_k67/Desktop/uart2/signoff_pegasus
+INFO:    Run directory: /home/viethung_k67/Desktop/uart2/signoff_pegasus/integrity_run
+INFO:    Log directory: /home/viethung_k67/Desktop/uart2/signoff_pegasus/integrity_run/pegasus-1797329757-edabk-17738
+INFO:    Setting LAYOUT_PATH to /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds
+INFO:    Setting LAYOUT_PRIMARY to top_spi2apb_uart
+INFO:    PVL parsing results:
+INFO:    See /home/viethung_k67/Desktop/uart2/signoff_pegasus/integrity_run/pegasus-1797329757-edabk-17738/pvl.log for additional details
+WARNING: Layout exception severity 'ctrapezoid_degenerate' is not supported
+WARNING: Layout exception severity 'path_circular' is not supported
+WARNING: Layout exception severity 'trapezoid_degenerate' is not supported
+INFO:    Worker 2 started on host edabk with 4 threads
+         CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 1500 MHz
+         Memory: MemTotal: 386664 MB,  MemFree: 91158 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Worker 1 started on host edabk with 4 threads
+         CPU: Model: AMD EPYC 7402 24-Core Processor, OS: CentOS Linux release 7 (Core), Logical cores: 48, Physical cores: 48, Cache: 512 KB, CPU Speed: 1500 MHz
+         Memory: MemTotal: 386664 MB,  MemFree: 91155 MB,  SwapTotal: 131063 MB,  SwapFree: 129973 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 1144 MB
+INFO:    Worker 1 is on the same host (edabk) as worker 2, worker 2 will now use 8 threads
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_DRC' version 24.1
+INFO:    License checkout successful ... 2026-12-15 17:15:59 (0s) (License)
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_16nm' version 24.1
+INFO:    License checkout successful ... 2026-12-15 17:16:00 (0s) (License)
+INFO:    Gdsii input summary
+         File name: /home/viethung_k67/Desktop/uart2/physical_design/outputs/top_spi2apb_uart.gds
+         File size: 2232466
+         Version: 5.0
+         Library name: DesignLib
+         Last modified: 2026-12-15 16:06:59
+         Last accessed: 2026-12-15 16:06:59
+         Database unit in user units: 0.001
+         Database unit in meters: 1e-09
+         Magnification: 1
+INFO:    CHIP EXTENT: 0 390 154560 149930
+INFO:    Rule data_integrity completed with 1 violation, 1/1
+INFO:    Status: Runset Finished as of 2026-12-15 17:16:18   Elapsed: 00:00:20   CPU time[s]: 2
+INFO:    Resource usage by worker at exit:
+                  CPU      Elapsed  Threads    CPU       Peak Total  Peak Active
+         Worker:  time[s]  time[s]  Allocated  usage[%]  Memory[MB]  Memory[MB]
+              1:        0       17          4      0.00         540            6
+              2:        2       17          4      2.94         676           32
+         Worker resource usage  summary: Total CPU[s]: 2  Run duration[s]: 17  Max peak memory[MB]: 676
+         Worker CPU utilization summary: 2 of 136 available CPU seconds (1.47%) with 8 average available CPUs
+INFO:    Generating summary in /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_integrity.sum
+INFO:    All selected rules completed
+         Total CPU Time                    : 2(s)
+         Total Real Time                   : 17(s)
+         Total Original Geometry           : 0 (0)
+         Total DRC RuleChecks              : 1
+         Total DRC Results                 : 1 (1)
+         ASCII report database is /home/viethung_k67/Desktop/uart2/signoff_pegasus/reports/pegasus_integrity.db
+INFO:    Checking in all SoftShare licenses.
+
+Pegasus finished normally. 2026-12-15 17:16:18

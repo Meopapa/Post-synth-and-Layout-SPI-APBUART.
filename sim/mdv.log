@@ -1,0 +1,18 @@
+[INFO ] 2026-12-14 16:40:46 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 41473
+[ERROR] 2026-12-14 16:40:47 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-1] - bad value "block:branch:fsm:toggle": should be overall|all|code|fsm|functional|block|expression|toggle|state|transition|arc|covergroup|assertion.
+[INFO ] 2026-12-14 16:40:53 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 35053
+[ERROR] 2026-12-14 16:40:53 [com.cadence.mdv.cli.app.MDVCLIApp] [main] - 
+java.io.FileNotFoundException: imc_top.cmd (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(Unknown Source)
+	at java.base/java.io.FileInputStream.<init>(Unknown Source)
+	at java.base/java.io.FileReader.<init>(Unknown Source)
+	at com.cadence.mdv.cli.app.MDVCLIApp$FileCLIReader.<init>(MDVCLIApp.java:67)
+	at com.cadence.mdv.cli.app.MDVCLIApp.<init>(MDVCLIApp.java:153)
+	at com.cadence.mdv.imc.GMDVIMCManager.applStarted(GMDVIMCManager.java:141)
+	at com.cadence.mdv.imc.IMCApplServices.applStarted(IMCApplServices.java:165)
+	at com.cadence.ufi.GUFIManager.runMain(GUFIManager.java:483)
+	at com.cadence.mdv.imc.Main.main(Main.java:575)
+[ERROR] 2026-12-14 16:40:53 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-1] - Cannot read file 'imc_top.cmd'. Check if the file exists and has read permission, and rerun the command.
+[INFO ] 2026-12-14 16:41:35 [com.cadence.mdv.imc.Main] [main] - Binding debug tools http on port: 32884
+[ERROR] 2026-12-14 16:41:35 [com.cadence.mdv.messaging.MDVASynchronicMessaging] [frontend-pool-1] - bad value "block:branch:fsm:toggle": should be overall|all|code|fsm|functional|block|expression|toggle|state|transition|arc|covergroup|assertion.
